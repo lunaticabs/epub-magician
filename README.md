@@ -40,7 +40,7 @@ EPUB Magician 在 OCR 和 EPUB 之间加了一层 **Book IR**：先把整本书�
 ## 流水线
 
 ```text
-PDF ──render_pages──> pages/pNNN.png ──run_ocr──> ocr/pNNN.json
+PDF ──render_pages──> pages/pNNN.png ──run_ocr (PaddleOCR-VL)──> ocr/pNNN.json
                                                      │
                                               build_ir.py
                                                      │
