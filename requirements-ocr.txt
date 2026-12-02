@@ -1,7 +1,0 @@
-# OCR stack.  Install this in a separate virtualenv from requirements.txt.
-# PaddleOCR-VL layout detection runs on PaddlePaddle (CPU is enough); the VL
-# recogniser runs on the MLX-VLM server (Apple Silicon) — see README.
-paddleocr>=3.7
-paddlex>=3.7
-paddlepaddle>=3.2
-mlx-vlm>=0.8

@@ -29,7 +29,7 @@ build.sh        构建入口（调用仓库根的通用 build.sh）
 ## 重建
 
 ```bash
-# 依赖：仓库根执行过 pip install -r requirements.txt
+# 依赖：仓库根执行过 uv sync
 ./build.sh
 ```
 

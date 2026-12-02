@@ -6,7 +6,7 @@
 #
 # The project directory must contain chapters.yaml and ocr/; everything is
 # generated relative to it.  Optional environment variables:
-#   PY          Python interpreter (default: python3)
+#   PY          Python interpreter (default: .venv/bin/python, else python3)
 #   BOOK_PDF    source PDF; when set, page PNGs and cover assets are regenerated
 #   EPUB        output path (default: dist/book.epub)
 #   REF_EPUB    optional reference EPUB for the text-diff QA report
@@ -24,7 +24,13 @@ if [[ ! -d "$PROJECT" ]]; then
 fi
 PROJECT="$(cd "$PROJECT" && pwd)"
 
-PY="${PY:-python3}"
+if [[ -z "${PY:-}" ]]; then
+    if [[ -x "$ROOT/.venv/bin/python" ]]; then
+        PY="$ROOT/.venv/bin/python"
+    else
+        PY="python3"
+    fi
+fi
 BOOK_PDF="${BOOK_PDF:-}"
 if [[ -n "$BOOK_PDF" && "$BOOK_PDF" != /* ]]; then
     BOOK_PDF="$(pwd)/$BOOK_PDF"

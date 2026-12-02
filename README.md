@@ -64,16 +64,18 @@ IR 把每本书拆成 `book.json` + 一章一个 JSON，便于 git diff、单章
 
 ### 1. 安装构建依赖
 
-需要 Python 3.10+；构建阶段不依赖 OCR 环境。
+需要 Python 3.10–3.13；依赖与版本锁定在 `pyproject.toml` / `uv.lock`，用 [uv](https://docs.astral.sh/uv/) 管理：
 
 ```bash
 git clone https://github.com/lunaticabs/epub-magician.git
 cd epub-magician
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+uv sync                        # 按 uv.lock 创建 .venv，安装构建依赖
 ./scripts/fetch-epubcheck.sh   # 可选，下载 epubcheck 到 tools/epubcheck/
 ```
+
+`build.sh` 会自动使用仓库根的 `.venv/bin/python`，无需手动激活环境；也可以用 `uv run --no-sync ./build.sh`（不会改动已安装的 extra）。
+
+> `uv.lock` 的包索引指向清华 PyPI 镜像，国内下载更快。如在海外或想改用官方 PyPI，重新解析一次即可：`uv lock --default-index https://pypi.org/simple && uv sync`。
 
 ### 2. 准备一本书
 
@@ -142,17 +144,18 @@ BOOK_PDF=/path/to/book.pdf ./build.sh mybook
 
 ## OCR（可选，需要 Apple Silicon）
 
-OCR 与构建使用两个独立环境。OCR 依赖见 `requirements-ocr.txt`：
+OCR 依赖放在 `ocr` extra 里，与构建共用同一个 uv 环境；MLX-VLM server 单独跑：
 
 ```bash
-pip install -r requirements-ocr.txt
+uv sync --extra ocr
+source .venv/bin/activate
 ```
 
 PaddleOCR-VL 的版面检测跑在 PaddlePaddle CPU 上，VL 识别跑在 MLX-VLM server 上：
 
 ```bash
-# 终端 1：启动 MLX server
-mlx_vlm.server \
+# 终端 1：启动 MLX server（独立临时环境，不碰项目 .venv）
+uv run --no-project --python 3.12 --with mlx-vlm python -m mlx_vlm.server \
   --model ~/.ocr-bench/models/PaddleOCR-VL-1.6 \
   --host 127.0.0.1 --port 8080 --max-num-seqs 4
 
@@ -162,6 +165,8 @@ python /path/to/tools/run_ocr.py --pages 1-271 --out ocr --chunk 6 --concurrency
 ```
 
 `run_ocr.py` 读取 `OCR_BENCH`（默认 `./.ocr-bench`）下的 `models/` 和缓存目录，也可以用 `--server-url`、`--model-dir` 覆盖。已完成的页会跳过。
+
+> 安装 `ocr` extra 后，再执行 `uv sync` / `uv run` 时记得带上 `--extra ocr`，否则 uv 会把不属于默认依赖的包移除。
 
 ## 校对流程
 

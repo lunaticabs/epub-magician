@@ -8,8 +8,9 @@ The VL server must already be running, e.g.:
 
 Set OCR_BENCH to the directory that holds models/, paddlex/ and the OCR
 virtualenv; it defaults to ./.ocr-bench.  OCR_SERVER_URL and OCR_MODEL_DIR
-override the server and model paths.  Requires the OCR stack in
-requirements-ocr.txt (PaddlePaddle, PaddleX, mlx-vlm).
+override the server and model paths.  Install the OCR stack with
+``uv sync --extra ocr`` (PaddlePaddle, PaddleX, PaddleOCR); the MLX server is
+started separately with ``uv run --with mlx-vlm``.
 
 Usage:
   python tools/run_ocr.py --pages 1-75 --out ocr

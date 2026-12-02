@@ -1,0 +1,40 @@
+[project]
+name = "epub-magician"
+version = "0.1.0"
+description = "Compile PaddleOCR-VL page JSON into EPUB 3 with native MathML, chapter notes and page anchors."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "lunaticabs" }]
+keywords = ["ocr", "epub", "paddleocr", "mathml", "ebook", "chinese"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Processing :: Markup :: XML",
+]
+dependencies = [
+    "jsonschema>=4",
+    "latex2mathml>=3.81",
+    "lxml>=6",
+    "Pillow>=10",
+    "PyMuPDF>=1.24",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+ocr = [
+    "paddleocr>=3.7",
+    "paddlex>=3.7",
+    "paddlepaddle>=3.2",
+]
+
+[project.urls]
+Repository = "https://github.com/lunaticabs/epub-magician"
+
+[tool.uv]
+# The repository is a collection of CLI scripts, not an importable package.
+package = false
