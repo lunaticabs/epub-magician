@@ -26,6 +26,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# PaddleOCR-VL stack: required to produce ocr/ for a new book, not needed to
+# rebuild an EPUB from an existing ocr/ directory.
 ocr = [
     "paddleocr>=3.7",
     "paddlex>=3.7",

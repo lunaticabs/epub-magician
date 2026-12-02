@@ -60,11 +60,28 @@ PDF ──render_pages──> pages/pNNN.png ──run_ocr──> ocr/pNNN.json
 
 IR 把每本书拆成 `book.json` + 一章一个 JSON，便于 git diff、单章重生成和人工检查。schema 在 [`schema/book-ir.schema.json`](schema/book-ir.schema.json)。
 
+### PaddleOCR-VL 是上游，不是构建依赖
+
+流水线的输入契约就是 PaddleOCR-VL 的输出：`ocr/pNNN.json` 必须是它的 `res.parsing_res_list` 格式（`block_label` / `block_content` / `block_bbox` / `block_id`）。要处理一本新书，**必须先跑 OCR 阶段**；只有“已经有 `ocr/`、只想重建 EPUB”时才可以跳过 Paddle。
+
+`build_ir.py` / `render_xhtml.py` 不 import Paddle，也不联网，所以构建阶段可以在没有 OCR 环境的机器上跑。这是把 OCR 和编译拆开的原因，不表示 Paddle 可以换成任意 OCR——换 OCR 需要写适配层。
+
+### 从 OCR 到 IR 需要 LLM 吗？
+
+不需要。`build_ir.py` 是确定性的纯 Python：按 `chapters.yaml` 切章、合并跨页段落、抽脚注并按 `(页, 原标记)` 匹配、清洗 LaTeX/表格、生成页码锚点；`render_xhtml.py` 再把 IR 渲染成 XHTML/MathML。整个构建过程不调用模型。
+
+需要人（或 LLM 辅助）在构建之外完成的是两类配置：
+
+- `chapters.yaml`：章标题、页码范围、`skip_pages` / `page_swaps` / `supplement_pages`、`note_marker_fixes`、示意图参数；
+- `overrides.json`：逐条文字/结构修正，来自校对阶段，构建时只读取、不生成。
+
+OCR 阶段本身用的是 PaddleOCR-VL（视觉语言模型），所以“扫描页 → OCR JSON”有模型参与；“OCR JSON → IR”没有。
+
 ## 快速开始
 
 ### 1. 安装构建依赖
 
-需要 Python 3.10–3.13；依赖与版本锁定在 `pyproject.toml` / `uv.lock`，用 [uv](https://docs.astral.sh/uv/) 管理：
+需要 Python 3.10–3.13；依赖与版本锁定在 `pyproject.toml` / `uv.lock`，用 [uv](https://docs.astral.sh/uv/) 管理。下面的 `uv sync` 只装构建依赖；处理新书还需要 PaddleOCR-VL（见 [OCR 阶段](#ocr-阶段新书必需需要-apple-silicon)）。
 
 ```bash
 git clone https://github.com/lunaticabs/epub-magician.git
@@ -142,7 +159,9 @@ mybook/
 BOOK_PDF=/path/to/book.pdf ./build.sh mybook
 ```
 
-## OCR（可选，需要 Apple Silicon）
+## OCR 阶段（新书必需，需要 Apple Silicon）
+
+如果只是重建仓库里已有的 `ocr/`，可以跳过这一节；处理新书必须先得到 PaddleOCR-VL 的逐页 JSON。
 
 OCR 依赖放在 `ocr` extra 里，与构建共用同一个 uv 环境；MLX-VLM server 单独跑：
 
