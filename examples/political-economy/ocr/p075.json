@@ -1,0 +1,219 @@
+{
+ "res": {
+  "input_path": "pages/p075.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "中，经常都有几十万到几百万的失业人口。在那些实行自动生产线的工厂，由于大大加速了加工零部件的运行速度，因而成倍地加强了在自动线旁直接操作的工人的劳动强度，一天工作下来，他们简直被弄得精疲力竭。1956年，《纽约时报》曾经这样描绘过美国自动化车间的工作情况：“福特汽车工厂最后几根传送带上所装配的发动机，每12秒钟就会掉落一个，在这样快的速度下，工人就只好用胳臂肘和肩膀交叉着动作，来完成这一严格规定的工作，这就活像在《摩登时代》电影中卓别麟所演过的那个著名角色一样。” $ ^{①} $",
+    "block_bbox": [
+     228,
+     225,
+     1970,
+     610
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      228.0,
+      225.0
+     ],
+     [
+      1970.0,
+      225.0
+     ],
+     [
+      1970.0,
+      610.0
+     ],
+     [
+      228.0,
+      610.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "① 转引自《红旗》，第48页，1959（10）。",
+    "block_bbox": [
+     314,
+     2635,
+     970,
+     2686
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      314.0,
+      2635.0
+     ],
+     [
+      970.0,
+      2635.0
+     ],
+     [
+      970.0,
+      2686.0
+     ],
+     [
+      314.0,
+      2686.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "65",
+    "block_bbox": [
+     1910,
+     2692,
+     1957,
+     2734
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1910.0,
+      2692.0
+     ],
+     [
+      1957.0,
+      2692.0
+     ],
+     [
+      1957.0,
+      2734.0
+     ],
+     [
+      1910.0,
+      2734.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9449673295021057,
+     "coordinate": [
+      228,
+      225,
+      1970,
+      610
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       228.0,
+       225.0
+      ],
+      [
+       1970.0,
+       225.0
+      ],
+      [
+       1970.0,
+       610.0
+      ],
+      [
+       228.0,
+       610.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.8908523917198181,
+     "coordinate": [
+      314,
+      2635,
+      970,
+      2686
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       314.0,
+       2635.0
+      ],
+      [
+       970.0,
+       2635.0
+      ],
+      [
+       970.0,
+       2686.0
+      ],
+      [
+       314.0,
+       2686.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7340514659881592,
+     "coordinate": [
+      1910,
+      2692,
+      1957,
+      2734
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       1910.0,
+       2692.0
+      ],
+      [
+       1957.0,
+       2692.0
+      ],
+      [
+       1957.0,
+       2734.0
+      ],
+      [
+       1910.0,
+       2734.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,767 @@
+{
+ "res": {
+  "input_path": "pages/p234.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "结果。如果社会上增加的粮食需要，不是由更贫瘠的 D 地来满足，而是由更肥沃的 X 地来满足，那么，地租量的增加就会如下表 10—3 所示。",
+    "block_bbox": [
+     204,
+     249,
+     1942,
+     370
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      204.0,
+      249.0
+     ],
+     [
+      1942.0,
+      249.0
+     ],
+     [
+      1942.0,
+      370.0
+     ],
+     [
+      204.0,
+      370.0
+     ]
+    ]
+   },
+   {
+    "block_label": "figure_title",
+    "block_content": "表10—3",
+    "block_bbox": [
+     210,
+     398,
+     366,
+     441
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      210.0,
+      398.0
+     ],
+     [
+      366.0,
+      398.0
+     ],
+     [
+      366.0,
+      441.0
+     ],
+     [
+      210.0,
+      441.0
+     ]
+    ]
+   },
+   {
+    "block_label": "table",
+    "block_content": "<table><tr><td rowspan=\"2\">土地种类</td><td rowspan=\"2\">所耗资本</td><td rowspan=\"2\">平均利润</td><td rowspan=\"2\">产量</td><td colspan=\"2\">个别生产价格</td><td colspan=\"2\">社会生产价格</td><td rowspan=\"2\">级差地租Ⅰ</td></tr><tr><td>全部产品</td><td>每担</td><td>每担</td><td>全部产品</td></tr><tr><td>X</td><td>100元</td><td>20元</td><td>7担</td><td>120元</td><td>17 $ \\frac{1}{7} $元</td><td>30元</td><td>210元</td><td>90元</td></tr><tr><td>A</td><td>100元</td><td>20元</td><td>6担</td><td>120元</td><td>20元</td><td>30元</td><td>180元</td><td>60元</td></tr><tr><td>B</td><td>100元</td><td>20元</td><td>5担</td><td>120元</td><td>24元</td><td>30元</td><td>150元</td><td>30元</td></tr><tr><td>C</td><td>100元</td><td>20元</td><td>4担</td><td>120元</td><td>30元</td><td>30元</td><td>120元</td><td>0</td></tr></table>",
+    "block_bbox": [
+     208,
+     447,
+     1936,
+     930
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      208.0,
+      447.0
+     ],
+     [
+      1936.0,
+      447.0
+     ],
+     [
+      1936.0,
+      930.0
+     ],
+     [
+      208.0,
+      930.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "同表10—1比较起来，这里的农产品社会生产价格依旧保持不变，A、B两地的地租量和地租率也保持不变，但从前不产生地租的X地，现在却提供90元地租了。地租总额由从前的90元增加到180元；而地租总额和资本总额的比率，即平均地租率，也由表10—1的 $ \\frac{90}{300} $即30%提高到 $ \\frac{180}{400} $即45%。",
+    "block_bbox": [
+     208,
+     977,
+     1947,
+     1255
+    ],
+    "block_id": 3,
+    "block_order": 2,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      208.0,
+      977.0
+     ],
+     [
+      1947.0,
+      977.0
+     ],
+     [
+      1947.0,
+      1255.0
+     ],
+     [
+      208.0,
+      1255.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "最后，还可能有这样的情况：耕作范围向更肥沃的土地扩展了，社会需要的粮食已经可以由那些肥沃程度较高的土地充分地生产出来。在这种情况下，劣等地就会退出耕作范围，粮食的生产价格也会降低到新的水平，某些土地的地租会下降，但是，地租总额却仍然可能增加。这种情况，可以用表10—4来说明。",
+    "block_bbox": [
+     209,
+     1277,
+     1949,
+     1526
+    ],
+    "block_id": 4,
+    "block_order": 3,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      209.0,
+      1277.0
+     ],
+     [
+      1949.0,
+      1277.0
+     ],
+     [
+      1949.0,
+      1526.0
+     ],
+     [
+      209.0,
+      1526.0
+     ]
+    ]
+   },
+   {
+    "block_label": "figure_title",
+    "block_content": "表10—4",
+    "block_bbox": [
+     215,
+     1555,
+     371,
+     1597
+    ],
+    "block_id": 5,
+    "block_order": null,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      215.0,
+      1555.0
+     ],
+     [
+      371.0,
+      1555.0
+     ],
+     [
+      371.0,
+      1597.0
+     ],
+     [
+      215.0,
+      1597.0
+     ]
+    ]
+   },
+   {
+    "block_label": "table",
+    "block_content": "<table><tr><td rowspan=\"2\">土地种类</td><td rowspan=\"2\">所耗资本</td><td rowspan=\"2\">平均利润</td><td rowspan=\"2\">产量</td><td colspan=\"2\">个别生产价格</td><td colspan=\"2\">社会生产价格</td><td rowspan=\"2\">级差地租Ⅰ</td></tr><tr><td>全部产品</td><td>每担</td><td>每担</td><td>全部产品</td></tr><tr><td>Y</td><td>100元</td><td>20元</td><td>8担</td><td>120元</td><td>15元</td><td>24元</td><td>192元</td><td>72元</td></tr><tr><td>X</td><td>100元</td><td>20元</td><td>7担</td><td>120元</td><td>17 $ \\frac{1}{7} $元</td><td>24元</td><td>168元</td><td>48元</td></tr><tr><td>A</td><td>100元</td><td>20元</td><td>6担</td><td>120元</td><td>20元</td><td>24元</td><td>144元</td><td>24元</td></tr><tr><td>B</td><td>100元</td><td>20元</td><td>5担</td><td>120元</td><td>24元</td><td>24元</td><td>120元</td><td>0</td></tr></table>",
+    "block_bbox": [
+     215,
+     1601,
+     1940,
+     2090
+    ],
+    "block_id": 6,
+    "block_order": null,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      215.0,
+      1601.0
+     ],
+     [
+      1940.0,
+      1601.0
+     ],
+     [
+      1940.0,
+      2090.0
+     ],
+     [
+      215.0,
+      2090.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在这里，C 地完全退出了耕作范围。同表 10—1 比较，从前提供地租的 B 地，现在已经不能提供地租，A 地的地租也由 60 元降到 24 元，但由于 X、Y 这两块更肥沃的土地加入耕作，地租总额还是由从前的 90 元提高到  $ 72+48+24=144 $ 元了。",
+    "block_bbox": [
+     215,
+     2133,
+     1948,
+     2317
+    ],
+    "block_id": 7,
+    "block_order": 4,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      215.0,
+      2133.0
+     ],
+     [
+      1948.0,
+      2133.0
+     ],
+     [
+      1948.0,
+      2317.0
+     ],
+     [
+      215.0,
+      2317.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "综上所述，可见随着资本主义的发展和耕地面积的扩大，随着不同地块肥沃程度差别的扩大，级差地租Ⅰ的总额也必然会增加起来，虽然就个别地块来说，地租量可能是下降的。这一点说明，对于社会生产不履行任何职能的单纯为消费而生活的地主阶级，他们依靠土地私有权而攫取到的寄生性收入是越来越多了。",
+    "block_bbox": [
+     218,
+     2327,
+     1956,
+     2571
+    ],
+    "block_id": 8,
+    "block_order": 5,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      218.0,
+      2327.0
+     ],
+     [
+      1956.0,
+      2327.0
+     ],
+     [
+      1956.0,
+      2571.0
+     ],
+     [
+      218.0,
+      2571.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "形成级差地租Ⅰ的条件，除了土地肥沃程度的差别以外，还有土地位置的差别。不说自明，不同地块同市场、车站和码头的距离是不同的，有的距离近一些，有的则比较远一",
+    "block_bbox": [
+     220,
+     2580,
+     1955,
+     2700
+    ],
+    "block_id": 9,
+    "block_order": 6,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      220.0,
+      2580.0
+     ],
+     [
+      1955.0,
+      2580.0
+     ],
+     [
+      1955.0,
+      2700.0
+     ],
+     [
+      220.0,
+      2700.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "224",
+    "block_bbox": [
+     252,
+     2718,
+     318,
+     2755
+    ],
+    "block_id": 10,
+    "block_order": null,
+    "group_id": 10,
+    "block_polygon_points": [
+     [
+      252.0,
+      2718.0
+     ],
+     [
+      318.0,
+      2718.0
+     ],
+     [
+      318.0,
+      2755.0
+     ],
+     [
+      252.0,
+      2755.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9193422198295593,
+     "coordinate": [
+      204,
+      249,
+      1942,
+      370
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       204.0,
+       249.0
+      ],
+      [
+       1942.0,
+       249.0
+      ],
+      [
+       1942.0,
+       370.0
+      ],
+      [
+       204.0,
+       370.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 7,
+     "label": "figure_title",
+     "score": 0.8054165840148926,
+     "coordinate": [
+      210,
+      398,
+      366,
+      441
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       210.0,
+       398.0
+      ],
+      [
+       366.0,
+       398.0
+      ],
+      [
+       366.0,
+       441.0
+      ],
+      [
+       210.0,
+       441.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 21,
+     "label": "table",
+     "score": 0.9739776849746704,
+     "coordinate": [
+      208,
+      447,
+      1936,
+      930
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       208.0,
+       447.0
+      ],
+      [
+       1936.0,
+       447.0
+      ],
+      [
+       1936.0,
+       930.0
+      ],
+      [
+       208.0,
+       930.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9404286742210388,
+     "coordinate": [
+      208,
+      977,
+      1947,
+      1255
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       208.0,
+       977.0
+      ],
+      [
+       1947.0,
+       977.0
+      ],
+      [
+       1947.0,
+       1255.0
+      ],
+      [
+       208.0,
+       1255.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 15,
+     "label": "inline_formula",
+     "score": 0.7475624084472656,
+     "coordinate": [
+      383,
+      1170,
+      452,
+      1257
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       383.0,
+       1170.0
+      ],
+      [
+       452.0,
+       1170.0
+      ],
+      [
+       452.0,
+       1257.0
+      ],
+      [
+       383.0,
+       1257.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 15,
+     "label": "inline_formula",
+     "score": 0.753852903842926,
+     "coordinate": [
+      725,
+      1169,
+      798,
+      1256
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       725.0,
+       1169.0
+      ],
+      [
+       798.0,
+       1169.0
+      ],
+      [
+       798.0,
+       1256.0
+      ],
+      [
+       725.0,
+       1256.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.946174144744873,
+     "coordinate": [
+      209,
+      1277,
+      1949,
+      1526
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       209.0,
+       1277.0
+      ],
+      [
+       1949.0,
+       1277.0
+      ],
+      [
+       1949.0,
+       1526.0
+      ],
+      [
+       209.0,
+       1526.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 7,
+     "label": "figure_title",
+     "score": 0.8262766003608704,
+     "coordinate": [
+      215,
+      1555,
+      371,
+      1597
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       215.0,
+       1555.0
+      ],
+      [
+       371.0,
+       1555.0
+      ],
+      [
+       371.0,
+       1597.0
+      ],
+      [
+       215.0,
+       1597.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 21,
+     "label": "table",
+     "score": 0.9697645902633667,
+     "coordinate": [
+      215,
+      1601,
+      1940,
+      2090
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       215.0,
+       1601.0
+      ],
+      [
+       1940.0,
+       1601.0
+      ],
+      [
+       1940.0,
+       2090.0
+      ],
+      [
+       215.0,
+       2090.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.936842143535614,
+     "coordinate": [
+      215,
+      2133,
+      1948,
+      2317
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       215.0,
+       2133.0
+      ],
+      [
+       1948.0,
+       2133.0
+      ],
+      [
+       1948.0,
+       2317.0
+      ],
+      [
+       215.0,
+       2317.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9578912258148193,
+     "coordinate": [
+      218,
+      2327,
+      1956,
+      2571
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       218.0,
+       2327.0
+      ],
+      [
+       1956.0,
+       2327.0
+      ],
+      [
+       1956.0,
+       2571.0
+      ],
+      [
+       218.0,
+       2571.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9098448753356934,
+     "coordinate": [
+      220,
+      2580,
+      1955,
+      2700
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       220.0,
+       2580.0
+      ],
+      [
+       1955.0,
+       2580.0
+      ],
+      [
+       1955.0,
+       2700.0
+      ],
+      [
+       220.0,
+       2700.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7296050190925598,
+     "coordinate": [
+      252,
+      2718,
+      318,
+      2755
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       252.0,
+       2718.0
+      ],
+      [
+       318.0,
+       2718.0
+      ],
+      [
+       318.0,
+       2755.0
+      ],
+      [
+       252.0,
+       2755.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

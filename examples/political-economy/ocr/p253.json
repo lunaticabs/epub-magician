@@ -1,0 +1,646 @@
+{
+ "res": {
+  "input_path": "pages/p253.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     264,
+     285,
+     540,
+     642
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      264.0,
+      285.0
+     ],
+     [
+      540.0,
+      285.0
+     ],
+     [
+      540.0,
+      642.0
+     ],
+     [
+      264.0,
+      642.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第十一章",
+    "block_bbox": [
+     1130,
+     441,
+     1405,
+     508
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1130.0,
+      441.0
+     ],
+     [
+      1405.0,
+      441.0
+     ],
+     [
+      1405.0,
+      508.0
+     ],
+     [
+      1130.0,
+      508.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "",
+    "block_bbox": [
+     1288,
+     528,
+     1989,
+     566
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1288.0,
+      528.0
+     ],
+     [
+      1989.0,
+      528.0
+     ],
+     [
+      1989.0,
+      566.0
+     ],
+     [
+      1288.0,
+      566.0
+     ]
+    ]
+   },
+   {
+    "block_label": "doc_title",
+    "block_content": "资本主义的经济危机",
+    "block_bbox": [
+     920,
+     687,
+     1615,
+     771
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      920.0,
+      687.0
+     ],
+     [
+      1615.0,
+      687.0
+     ],
+     [
+      1615.0,
+      771.0
+     ],
+     [
+      920.0,
+      771.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 经济危机的可能性和必然性",
+    "block_bbox": [
+     657,
+     1452,
+     1610,
+     1520
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      657.0,
+      1452.0
+     ],
+     [
+      1610.0,
+      1452.0
+     ],
+     [
+      1610.0,
+      1520.0
+     ],
+     [
+      657.0,
+      1520.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "资本主义社会在进入大机器工业时期以后，从19世纪初叶开始，每隔若干年就要经历一次经济危机。",
+    "block_bbox": [
+     268,
+     1623,
+     2002,
+     1739
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      268.0,
+      1623.0
+     ],
+     [
+      2002.0,
+      1623.0
+     ],
+     [
+      2002.0,
+      1739.0
+     ],
+     [
+      268.0,
+      1739.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "每当经济危机爆发时，资本主义国家的经济生活和整个社会生活，就像受到一次瘟疫或战争的剧烈破坏一样，突然陷入瘫痪和混乱的状态中。在危机期间，商品流通停滞，大量商品由于找不到销路而堆满仓库，甚至被成批地毁掉；企业开工时间缩短，生产猛烈下降；信用关系遭到严重的破坏；工厂、商店和银行纷纷倒闭；失业人数急剧增长，工人和其他劳动人民的收入显著下降，生活困苦不堪。",
+    "block_bbox": [
+     267,
+     1755,
+     2006,
+     2067
+    ],
+    "block_id": 6,
+    "block_order": 6,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      267.0,
+      1755.0
+     ],
+     [
+      2006.0,
+      1755.0
+     ],
+     [
+      2006.0,
+      2067.0
+     ],
+     [
+      267.0,
+      2067.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在不同的资本主义国家和不同的时期，危机的表现形式和具体进程虽然有所不同，但一般说来，每一次经济危机都是生产过剩的危机。危机的最一般最普遍的现象，就是商品的生产过剩。危机时期的各种现象都是直接或间接由生产过剩引起的，都是生产过剩在社会经济生活各个方面的表现。",
+    "block_bbox": [
+     269,
+     2080,
+     2008,
+     2328
+    ],
+    "block_id": 7,
+    "block_order": 7,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      269.0,
+      2080.0
+     ],
+     [
+      2008.0,
+      2080.0
+     ],
+     [
+      2008.0,
+      2328.0
+     ],
+     [
+      269.0,
+      2328.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "这种生产过剩的经济危机，是资本主义以前一切时代的人们所从来不曾经历过的。在资本主义以前的各个社会里，由于战争、天灾或瘟疫等原因，也会在或长或短的时期内使生产陷于瘫痪，造成社会生产的危机。但是，作为这种危机的特征的现象并不是生产的过剩，而是生产的严重不足，因而，它同资本主义生产过剩的危机是根本不同的。资本主义经济危机的根本特点是，一方面有着堆积如山的找不到销路的过剩商品，另一方面却是广大人民的饥寒交迫。",
+    "block_bbox": [
+     270,
+     2342,
+     2011,
+     2721
+    ],
+    "block_id": 8,
+    "block_order": 8,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      270.0,
+      2342.0
+     ],
+     [
+      2011.0,
+      2342.0
+     ],
+     [
+      2011.0,
+      2721.0
+     ],
+     [
+      270.0,
+      2721.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "243",
+    "block_bbox": [
+     1914,
+     2737,
+     1981,
+     2774
+    ],
+    "block_id": 9,
+    "block_order": null,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      1914.0,
+      2737.0
+     ],
+     [
+      1981.0,
+      2737.0
+     ],
+     [
+      1981.0,
+      2774.0
+     ],
+     [
+      1914.0,
+      2774.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.7611245512962341,
+     "coordinate": [
+      264,
+      285,
+      540,
+      642
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       264.0,
+       285.0
+      ],
+      [
+       540.0,
+       285.0
+      ],
+      [
+       540.0,
+       642.0
+      ],
+      [
+       264.0,
+       642.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.7684662938117981,
+     "coordinate": [
+      1130,
+      441,
+      1405,
+      508
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1130.0,
+       441.0
+      ],
+      [
+       1405.0,
+       441.0
+      ],
+      [
+       1405.0,
+       508.0
+      ],
+      [
+       1130.0,
+       508.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.4438862204551697,
+     "coordinate": [
+      1288,
+      528,
+      1989,
+      566
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       1288.0,
+       528.0
+      ],
+      [
+       1989.0,
+       528.0
+      ],
+      [
+       1989.0,
+       566.0
+      ],
+      [
+       1288.0,
+       566.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 6,
+     "label": "doc_title",
+     "score": 0.538821816444397,
+     "coordinate": [
+      920,
+      687,
+      1615,
+      771
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       920.0,
+       687.0
+      ],
+      [
+       1615.0,
+       687.0
+      ],
+      [
+       1615.0,
+       771.0
+      ],
+      [
+       920.0,
+       771.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8918134570121765,
+     "coordinate": [
+      657,
+      1452,
+      1610,
+      1520
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       657.0,
+       1452.0
+      ],
+      [
+       1610.0,
+       1452.0
+      ],
+      [
+       1610.0,
+       1520.0
+      ],
+      [
+       657.0,
+       1520.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.927315890789032,
+     "coordinate": [
+      268,
+      1623,
+      2002,
+      1739
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       268.0,
+       1623.0
+      ],
+      [
+       2002.0,
+       1623.0
+      ],
+      [
+       2002.0,
+       1739.0
+      ],
+      [
+       268.0,
+       1739.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9630281329154968,
+     "coordinate": [
+      267,
+      1755,
+      2006,
+      2067
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       267.0,
+       1755.0
+      ],
+      [
+       2006.0,
+       1755.0
+      ],
+      [
+       2006.0,
+       2067.0
+      ],
+      [
+       267.0,
+       2067.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9593295454978943,
+     "coordinate": [
+      269,
+      2080,
+      2008,
+      2328
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       269.0,
+       2080.0
+      ],
+      [
+       2008.0,
+       2080.0
+      ],
+      [
+       2008.0,
+       2328.0
+      ],
+      [
+       269.0,
+       2328.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9670572876930237,
+     "coordinate": [
+      270,
+      2342,
+      2011,
+      2721
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       270.0,
+       2342.0
+      ],
+      [
+       2011.0,
+       2342.0
+      ],
+      [
+       2011.0,
+       2721.0
+      ],
+      [
+       270.0,
+       2721.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.763527512550354,
+     "coordinate": [
+      1914,
+      2737,
+      1981,
+      2774
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       1914.0,
+       2737.0
+      ],
+      [
+       1981.0,
+       2737.0
+      ],
+      [
+       1981.0,
+       2774.0
+      ],
+      [
+       1914.0,
+       2774.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

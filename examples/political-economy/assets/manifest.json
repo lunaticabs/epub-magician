@@ -1,0 +1,12 @@
+{
+ "assets": [
+  {
+   "id": "cover",
+   "path": "assets/cover.jpg",
+   "media_type": "image/jpeg",
+   "alt": "封面",
+   "width": 1126,
+   "height": 1600
+  }
+ ]
+}

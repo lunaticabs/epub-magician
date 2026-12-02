@@ -1,0 +1,280 @@
+{
+ "res": {
+  "input_path": "pages/p091.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "是在用止痛剂，而不是在除病根” $ ^{①} $。",
+    "block_bbox": [
+     233,
+     240,
+     943,
+     296
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      233.0,
+      240.0
+     ],
+     [
+      943.0,
+      240.0
+     ],
+     [
+      943.0,
+      296.0
+     ],
+     [
+      233.0,
+      296.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "工人阶级为了从根本上改变自己的处境，绝不能仅限于经济斗争，而必须把争取提高工资的经济斗争和政治斗争紧密地结合起来，把斗争引导到推翻资产阶级的统治，引导到夺取政权的道路上去。只有用“消灭雇佣劳动制度！”的革命口号来代替“做一天公平的工作，得一天公平的工资！”这一保守的格言，消灭资本主义制度本身，工人阶级才能在经济上和政治上获得彻底的解放。",
+    "block_bbox": [
+     234,
+     307,
+     1979,
+     625
+    ],
+    "block_id": 1,
+    "block_order": 2,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      234.0,
+      307.0
+     ],
+     [
+      1979.0,
+      307.0
+     ],
+     [
+      1979.0,
+      625.0
+     ],
+     [
+      234.0,
+      625.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "① 马克思：《工资、价格和利润》，第56页。",
+    "block_bbox": [
+     321,
+     2650,
+     1007,
+     2702
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      321.0,
+      2650.0
+     ],
+     [
+      1007.0,
+      2650.0
+     ],
+     [
+      1007.0,
+      2702.0
+     ],
+     [
+      321.0,
+      2702.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "81",
+    "block_bbox": [
+     1915,
+     2708,
+     1961,
+     2751
+    ],
+    "block_id": 3,
+    "block_order": null,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      1915.0,
+      2708.0
+     ],
+     [
+      1961.0,
+      2708.0
+     ],
+     [
+      1961.0,
+      2751.0
+     ],
+     [
+      1915.0,
+      2751.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.813998818397522,
+     "coordinate": [
+      233,
+      240,
+      943,
+      296
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       233.0,
+       240.0
+      ],
+      [
+       943.0,
+       240.0
+      ],
+      [
+       943.0,
+       296.0
+      ],
+      [
+       233.0,
+       296.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9429627656936646,
+     "coordinate": [
+      234,
+      307,
+      1979,
+      625
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       234.0,
+       307.0
+      ],
+      [
+       1979.0,
+       307.0
+      ],
+      [
+       1979.0,
+       625.0
+      ],
+      [
+       234.0,
+       625.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.891265332698822,
+     "coordinate": [
+      321,
+      2650,
+      1007,
+      2702
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       321.0,
+       2650.0
+      ],
+      [
+       1007.0,
+       2650.0
+      ],
+      [
+       1007.0,
+       2702.0
+      ],
+      [
+       321.0,
+       2702.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7193048000335693,
+     "coordinate": [
+      1915,
+      2708,
+      1961,
+      2751
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       1915.0,
+       2708.0
+      ],
+      [
+       1961.0,
+       2708.0
+      ],
+      [
+       1961.0,
+       2751.0
+      ],
+      [
+       1915.0,
+       2751.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

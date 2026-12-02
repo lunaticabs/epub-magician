@@ -1,0 +1,646 @@
+{
+ "res": {
+  "input_path": "pages/p076.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     233,
+     253,
+     504,
+     608
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      233.0,
+      253.0
+     ],
+     [
+      504.0,
+      253.0
+     ],
+     [
+      504.0,
+      608.0
+     ],
+     [
+      233.0,
+      608.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第三章",
+    "block_bbox": [
+     1134,
+     409,
+     1340,
+     477
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1134.0,
+      409.0
+     ],
+     [
+      1340.0,
+      409.0
+     ],
+     [
+      1340.0,
+      477.0
+     ],
+     [
+      1134.0,
+      477.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "工资",
+    "block_bbox": [
+     1095,
+     656,
+     1372,
+     738
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1095.0,
+      656.0
+     ],
+     [
+      1372.0,
+      656.0
+     ],
+     [
+      1372.0,
+      738.0
+     ],
+     [
+      1095.0,
+      738.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 工资的实质",
+    "block_bbox": [
+     830,
+     1418,
+     1373,
+     1486
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      830.0,
+      1418.0
+     ],
+     [
+      1373.0,
+      1418.0
+     ],
+     [
+      1373.0,
+      1486.0
+     ],
+     [
+      830.0,
+      1486.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在资本主义的经济生活中，常常有各种假象阻碍人们去认识资本主义剥削关系的实质，其中最迷惑人的是工资形态所产生的假象。因此，为了彻底揭露资本主义剥削关系的秘密，我们还必须进一步研究工资问题。",
+    "block_bbox": [
+     234,
+     1590,
+     1968,
+     1772
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      234.0,
+      1590.0
+     ],
+     [
+      1968.0,
+      1590.0
+     ],
+     [
+      1968.0,
+      1772.0
+     ],
+     [
+      234.0,
+      1772.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在资本主义制度下，工人给资本家做工，资本家付给工人工资，劳动一天，得一天工资，劳动一个月，得一个月工资。因此，从表面上看来，工人象是向资本家出卖自己的劳动，而工资则是“劳动的价格”。这完全是一种假象，从下面的说明中我们可以明白，劳动是根本不能当作商品来出卖，是不能有自己的价值或价格的。",
+    "block_bbox": [
+     234,
+     1786,
+     1969,
+     2033
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      234.0,
+      1786.0
+     ],
+     [
+      1969.0,
+      1786.0
+     ],
+     [
+      1969.0,
+      2033.0
+     ],
+     [
+      234.0,
+      2033.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第一，劳动要能当作商品来出卖，在出卖之前它必须已经存在。但雇佣工人在劳动市场上和资本家发生关系时，他的活劳动是不存在的。如果他想使自己的劳动取得独立的存在形态，他必须把活劳动变成物化劳动，即变成产品。可是，假如他能有产品可卖，那他就是小商品生产者而不是雇佣工人了。",
+    "block_bbox": [
+     234,
+     2046,
+     1971,
+     2295
+    ],
+    "block_id": 6,
+    "block_order": 6,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      234.0,
+      2046.0
+     ],
+     [
+      1971.0,
+      2046.0
+     ],
+     [
+      1971.0,
+      2295.0
+     ],
+     [
+      234.0,
+      2295.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第二，商品的价值是人类一般劳动的凝结，价值量的大小，由劳动时间的多少来决定。如果劳动是商品，也有价值，那么它的价值该怎样决定呢？这只好说：劳动的价值由劳动时间决定。10小时劳动的价值等于10小时劳动，这是一种毫无内容的同义反复。",
+    "block_bbox": [
+     237,
+     2308,
+     1969,
+     2490
+    ],
+    "block_id": 7,
+    "block_order": 7,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      237.0,
+      2308.0
+     ],
+     [
+      1969.0,
+      2308.0
+     ],
+     [
+      1969.0,
+      2490.0
+     ],
+     [
+      237.0,
+      2490.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第三，如果说劳动是商品，具有价值，而工资是劳动的价格，那么，工资和劳动的交换，是等价的还是不等价的呢？如果是等价交换，则工资便等于工人劳动所创造的全部价值，这样，资本家就不会有剩余价值可得了，而以剥削雇佣劳动为基础的资本主义制度本",
+    "block_bbox": [
+     237,
+     2503,
+     1974,
+     2684
+    ],
+    "block_id": 8,
+    "block_order": 8,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      237.0,
+      2503.0
+     ],
+     [
+      1974.0,
+      2503.0
+     ],
+     [
+      1974.0,
+      2684.0
+     ],
+     [
+      237.0,
+      2684.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "66",
+    "block_bbox": [
+     270,
+     2702,
+     318,
+     2739
+    ],
+    "block_id": 9,
+    "block_order": null,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      270.0,
+      2702.0
+     ],
+     [
+      318.0,
+      2702.0
+     ],
+     [
+      318.0,
+      2739.0
+     ],
+     [
+      270.0,
+      2739.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.8991587162017822,
+     "coordinate": [
+      233,
+      253,
+      504,
+      608
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       233.0,
+       253.0
+      ],
+      [
+       504.0,
+       253.0
+      ],
+      [
+       504.0,
+       608.0
+      ],
+      [
+       233.0,
+       608.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.749762237071991,
+     "coordinate": [
+      1134,
+      409,
+      1340,
+      477
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1134.0,
+       409.0
+      ],
+      [
+       1340.0,
+       409.0
+      ],
+      [
+       1340.0,
+       477.0
+      ],
+      [
+       1134.0,
+       477.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8178467750549316,
+     "coordinate": [
+      1095,
+      656,
+      1372,
+      738
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       1095.0,
+       656.0
+      ],
+      [
+       1372.0,
+       656.0
+      ],
+      [
+       1372.0,
+       738.0
+      ],
+      [
+       1095.0,
+       738.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8759555816650391,
+     "coordinate": [
+      830,
+      1418,
+      1373,
+      1486
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       830.0,
+       1418.0
+      ],
+      [
+       1373.0,
+       1418.0
+      ],
+      [
+       1373.0,
+       1486.0
+      ],
+      [
+       830.0,
+       1486.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9369187355041504,
+     "coordinate": [
+      234,
+      1590,
+      1968,
+      1772
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       234.0,
+       1590.0
+      ],
+      [
+       1968.0,
+       1590.0
+      ],
+      [
+       1968.0,
+       1772.0
+      ],
+      [
+       234.0,
+       1772.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9512847661972046,
+     "coordinate": [
+      234,
+      1786,
+      1969,
+      2033
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       234.0,
+       1786.0
+      ],
+      [
+       1969.0,
+       1786.0
+      ],
+      [
+       1969.0,
+       2033.0
+      ],
+      [
+       234.0,
+       2033.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9553638100624084,
+     "coordinate": [
+      234,
+      2046,
+      1971,
+      2295
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       234.0,
+       2046.0
+      ],
+      [
+       1971.0,
+       2046.0
+      ],
+      [
+       1971.0,
+       2295.0
+      ],
+      [
+       234.0,
+       2295.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9462500810623169,
+     "coordinate": [
+      237,
+      2308,
+      1969,
+      2490
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       237.0,
+       2308.0
+      ],
+      [
+       1969.0,
+       2308.0
+      ],
+      [
+       1969.0,
+       2490.0
+      ],
+      [
+       237.0,
+       2490.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9359385967254639,
+     "coordinate": [
+      237,
+      2503,
+      1974,
+      2684
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       237.0,
+       2503.0
+      ],
+      [
+       1974.0,
+       2503.0
+      ],
+      [
+       1974.0,
+       2684.0
+      ],
+      [
+       237.0,
+       2684.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7224571704864502,
+     "coordinate": [
+      270,
+      2702,
+      318,
+      2739
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       270.0,
+       2702.0
+      ],
+      [
+       318.0,
+       2702.0
+      ],
+      [
+       318.0,
+       2739.0
+      ],
+      [
+       270.0,
+       2739.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

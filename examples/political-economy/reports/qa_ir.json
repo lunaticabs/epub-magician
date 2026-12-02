@@ -1,0 +1,145 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "stats": {
+  "chapters": [
+   {
+    "id": "preface",
+    "blocks": 10,
+    "notes": 6,
+    "note_refs": 6,
+    "pagebreaks": 3,
+    "math": 1,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch01",
+    "blocks": 259,
+    "notes": 46,
+    "note_refs": 50,
+    "pagebreaks": 38,
+    "math": 9,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch02",
+    "blocks": 181,
+    "notes": 32,
+    "note_refs": 32,
+    "pagebreaks": 27,
+    "math": 20,
+    "figures": 0,
+    "diagrams": 3,
+    "tables": 0
+   },
+   {
+    "id": "ch03",
+    "blocks": 96,
+    "notes": 23,
+    "note_refs": 25,
+    "pagebreaks": 16,
+    "math": 6,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch04",
+    "blocks": 179,
+    "notes": 39,
+    "note_refs": 41,
+    "pagebreaks": 26,
+    "math": 9,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 2
+   },
+   {
+    "id": "ch05",
+    "blocks": 171,
+    "notes": 26,
+    "note_refs": 26,
+    "pagebreaks": 24,
+    "math": 69,
+    "figures": 0,
+    "diagrams": 1,
+    "tables": 1
+   },
+   {
+    "id": "ch06",
+    "blocks": 136,
+    "notes": 21,
+    "note_refs": 21,
+    "pagebreaks": 18,
+    "math": 61,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch07",
+    "blocks": 127,
+    "notes": 26,
+    "note_refs": 27,
+    "pagebreaks": 20,
+    "math": 24,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 5
+   },
+   {
+    "id": "ch08",
+    "blocks": 131,
+    "notes": 15,
+    "note_refs": 18,
+    "pagebreaks": 21,
+    "math": 21,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch09",
+    "blocks": 159,
+    "notes": 27,
+    "note_refs": 28,
+    "pagebreaks": 25,
+    "math": 13,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   },
+   {
+    "id": "ch10",
+    "blocks": 152,
+    "notes": 37,
+    "note_refs": 37,
+    "pagebreaks": 27,
+    "math": 17,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 7
+   },
+   {
+    "id": "ch11",
+    "blocks": 134,
+    "notes": 16,
+    "note_refs": 16,
+    "pagebreaks": 19,
+    "math": 3,
+    "figures": 0,
+    "diagrams": 0,
+    "tables": 0
+   }
+  ],
+  "blocks": 1735,
+  "notes": 314,
+  "note_refs": 327,
+  "pagebreaks": 264
+ }
+}

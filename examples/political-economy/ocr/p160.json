@@ -1,0 +1,585 @@
+{
+ "res": {
+  "input_path": "pages/p160.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     261,
+     271,
+     535,
+     630
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      261.0,
+      271.0
+     ],
+     [
+      535.0,
+      271.0
+     ],
+     [
+      535.0,
+      630.0
+     ],
+     [
+      261.0,
+      630.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第七章",
+    "block_bbox": [
+     1158,
+     431,
+     1370,
+     499
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1158.0,
+      431.0
+     ],
+     [
+      1370.0,
+      431.0
+     ],
+     [
+      1370.0,
+      499.0
+     ],
+     [
+      1158.0,
+      499.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "平均利润和生产价格",
+    "block_bbox": [
+     917,
+     678,
+     1608,
+     759
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      917.0,
+      678.0
+     ],
+     [
+      1608.0,
+      678.0
+     ],
+     [
+      1608.0,
+      759.0
+     ],
+     [
+      917.0,
+      759.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 生产成本和利润。利润的本质",
+    "block_bbox": [
+     624,
+     1442,
+     1636,
+     1510
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      624.0,
+      1442.0
+     ],
+     [
+      1636.0,
+      1442.0
+     ],
+     [
+      1636.0,
+      1510.0
+     ],
+     [
+      624.0,
+      1510.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在前面几章中，我们分别考察了资本运动过程的两个方面，即直接生产过程和流通过程。通过这些考察，我们对于资本运动过程的本质及其规律性，已有了一个明确的认识。在以下各章中，我们将要根据已获得的关于资本运动过程本质的认识，从生产和流通统一的角度，来进一步“揭示和说明资本运动过程作为整体考察时所产生的各种具体形式” $ ^{①} $。如产业资本、商业资本和生息资本等。资本在现实运动中就是以这些具体形式互相对立的。分析的结果，将使我们对资本整体运动过程所包含的极其错综复杂的关系和矛盾，对所有这些矛盾的发展规律，能得到更加全面和更加深入的理解。马克思写道：这里“将要阐明的资本的各种形式，同资本在社会表面上，在各种资本的互相作用中，在竞争中，以及在生产当事人自己的通常意识中所表现出来的形式，是一步一步地接近了” $ ^{②} $。所以，分析资本的各种具体形态，还将有助于我们正确认识资本主义经济的各种表面现象，并进一步揭露资产阶级及其经济学者就这些表面现象所作出的一切肤浅的、错误的解说和论断。",
+    "block_bbox": [
+     262,
+     1614,
+     2002,
+     2389
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      262.0,
+      1614.0
+     ],
+     [
+      2002.0,
+      1614.0
+     ],
+     [
+      2002.0,
+      2389.0
+     ],
+     [
+      262.0,
+      2389.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在这一章，我们所要说明的是产业资本的利润问题，要说明剩余价值怎样转化为利润以及利润怎样转化为平均利润的问题。在说明时，我们假定产业资本独自完成资本循环的",
+    "block_bbox": [
+     270,
+     2401,
+     2005,
+     2522
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      270.0,
+      2401.0
+     ],
+     [
+      2005.0,
+      2401.0
+     ],
+     [
+      2005.0,
+      2522.0
+     ],
+     [
+      270.0,
+      2522.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "①《马克思恩格斯全集》，第25卷，第29页。",
+    "block_bbox": [
+     333,
+     2607,
+     1036,
+     2653
+    ],
+    "block_id": 6,
+    "block_order": null,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      333.0,
+      2607.0
+     ],
+     [
+      1036.0,
+      2607.0
+     ],
+     [
+      1036.0,
+      2653.0
+     ],
+     [
+      333.0,
+      2653.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "② 同上书，第30页。",
+    "block_bbox": [
+     338,
+     2659,
+     689,
+     2702
+    ],
+    "block_id": 7,
+    "block_order": null,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      338.0,
+      2659.0
+     ],
+     [
+      689.0,
+      2659.0
+     ],
+     [
+      689.0,
+      2702.0
+     ],
+     [
+      338.0,
+      2702.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "150",
+    "block_bbox": [
+     303,
+     2720,
+     371,
+     2758
+    ],
+    "block_id": 8,
+    "block_order": null,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      303.0,
+      2720.0
+     ],
+     [
+      371.0,
+      2720.0
+     ],
+     [
+      371.0,
+      2758.0
+     ],
+     [
+      303.0,
+      2758.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.8884458541870117,
+     "coordinate": [
+      261,
+      271,
+      535,
+      630
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       261.0,
+       271.0
+      ],
+      [
+       535.0,
+       271.0
+      ],
+      [
+       535.0,
+       630.0
+      ],
+      [
+       261.0,
+       630.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8096011877059937,
+     "coordinate": [
+      1158,
+      431,
+      1370,
+      499
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1158.0,
+       431.0
+      ],
+      [
+       1370.0,
+       431.0
+      ],
+      [
+       1370.0,
+       499.0
+      ],
+      [
+       1158.0,
+       499.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.7884650826454163,
+     "coordinate": [
+      917,
+      678,
+      1608,
+      759
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       917.0,
+       678.0
+      ],
+      [
+       1608.0,
+       678.0
+      ],
+      [
+       1608.0,
+       759.0
+      ],
+      [
+       917.0,
+       759.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8918492197990417,
+     "coordinate": [
+      624,
+      1442,
+      1636,
+      1510
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       624.0,
+       1442.0
+      ],
+      [
+       1636.0,
+       1442.0
+      ],
+      [
+       1636.0,
+       1510.0
+      ],
+      [
+       624.0,
+       1510.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9649317264556885,
+     "coordinate": [
+      262,
+      1614,
+      2002,
+      2389
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       262.0,
+       1614.0
+      ],
+      [
+       2002.0,
+       1614.0
+      ],
+      [
+       2002.0,
+       2389.0
+      ],
+      [
+       262.0,
+       2389.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9181970953941345,
+     "coordinate": [
+      270,
+      2401,
+      2005,
+      2522
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       270.0,
+       2401.0
+      ],
+      [
+       2005.0,
+       2401.0
+      ],
+      [
+       2005.0,
+       2522.0
+      ],
+      [
+       270.0,
+       2522.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.8569225072860718,
+     "coordinate": [
+      333,
+      2607,
+      1036,
+      2653
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       333.0,
+       2607.0
+      ],
+      [
+       1036.0,
+       2607.0
+      ],
+      [
+       1036.0,
+       2653.0
+      ],
+      [
+       333.0,
+       2653.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.8458786606788635,
+     "coordinate": [
+      338,
+      2659,
+      689,
+      2702
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       338.0,
+       2659.0
+      ],
+      [
+       689.0,
+       2659.0
+      ],
+      [
+       689.0,
+       2702.0
+      ],
+      [
+       338.0,
+       2702.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7622058391571045,
+     "coordinate": [
+      303,
+      2720,
+      371,
+      2758
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       303.0,
+       2720.0
+      ],
+      [
+       371.0,
+       2720.0
+      ],
+      [
+       371.0,
+       2758.0
+      ],
+      [
+       303.0,
+       2758.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

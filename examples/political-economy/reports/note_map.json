@@ -1,0 +1,2865 @@
+{
+ "preface": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 5,
+   "page_label": "1",
+   "refs": [
+    "fnref-preface-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 5,
+   "page_label": "1",
+   "refs": [
+    "fnref-preface-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 6,
+   "page_label": "2",
+   "refs": [
+    "fnref-preface-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "②",
+   "page": 6,
+   "page_label": "2",
+   "refs": [
+    "fnref-preface-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "③",
+   "page": 6,
+   "page_label": "2",
+   "refs": [
+    "fnref-preface-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 7,
+   "page_label": "3",
+   "refs": [
+    "fnref-preface-6-1"
+   ]
+  }
+ ],
+ "ch01": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 11,
+   "page_label": "1",
+   "refs": [
+    "fnref-ch01-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "①",
+   "page": 13,
+   "page_label": "3",
+   "refs": [
+    "fnref-ch01-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "②",
+   "page": 13,
+   "page_label": "3",
+   "refs": [
+    "fnref-ch01-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "③",
+   "page": 13,
+   "page_label": "3",
+   "refs": [
+    "fnref-ch01-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "①②",
+   "page": 14,
+   "page_label": "4",
+   "refs": [
+    "fnref-ch01-5-1",
+    "fnref-ch01-5-2"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 15,
+   "page_label": "5",
+   "refs": [
+    "fnref-ch01-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 17,
+   "page_label": "7",
+   "refs": [
+    "fnref-ch01-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "②",
+   "page": 17,
+   "page_label": "7",
+   "refs": [
+    "fnref-ch01-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "③",
+   "page": 17,
+   "page_label": "7",
+   "refs": [
+    "fnref-ch01-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 18,
+   "page_label": "8",
+   "refs": [
+    "fnref-ch01-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 19,
+   "page_label": "9",
+   "refs": [
+    "fnref-ch01-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 20,
+   "page_label": "10",
+   "refs": [
+    "fnref-ch01-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 21,
+   "page_label": "11",
+   "refs": [
+    "fnref-ch01-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "②",
+   "page": 21,
+   "page_label": "11",
+   "refs": [
+    "fnref-ch01-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "①",
+   "page": 22,
+   "page_label": "12",
+   "refs": [
+    "fnref-ch01-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 23,
+   "page_label": "13",
+   "refs": [
+    "fnref-ch01-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "①",
+   "page": 24,
+   "page_label": "14",
+   "refs": [
+    "fnref-ch01-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "②",
+   "page": 24,
+   "page_label": "14",
+   "refs": [
+    "fnref-ch01-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "①",
+   "page": 25,
+   "page_label": "15",
+   "refs": [
+    "fnref-ch01-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "①",
+   "page": 27,
+   "page_label": "17",
+   "refs": [
+    "fnref-ch01-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "②",
+   "page": 27,
+   "page_label": "17",
+   "refs": [
+    "fnref-ch01-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "①",
+   "page": 28,
+   "page_label": "18",
+   "refs": [
+    "fnref-ch01-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 29,
+   "page_label": "19",
+   "refs": [
+    "fnref-ch01-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "②",
+   "page": 29,
+   "page_label": "19",
+   "refs": [
+    "fnref-ch01-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "③",
+   "page": 29,
+   "page_label": "19",
+   "refs": [
+    "fnref-ch01-25-1"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "①②",
+   "page": 31,
+   "page_label": "21",
+   "refs": [
+    "fnref-ch01-26-1",
+    "fnref-ch01-26-2"
+   ]
+  },
+  {
+   "number": 27,
+   "orig_marker": "①",
+   "page": 32,
+   "page_label": "22",
+   "refs": [
+    "fnref-ch01-27-1"
+   ]
+  },
+  {
+   "number": 28,
+   "orig_marker": "①",
+   "page": 33,
+   "page_label": "23",
+   "refs": [
+    "fnref-ch01-28-1"
+   ]
+  },
+  {
+   "number": 29,
+   "orig_marker": "②",
+   "page": 33,
+   "page_label": "23",
+   "refs": [
+    "fnref-ch01-29-1"
+   ]
+  },
+  {
+   "number": 30,
+   "orig_marker": "①",
+   "page": 34,
+   "page_label": "24",
+   "refs": [
+    "fnref-ch01-30-1"
+   ]
+  },
+  {
+   "number": 31,
+   "orig_marker": "②",
+   "page": 34,
+   "page_label": "24",
+   "refs": [
+    "fnref-ch01-31-1"
+   ]
+  },
+  {
+   "number": 32,
+   "orig_marker": "①",
+   "page": 35,
+   "page_label": "25",
+   "refs": [
+    "fnref-ch01-32-1"
+   ]
+  },
+  {
+   "number": 33,
+   "orig_marker": "①",
+   "page": 36,
+   "page_label": "26",
+   "refs": [
+    "fnref-ch01-33-1"
+   ]
+  },
+  {
+   "number": 34,
+   "orig_marker": "①",
+   "page": 37,
+   "page_label": "27",
+   "refs": [
+    "fnref-ch01-34-1"
+   ]
+  },
+  {
+   "number": 35,
+   "orig_marker": "①③",
+   "page": 38,
+   "page_label": "28",
+   "refs": [
+    "fnref-ch01-35-1",
+    "fnref-ch01-35-2"
+   ]
+  },
+  {
+   "number": 36,
+   "orig_marker": "②",
+   "page": 38,
+   "page_label": "28",
+   "refs": [
+    "fnref-ch01-36-1"
+   ]
+  },
+  {
+   "number": 37,
+   "orig_marker": "①",
+   "page": 39,
+   "page_label": "29",
+   "refs": [
+    "fnref-ch01-37-1"
+   ]
+  },
+  {
+   "number": 38,
+   "orig_marker": "①",
+   "page": 40,
+   "page_label": "30",
+   "refs": [
+    "fnref-ch01-38-1"
+   ]
+  },
+  {
+   "number": 39,
+   "orig_marker": "①",
+   "page": 41,
+   "page_label": "31",
+   "refs": [
+    "fnref-ch01-39-1"
+   ]
+  },
+  {
+   "number": 40,
+   "orig_marker": "①",
+   "page": 42,
+   "page_label": "32",
+   "refs": [
+    "fnref-ch01-40-1"
+   ]
+  },
+  {
+   "number": 41,
+   "orig_marker": "②",
+   "page": 42,
+   "page_label": "32",
+   "refs": [
+    "fnref-ch01-41-1"
+   ]
+  },
+  {
+   "number": 42,
+   "orig_marker": "③",
+   "page": 42,
+   "page_label": "32",
+   "refs": [
+    "fnref-ch01-42-1"
+   ]
+  },
+  {
+   "number": 43,
+   "orig_marker": "①②",
+   "page": 43,
+   "page_label": "33",
+   "refs": [
+    "fnref-ch01-43-1",
+    "fnref-ch01-43-2"
+   ]
+  },
+  {
+   "number": 44,
+   "orig_marker": "③",
+   "page": 43,
+   "page_label": "33",
+   "refs": [
+    "fnref-ch01-44-1"
+   ]
+  },
+  {
+   "number": 45,
+   "orig_marker": "④",
+   "page": 43,
+   "page_label": "33",
+   "refs": [
+    "fnref-ch01-45-1"
+   ]
+  },
+  {
+   "number": 46,
+   "orig_marker": "⑤",
+   "page": 43,
+   "page_label": "33",
+   "refs": [
+    "fnref-ch01-46-1"
+   ]
+  }
+ ],
+ "ch02": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 51,
+   "page_label": "41",
+   "refs": [
+    "fnref-ch02-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 51,
+   "page_label": "41",
+   "refs": [
+    "fnref-ch02-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 52,
+   "page_label": "42",
+   "refs": [
+    "fnref-ch02-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "②",
+   "page": 52,
+   "page_label": "42",
+   "refs": [
+    "fnref-ch02-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "③",
+   "page": 52,
+   "page_label": "42",
+   "refs": [
+    "fnref-ch02-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 53,
+   "page_label": "43",
+   "refs": [
+    "fnref-ch02-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "②",
+   "page": 53,
+   "page_label": "43",
+   "refs": [
+    "fnref-ch02-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "③",
+   "page": 53,
+   "page_label": "43",
+   "refs": [
+    "fnref-ch02-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "①",
+   "page": 56,
+   "page_label": "46",
+   "refs": [
+    "fnref-ch02-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "②",
+   "page": 56,
+   "page_label": "46",
+   "refs": [
+    "fnref-ch02-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 57,
+   "page_label": "47",
+   "refs": [
+    "fnref-ch02-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "②",
+   "page": 57,
+   "page_label": "47",
+   "refs": [
+    "fnref-ch02-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "③",
+   "page": 57,
+   "page_label": "47",
+   "refs": [
+    "fnref-ch02-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "④",
+   "page": 57,
+   "page_label": "47",
+   "refs": [
+    "fnref-ch02-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "⑤",
+   "page": 57,
+   "page_label": "47",
+   "refs": [
+    "fnref-ch02-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 59,
+   "page_label": "49",
+   "refs": [
+    "fnref-ch02-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "②",
+   "page": 59,
+   "page_label": "49",
+   "refs": [
+    "fnref-ch02-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "③",
+   "page": 59,
+   "page_label": "49",
+   "refs": [
+    "fnref-ch02-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "④",
+   "page": 59,
+   "page_label": "49",
+   "refs": [
+    "fnref-ch02-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "⑤",
+   "page": 59,
+   "page_label": "49",
+   "refs": [
+    "fnref-ch02-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 63,
+   "page_label": "53",
+   "refs": [
+    "fnref-ch02-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "②",
+   "page": 63,
+   "page_label": "53",
+   "refs": [
+    "fnref-ch02-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 64,
+   "page_label": "54",
+   "refs": [
+    "fnref-ch02-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "①",
+   "page": 65,
+   "page_label": "55",
+   "refs": [
+    "fnref-ch02-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "②",
+   "page": 65,
+   "page_label": "55",
+   "refs": [
+    "fnref-ch02-25-1"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "①",
+   "page": 67,
+   "page_label": "57",
+   "refs": [
+    "fnref-ch02-26-1"
+   ]
+  },
+  {
+   "number": 27,
+   "orig_marker": "①",
+   "page": 69,
+   "page_label": "59",
+   "refs": [
+    "fnref-ch02-27-1"
+   ]
+  },
+  {
+   "number": 28,
+   "orig_marker": "①",
+   "page": 72,
+   "page_label": "62",
+   "refs": [
+    "fnref-ch02-28-1"
+   ]
+  },
+  {
+   "number": 29,
+   "orig_marker": "①",
+   "page": 73,
+   "page_label": "63",
+   "refs": [
+    "fnref-ch02-29-1"
+   ]
+  },
+  {
+   "number": 30,
+   "orig_marker": "①",
+   "page": 74,
+   "page_label": "64",
+   "refs": [
+    "fnref-ch02-30-1"
+   ]
+  },
+  {
+   "number": 31,
+   "orig_marker": "②",
+   "page": 74,
+   "page_label": "64",
+   "refs": [
+    "fnref-ch02-31-1"
+   ]
+  },
+  {
+   "number": 32,
+   "orig_marker": "①",
+   "page": 75,
+   "page_label": "65",
+   "refs": [
+    "fnref-ch02-32-1"
+   ]
+  }
+ ],
+ "ch03": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 77,
+   "page_label": "67",
+   "refs": [
+    "fnref-ch03-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 77,
+   "page_label": "67",
+   "refs": [
+    "fnref-ch03-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 78,
+   "page_label": "68",
+   "refs": [
+    "fnref-ch03-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "②",
+   "page": 78,
+   "page_label": "68",
+   "refs": [
+    "fnref-ch03-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "③",
+   "page": 78,
+   "page_label": "68",
+   "refs": [
+    "fnref-ch03-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①②",
+   "page": 79,
+   "page_label": "69",
+   "refs": [
+    "fnref-ch03-6-1",
+    "fnref-ch03-6-2"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 80,
+   "page_label": "70",
+   "refs": [
+    "fnref-ch03-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "②③",
+   "page": 80,
+   "page_label": "70",
+   "refs": [
+    "fnref-ch03-8-1",
+    "fnref-ch03-8-2"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "①",
+   "page": 81,
+   "page_label": "71",
+   "refs": [
+    "fnref-ch03-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 82,
+   "page_label": "72",
+   "refs": [
+    "fnref-ch03-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "②",
+   "page": 82,
+   "page_label": "72",
+   "refs": [
+    "fnref-ch03-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "③",
+   "page": 82,
+   "page_label": "72",
+   "refs": [
+    "fnref-ch03-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 83,
+   "page_label": "73",
+   "refs": [
+    "fnref-ch03-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 84,
+   "page_label": "74",
+   "refs": [
+    "fnref-ch03-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "①",
+   "page": 85,
+   "page_label": "75",
+   "refs": [
+    "fnref-ch03-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 86,
+   "page_label": "76",
+   "refs": [
+    "fnref-ch03-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "②",
+   "page": 86,
+   "page_label": "76",
+   "refs": [
+    "fnref-ch03-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "①",
+   "page": 87,
+   "page_label": "77",
+   "refs": [
+    "fnref-ch03-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "②",
+   "page": 87,
+   "page_label": "77",
+   "refs": [
+    "fnref-ch03-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "③",
+   "page": 87,
+   "page_label": "77",
+   "refs": [
+    "fnref-ch03-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "④",
+   "page": 87,
+   "page_label": "77",
+   "refs": [
+    "fnref-ch03-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "①",
+   "page": 89,
+   "page_label": "79",
+   "refs": [
+    "fnref-ch03-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 91,
+   "page_label": "81",
+   "refs": [
+    "fnref-ch03-23-1"
+   ]
+  }
+ ],
+ "ch04": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 93,
+   "page_label": "83",
+   "refs": [
+    "fnref-ch04-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "①",
+   "page": 95,
+   "page_label": "85",
+   "refs": [
+    "fnref-ch04-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "②",
+   "page": 95,
+   "page_label": "85",
+   "refs": [
+    "fnref-ch04-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 96,
+   "page_label": "86",
+   "refs": [
+    "fnref-ch04-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "②③",
+   "page": 96,
+   "page_label": "86",
+   "refs": [
+    "fnref-ch04-5-1",
+    "fnref-ch04-5-2"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "④",
+   "page": 96,
+   "page_label": "86",
+   "refs": [
+    "fnref-ch04-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 98,
+   "page_label": "88",
+   "refs": [
+    "fnref-ch04-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "②",
+   "page": 98,
+   "page_label": "88",
+   "refs": [
+    "fnref-ch04-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "③",
+   "page": 98,
+   "page_label": "88",
+   "refs": [
+    "fnref-ch04-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 100,
+   "page_label": "90",
+   "refs": [
+    "fnref-ch04-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 101,
+   "page_label": "91",
+   "refs": [
+    "fnref-ch04-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 102,
+   "page_label": "92",
+   "refs": [
+    "fnref-ch04-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "②",
+   "page": 102,
+   "page_label": "92",
+   "refs": [
+    "fnref-ch04-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 104,
+   "page_label": "94",
+   "refs": [
+    "fnref-ch04-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "②",
+   "page": 104,
+   "page_label": "94",
+   "refs": [
+    "fnref-ch04-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 105,
+   "page_label": "95",
+   "refs": [
+    "fnref-ch04-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "①",
+   "page": 106,
+   "page_label": "96",
+   "refs": [
+    "fnref-ch04-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "①",
+   "page": 107,
+   "page_label": "97",
+   "refs": [
+    "fnref-ch04-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "②",
+   "page": 107,
+   "page_label": "97",
+   "refs": [
+    "fnref-ch04-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "③",
+   "page": 107,
+   "page_label": "97",
+   "refs": [
+    "fnref-ch04-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 108,
+   "page_label": "98",
+   "refs": [
+    "fnref-ch04-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "①",
+   "page": 109,
+   "page_label": "99",
+   "refs": [
+    "fnref-ch04-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "②",
+   "page": 109,
+   "page_label": "99",
+   "refs": [
+    "fnref-ch04-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "①",
+   "page": 110,
+   "page_label": "100",
+   "refs": [
+    "fnref-ch04-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "②③",
+   "page": 110,
+   "page_label": "100",
+   "refs": [
+    "fnref-ch04-25-1",
+    "fnref-ch04-25-2"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "④",
+   "page": 110,
+   "page_label": "100",
+   "refs": [
+    "fnref-ch04-26-1"
+   ]
+  },
+  {
+   "number": 27,
+   "orig_marker": "①",
+   "page": 111,
+   "page_label": "101",
+   "refs": [
+    "fnref-ch04-27-1"
+   ]
+  },
+  {
+   "number": 28,
+   "orig_marker": "②",
+   "page": 111,
+   "page_label": "101",
+   "refs": [
+    "fnref-ch04-28-1"
+   ]
+  },
+  {
+   "number": 29,
+   "orig_marker": "③",
+   "page": 111,
+   "page_label": "101",
+   "refs": [
+    "fnref-ch04-29-1"
+   ]
+  },
+  {
+   "number": 30,
+   "orig_marker": "①",
+   "page": 112,
+   "page_label": "102",
+   "refs": [
+    "fnref-ch04-30-1"
+   ]
+  },
+  {
+   "number": 31,
+   "orig_marker": "②",
+   "page": 112,
+   "page_label": "102",
+   "refs": [
+    "fnref-ch04-31-1"
+   ]
+  },
+  {
+   "number": 32,
+   "orig_marker": "①",
+   "page": 114,
+   "page_label": "104",
+   "refs": [
+    "fnref-ch04-32-1"
+   ]
+  },
+  {
+   "number": 33,
+   "orig_marker": "②",
+   "page": 114,
+   "page_label": "104",
+   "refs": [
+    "fnref-ch04-33-1"
+   ]
+  },
+  {
+   "number": 34,
+   "orig_marker": "③",
+   "page": 114,
+   "page_label": "104",
+   "refs": [
+    "fnref-ch04-34-1"
+   ]
+  },
+  {
+   "number": 35,
+   "orig_marker": "①",
+   "page": 115,
+   "page_label": "105",
+   "refs": [
+    "fnref-ch04-35-1"
+   ]
+  },
+  {
+   "number": 36,
+   "orig_marker": "①",
+   "page": 116,
+   "page_label": "106",
+   "refs": [
+    "fnref-ch04-36-1"
+   ]
+  },
+  {
+   "number": 37,
+   "orig_marker": "②",
+   "page": 116,
+   "page_label": "106",
+   "refs": [
+    "fnref-ch04-37-1"
+   ]
+  },
+  {
+   "number": 38,
+   "orig_marker": "③",
+   "page": 116,
+   "page_label": "106",
+   "refs": [
+    "fnref-ch04-38-1"
+   ]
+  },
+  {
+   "number": 39,
+   "orig_marker": "①",
+   "page": 117,
+   "page_label": "107",
+   "refs": [
+    "fnref-ch04-39-1"
+   ]
+  }
+ ],
+ "ch05": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 119,
+   "page_label": "109",
+   "refs": [
+    "fnref-ch05-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 119,
+   "page_label": "109",
+   "refs": [
+    "fnref-ch05-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 120,
+   "page_label": "110",
+   "refs": [
+    "fnref-ch05-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 121,
+   "page_label": "111",
+   "refs": [
+    "fnref-ch05-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "①",
+   "page": 122,
+   "page_label": "112",
+   "refs": [
+    "fnref-ch05-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 123,
+   "page_label": "113",
+   "refs": [
+    "fnref-ch05-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "②",
+   "page": 123,
+   "page_label": "113",
+   "refs": [
+    "fnref-ch05-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "①",
+   "page": 124,
+   "page_label": "114",
+   "refs": [
+    "fnref-ch05-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "②",
+   "page": 124,
+   "page_label": "114",
+   "refs": [
+    "fnref-ch05-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 126,
+   "page_label": "116",
+   "refs": [
+    "fnref-ch05-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "②",
+   "page": 126,
+   "page_label": "116",
+   "refs": [
+    "fnref-ch05-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "③",
+   "page": 126,
+   "page_label": "116",
+   "refs": [
+    "fnref-ch05-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 127,
+   "page_label": "117",
+   "refs": [
+    "fnref-ch05-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "②",
+   "page": 127,
+   "page_label": "117",
+   "refs": [
+    "fnref-ch05-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "①",
+   "page": 128,
+   "page_label": "118",
+   "refs": [
+    "fnref-ch05-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 129,
+   "page_label": "119",
+   "refs": [
+    "fnref-ch05-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "①",
+   "page": 130,
+   "page_label": "120",
+   "refs": [
+    "fnref-ch05-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "②",
+   "page": 130,
+   "page_label": "120",
+   "refs": [
+    "fnref-ch05-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "①",
+   "page": 131,
+   "page_label": "121",
+   "refs": [
+    "fnref-ch05-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "①",
+   "page": 132,
+   "page_label": "122",
+   "refs": [
+    "fnref-ch05-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 133,
+   "page_label": "123",
+   "refs": [
+    "fnref-ch05-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "①",
+   "page": 135,
+   "page_label": "125",
+   "refs": [
+    "fnref-ch05-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 136,
+   "page_label": "126",
+   "refs": [
+    "fnref-ch05-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "①",
+   "page": 138,
+   "page_label": "128",
+   "refs": [
+    "fnref-ch05-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "①",
+   "page": 139,
+   "page_label": "129",
+   "refs": [
+    "fnref-ch05-25-1"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "①",
+   "page": 140,
+   "page_label": "130",
+   "refs": [
+    "fnref-ch05-26-1"
+   ]
+  }
+ ],
+ "ch06": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 143,
+   "page_label": "133",
+   "refs": [
+    "fnref-ch06-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 143,
+   "page_label": "133",
+   "refs": [
+    "fnref-ch06-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 144,
+   "page_label": "134",
+   "refs": [
+    "fnref-ch06-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 145,
+   "page_label": "135",
+   "refs": [
+    "fnref-ch06-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "②",
+   "page": 145,
+   "page_label": "135",
+   "refs": [
+    "fnref-ch06-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 149,
+   "page_label": "139",
+   "refs": [
+    "fnref-ch06-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "②",
+   "page": 149,
+   "page_label": "139",
+   "refs": [
+    "fnref-ch06-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "①",
+   "page": 150,
+   "page_label": "140",
+   "refs": [
+    "fnref-ch06-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "①",
+   "page": 151,
+   "page_label": "141",
+   "refs": [
+    "fnref-ch06-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 152,
+   "page_label": "142",
+   "refs": [
+    "fnref-ch06-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "②",
+   "page": 152,
+   "page_label": "142",
+   "refs": [
+    "fnref-ch06-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 155,
+   "page_label": "145",
+   "refs": [
+    "fnref-ch06-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 156,
+   "page_label": "146",
+   "refs": [
+    "fnref-ch06-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "②",
+   "page": 156,
+   "page_label": "146",
+   "refs": [
+    "fnref-ch06-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "③",
+   "page": 156,
+   "page_label": "146",
+   "refs": [
+    "fnref-ch06-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "④",
+   "page": 156,
+   "page_label": "146",
+   "refs": [
+    "fnref-ch06-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "⑤",
+   "page": 156,
+   "page_label": "146",
+   "refs": [
+    "fnref-ch06-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "①",
+   "page": 157,
+   "page_label": "147",
+   "refs": [
+    "fnref-ch06-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "①",
+   "page": 158,
+   "page_label": "148",
+   "refs": [
+    "fnref-ch06-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "②",
+   "page": 158,
+   "page_label": "148",
+   "refs": [
+    "fnref-ch06-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 159,
+   "page_label": "149",
+   "refs": [
+    "fnref-ch06-21-1"
+   ]
+  }
+ ],
+ "ch07": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 160,
+   "page_label": "150",
+   "refs": [
+    "fnref-ch07-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 160,
+   "page_label": "150",
+   "refs": [
+    "fnref-ch07-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 161,
+   "page_label": "151",
+   "refs": [
+    "fnref-ch07-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 162,
+   "page_label": "152",
+   "refs": [
+    "fnref-ch07-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "①",
+   "page": 163,
+   "page_label": "153",
+   "refs": [
+    "fnref-ch07-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "②③",
+   "page": 163,
+   "page_label": "153",
+   "refs": [
+    "fnref-ch07-6-1",
+    "fnref-ch07-6-2"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 164,
+   "page_label": "154",
+   "refs": [
+    "fnref-ch07-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "①",
+   "page": 165,
+   "page_label": "155",
+   "refs": [
+    "fnref-ch07-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "①",
+   "page": 167,
+   "page_label": "157",
+   "refs": [
+    "fnref-ch07-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 168,
+   "page_label": "158",
+   "refs": [
+    "fnref-ch07-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 170,
+   "page_label": "160",
+   "refs": [
+    "fnref-ch07-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 171,
+   "page_label": "161",
+   "refs": [
+    "fnref-ch07-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "②",
+   "page": 171,
+   "page_label": "161",
+   "refs": [
+    "fnref-ch07-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "③",
+   "page": 171,
+   "page_label": "161",
+   "refs": [
+    "fnref-ch07-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "①",
+   "page": 172,
+   "page_label": "162",
+   "refs": [
+    "fnref-ch07-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 173,
+   "page_label": "163",
+   "refs": [
+    "fnref-ch07-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "①",
+   "page": 174,
+   "page_label": "164",
+   "refs": [
+    "fnref-ch07-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "②",
+   "page": 174,
+   "page_label": "164",
+   "refs": [
+    "fnref-ch07-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "③",
+   "page": 174,
+   "page_label": "164",
+   "refs": [
+    "fnref-ch07-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "④",
+   "page": 174,
+   "page_label": "164",
+   "refs": [
+    "fnref-ch07-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 175,
+   "page_label": "165",
+   "refs": [
+    "fnref-ch07-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "②",
+   "page": 175,
+   "page_label": "165",
+   "refs": [
+    "fnref-ch07-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 176,
+   "page_label": "166",
+   "refs": [
+    "fnref-ch07-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "①",
+   "page": 177,
+   "page_label": "167",
+   "refs": [
+    "fnref-ch07-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "①",
+   "page": 178,
+   "page_label": "168",
+   "refs": [
+    "fnref-ch07-25-1"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "①",
+   "page": 179,
+   "page_label": "169",
+   "refs": [
+    "fnref-ch07-26-1"
+   ]
+  }
+ ],
+ "ch08": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 181,
+   "page_label": "171",
+   "refs": [
+    "fnref-ch08-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "①",
+   "page": 182,
+   "page_label": "172",
+   "refs": [
+    "fnref-ch08-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 184,
+   "page_label": "174",
+   "refs": [
+    "fnref-ch08-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①②③",
+   "page": 185,
+   "page_label": "175",
+   "refs": [
+    "fnref-ch08-4-1",
+    "fnref-ch08-4-2",
+    "fnref-ch08-4-3"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "①",
+   "page": 186,
+   "page_label": "176",
+   "refs": [
+    "fnref-ch08-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 187,
+   "page_label": "177",
+   "refs": [
+    "fnref-ch08-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 188,
+   "page_label": "178",
+   "refs": [
+    "fnref-ch08-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "②",
+   "page": 188,
+   "page_label": "178",
+   "refs": [
+    "fnref-ch08-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "③",
+   "page": 188,
+   "page_label": "178",
+   "refs": [
+    "fnref-ch08-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 189,
+   "page_label": "179",
+   "refs": [
+    "fnref-ch08-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 191,
+   "page_label": "181",
+   "refs": [
+    "fnref-ch08-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 192,
+   "page_label": "182",
+   "refs": [
+    "fnref-ch08-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 197,
+   "page_label": "187",
+   "refs": [
+    "fnref-ch08-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 199,
+   "page_label": "189",
+   "refs": [
+    "fnref-ch08-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "②③",
+   "page": 199,
+   "page_label": "189",
+   "refs": [
+    "fnref-ch08-15-1",
+    "fnref-ch08-15-2"
+   ]
+  }
+ ],
+ "ch09": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 202,
+   "page_label": "192",
+   "refs": [
+    "fnref-ch09-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "①",
+   "page": 203,
+   "page_label": "193",
+   "refs": [
+    "fnref-ch09-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "②",
+   "page": 203,
+   "page_label": "193",
+   "refs": [
+    "fnref-ch09-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 204,
+   "page_label": "194",
+   "refs": [
+    "fnref-ch09-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "②",
+   "page": 204,
+   "page_label": "194",
+   "refs": [
+    "fnref-ch09-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "③",
+   "page": 204,
+   "page_label": "194",
+   "refs": [
+    "fnref-ch09-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "④",
+   "page": 204,
+   "page_label": "194",
+   "refs": [
+    "fnref-ch09-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "①",
+   "page": 205,
+   "page_label": "195",
+   "refs": [
+    "fnref-ch09-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "②",
+   "page": 205,
+   "page_label": "195",
+   "refs": [
+    "fnref-ch09-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 206,
+   "page_label": "196",
+   "refs": [
+    "fnref-ch09-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "②",
+   "page": 206,
+   "page_label": "196",
+   "refs": [
+    "fnref-ch09-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 207,
+   "page_label": "197",
+   "refs": [
+    "fnref-ch09-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 211,
+   "page_label": "201",
+   "refs": [
+    "fnref-ch09-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 213,
+   "page_label": "203",
+   "refs": [
+    "fnref-ch09-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "②",
+   "page": 213,
+   "page_label": "203",
+   "refs": [
+    "fnref-ch09-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 216,
+   "page_label": "206",
+   "refs": [
+    "fnref-ch09-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "①",
+   "page": 217,
+   "page_label": "207",
+   "refs": [
+    "fnref-ch09-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "①",
+   "page": 218,
+   "page_label": "208",
+   "refs": [
+    "fnref-ch09-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "②",
+   "page": 218,
+   "page_label": "208",
+   "refs": [
+    "fnref-ch09-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "①",
+   "page": 219,
+   "page_label": "209",
+   "refs": [
+    "fnref-ch09-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "②",
+   "page": 219,
+   "page_label": "209",
+   "refs": [
+    "fnref-ch09-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "③",
+   "page": 219,
+   "page_label": "209",
+   "refs": [
+    "fnref-ch09-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 220,
+   "page_label": "210",
+   "refs": [
+    "fnref-ch09-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "②",
+   "page": 220,
+   "page_label": "210",
+   "refs": [
+    "fnref-ch09-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "①②",
+   "page": 221,
+   "page_label": "211",
+   "refs": [
+    "fnref-ch09-25-1",
+    "fnref-ch09-25-2"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "③",
+   "page": 221,
+   "page_label": "211",
+   "refs": [
+    "fnref-ch09-26-1"
+   ]
+  },
+  {
+   "number": 27,
+   "orig_marker": "①",
+   "page": 222,
+   "page_label": "212",
+   "refs": [
+    "fnref-ch09-27-1"
+   ]
+  }
+ ],
+ "ch10": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 227,
+   "page_label": "217",
+   "refs": [
+    "fnref-ch10-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "①",
+   "page": 228,
+   "page_label": "218",
+   "refs": [
+    "fnref-ch10-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "②",
+   "page": 228,
+   "page_label": "218",
+   "refs": [
+    "fnref-ch10-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 229,
+   "page_label": "219",
+   "refs": [
+    "fnref-ch10-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "①",
+   "page": 231,
+   "page_label": "221",
+   "refs": [
+    "fnref-ch10-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "②",
+   "page": 231,
+   "page_label": "221",
+   "refs": [
+    "fnref-ch10-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "③",
+   "page": 231,
+   "page_label": "221",
+   "refs": [
+    "fnref-ch10-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "①",
+   "page": 232,
+   "page_label": "222",
+   "refs": [
+    "fnref-ch10-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "②",
+   "page": 232,
+   "page_label": "222",
+   "refs": [
+    "fnref-ch10-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 236,
+   "page_label": "226",
+   "refs": [
+    "fnref-ch10-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "②",
+   "page": 236,
+   "page_label": "226",
+   "refs": [
+    "fnref-ch10-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "①",
+   "page": 238,
+   "page_label": "228",
+   "refs": [
+    "fnref-ch10-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "②",
+   "page": 238,
+   "page_label": "228",
+   "refs": [
+    "fnref-ch10-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 239,
+   "page_label": "229",
+   "refs": [
+    "fnref-ch10-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "①",
+   "page": 240,
+   "page_label": "230",
+   "refs": [
+    "fnref-ch10-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "②",
+   "page": 240,
+   "page_label": "230",
+   "refs": [
+    "fnref-ch10-16-1"
+   ]
+  },
+  {
+   "number": 17,
+   "orig_marker": "③",
+   "page": 240,
+   "page_label": "230",
+   "refs": [
+    "fnref-ch10-17-1"
+   ]
+  },
+  {
+   "number": 18,
+   "orig_marker": "④",
+   "page": 240,
+   "page_label": "230",
+   "refs": [
+    "fnref-ch10-18-1"
+   ]
+  },
+  {
+   "number": 19,
+   "orig_marker": "②",
+   "page": 2401,
+   "page_label": "231",
+   "refs": [
+    "fnref-ch10-19-1"
+   ]
+  },
+  {
+   "number": 20,
+   "orig_marker": "①",
+   "page": 2401,
+   "page_label": "231",
+   "refs": [
+    "fnref-ch10-20-1"
+   ]
+  },
+  {
+   "number": 21,
+   "orig_marker": "①",
+   "page": 241,
+   "page_label": "233",
+   "refs": [
+    "fnref-ch10-21-1"
+   ]
+  },
+  {
+   "number": 22,
+   "orig_marker": "②",
+   "page": 241,
+   "page_label": "233",
+   "refs": [
+    "fnref-ch10-22-1"
+   ]
+  },
+  {
+   "number": 23,
+   "orig_marker": "①",
+   "page": 244,
+   "page_label": "234",
+   "refs": [
+    "fnref-ch10-23-1"
+   ]
+  },
+  {
+   "number": 24,
+   "orig_marker": "②",
+   "page": 244,
+   "page_label": "234",
+   "refs": [
+    "fnref-ch10-24-1"
+   ]
+  },
+  {
+   "number": 25,
+   "orig_marker": "①",
+   "page": 245,
+   "page_label": "235",
+   "refs": [
+    "fnref-ch10-25-1"
+   ]
+  },
+  {
+   "number": 26,
+   "orig_marker": "②",
+   "page": 245,
+   "page_label": "235",
+   "refs": [
+    "fnref-ch10-26-1"
+   ]
+  },
+  {
+   "number": 27,
+   "orig_marker": "③",
+   "page": 245,
+   "page_label": "235",
+   "refs": [
+    "fnref-ch10-27-1"
+   ]
+  },
+  {
+   "number": 28,
+   "orig_marker": "①",
+   "page": 246,
+   "page_label": "236",
+   "refs": [
+    "fnref-ch10-28-1"
+   ]
+  },
+  {
+   "number": 29,
+   "orig_marker": "②",
+   "page": 246,
+   "page_label": "236",
+   "refs": [
+    "fnref-ch10-29-1"
+   ]
+  },
+  {
+   "number": 30,
+   "orig_marker": "③",
+   "page": 246,
+   "page_label": "236",
+   "refs": [
+    "fnref-ch10-30-1"
+   ]
+  },
+  {
+   "number": 31,
+   "orig_marker": "①",
+   "page": 247,
+   "page_label": "237",
+   "refs": [
+    "fnref-ch10-31-1"
+   ]
+  },
+  {
+   "number": 32,
+   "orig_marker": "①",
+   "page": 248,
+   "page_label": "238",
+   "refs": [
+    "fnref-ch10-32-1"
+   ]
+  },
+  {
+   "number": 33,
+   "orig_marker": "②",
+   "page": 248,
+   "page_label": "238",
+   "refs": [
+    "fnref-ch10-33-1"
+   ]
+  },
+  {
+   "number": 34,
+   "orig_marker": "①",
+   "page": 249,
+   "page_label": "239",
+   "refs": [
+    "fnref-ch10-34-1"
+   ]
+  },
+  {
+   "number": 35,
+   "orig_marker": "②",
+   "page": 249,
+   "page_label": "239",
+   "refs": [
+    "fnref-ch10-35-1"
+   ]
+  },
+  {
+   "number": 36,
+   "orig_marker": "①",
+   "page": 250,
+   "page_label": "240",
+   "refs": [
+    "fnref-ch10-36-1"
+   ]
+  },
+  {
+   "number": 37,
+   "orig_marker": "①",
+   "page": 251,
+   "page_label": "241",
+   "refs": [
+    "fnref-ch10-37-1"
+   ]
+  }
+ ],
+ "ch11": [
+  {
+   "number": 1,
+   "orig_marker": "①",
+   "page": 254,
+   "page_label": "244",
+   "refs": [
+    "fnref-ch11-1-1"
+   ]
+  },
+  {
+   "number": 2,
+   "orig_marker": "②",
+   "page": 254,
+   "page_label": "244",
+   "refs": [
+    "fnref-ch11-2-1"
+   ]
+  },
+  {
+   "number": 3,
+   "orig_marker": "①",
+   "page": 256,
+   "page_label": "246",
+   "refs": [
+    "fnref-ch11-3-1"
+   ]
+  },
+  {
+   "number": 4,
+   "orig_marker": "①",
+   "page": 257,
+   "page_label": "247",
+   "refs": [
+    "fnref-ch11-4-1"
+   ]
+  },
+  {
+   "number": 5,
+   "orig_marker": "②",
+   "page": 257,
+   "page_label": "247",
+   "refs": [
+    "fnref-ch11-5-1"
+   ]
+  },
+  {
+   "number": 6,
+   "orig_marker": "①",
+   "page": 258,
+   "page_label": "248",
+   "refs": [
+    "fnref-ch11-6-1"
+   ]
+  },
+  {
+   "number": 7,
+   "orig_marker": "①",
+   "page": 261,
+   "page_label": "251",
+   "refs": [
+    "fnref-ch11-7-1"
+   ]
+  },
+  {
+   "number": 8,
+   "orig_marker": "②",
+   "page": 261,
+   "page_label": "251",
+   "refs": [
+    "fnref-ch11-8-1"
+   ]
+  },
+  {
+   "number": 9,
+   "orig_marker": "③",
+   "page": 261,
+   "page_label": "251",
+   "refs": [
+    "fnref-ch11-9-1"
+   ]
+  },
+  {
+   "number": 10,
+   "orig_marker": "①",
+   "page": 262,
+   "page_label": "252",
+   "refs": [
+    "fnref-ch11-10-1"
+   ]
+  },
+  {
+   "number": 11,
+   "orig_marker": "①",
+   "page": 264,
+   "page_label": "254",
+   "refs": [
+    "fnref-ch11-11-1"
+   ]
+  },
+  {
+   "number": 12,
+   "orig_marker": "②",
+   "page": 264,
+   "page_label": "254",
+   "refs": [
+    "fnref-ch11-12-1"
+   ]
+  },
+  {
+   "number": 13,
+   "orig_marker": "①",
+   "page": 266,
+   "page_label": "256",
+   "refs": [
+    "fnref-ch11-13-1"
+   ]
+  },
+  {
+   "number": 14,
+   "orig_marker": "①",
+   "page": 268,
+   "page_label": "258",
+   "refs": [
+    "fnref-ch11-14-1"
+   ]
+  },
+  {
+   "number": 15,
+   "orig_marker": "②",
+   "page": 268,
+   "page_label": "258",
+   "refs": [
+    "fnref-ch11-15-1"
+   ]
+  },
+  {
+   "number": 16,
+   "orig_marker": "①",
+   "page": 270,
+   "page_label": "260",
+   "refs": [
+    "fnref-ch11-16-1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "ok": true,
+ "base_entries": 66,
+ "lead_entries": 47,
+ "merged_entries": 92,
+ "applied": [
+  {
+   "id": "ch03-b067",
+   "field": "replace",
+   "old": "而是同时时工资相并实行"
+  },
+  {
+   "id": "ch05-b058",
+   "field": "replace",
+   "old": "(P)"
+  },
+  {
+   "id": "ch06-b116",
+   "field": "text"
+  },
+  {
+   "id": "ch07-b005",
+   "field": "replace",
+   "old": "v 代表工人所创造的价值，m 则是剩余价值"
+  },
+  {
+   "id": "ch07-b005",
+   "field": "replace",
+   "old": "那么剩下的"
+  },
+  {
+   "id": "ch07-b022",
+   "field": "replace",
+   "old": "区别看不出来，所以在生产过程中"
+  },
+  {
+   "id": "ch07-b025",
+   "field": "replace",
+   "old": "利润便好像是商品售卖价格"
+  },
+  {
+   "id": "fn-ch07-22",
+   "field": "replace",
+   "old": "i 同上书，第249页。"
+  },
+  {
+   "id": "ch08-b092",
+   "field": "replace",
+   "old": "在资本王又初期"
+  },
+  {
+   "id": "ch08-b092",
+   "field": "replace",
+   "old": "产品王要是在产地附近"
+  },
+  {
+   "id": "ch08-b103",
+   "field": "replace",
+   "old": "这种 “买空卖空” 的投机活动"
+  },
+  {
+   "id": "ch09-b066",
+   "field": "replace",
+   "old": "其他的信息形式"
+  },
+  {
+   "id": "ch09-b070",
+   "field": "replace",
+   "old": "银行业历史先驱"
+  },
+  {
+   "id": "ch09-b107",
+   "field": "replace",
+   "old": "对它的所有者来说它似乎是资本"
+  },
+  {
+   "id": "ch09-b115",
+   "field": "replace",
+   "old": "诈取诈骗"
+  },
+  {
+   "id": "ch09-b137",
+   "field": "replace",
+   "old": "产品生产和分配的计算机机关"
+  },
+  {
+   "id": "ch10-b009",
+   "field": "replace",
+   "old": "在土地制度改革后"
+  },
+  {
+   "id": "ch10-b050",
+   "field": "replace",
+   "old": "级差地租I。"
+  },
+  {
+   "id": "ch10-b064",
+   "field": "replace",
+   "old": "这些。这里的距离"
+  },
+  {
+   "id": "ch10-b064",
+   "field": "replace",
+   "old": "级差地租I。"
+  },
+  {
+   "id": "ch10-b066",
+   "field": "replace",
+   "old": "级差地租 I。"
+  },
+  {
+   "id": "ch10-b069",
+   "field": "replace",
+   "old": "就有形成级差地租I的自然基础"
+  },
+  {
+   "id": "ch10-b069",
+   "field": "replace",
+   "old": "如我们已经说明的，级差地租I既可以在"
+  },
+  {
+   "id": "ch10-b069",
+   "field": "replace",
+   "old": "马克思在分析了形成级差地租I的各种场合"
+  },
+  {
+   "id": "ch10-b118",
+   "field": "replace",
+   "old": "农产品的的生产"
+  },
+  {
+   "id": "fn-ch10-13",
+   "field": "replace",
+   "old": "ìng《马克思恩格斯全集》"
+  },
+  {
+   "id": "ch11-b007",
+   "field": "replace",
+   "old": "都好像是荒唐现象"
+  },
+  {
+   "id": "ch11-b114",
+   "field": "replace",
+   "old": "召又斯（1935—1882年）"
+  },
+  {
+   "id": "ch11-b114",
+   "field": "replace",
+   "old": "达企图用自然现象"
+  },
+  {
+   "id": "ch11-b130",
+   "field": "replace",
+   "old": "的呢?"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "ch03-b020",
+   "old": "古典经经济学虽然",
+   "reason": "spans pagebreak/math segment (handled by lead override)"
+  }
+ ],
+ "errors": []
+}

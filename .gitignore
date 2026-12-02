@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Local-only: source PDF, 300 DPI page renders, OCR model env, long design notes
+.local/
+.ocr-bench/
+*.pdf
+pages/
+
+# Generated during a build (recreate with ./build.sh)
+build/
+preview_xhtml/
+__pycache__/
+*.pyc
+.venv/
+
+# Proofreading material derived from the reference EPUB / page scans
+**/reports/proof/
+**/reports/_ref_tmp/
+**/reports/preview/
+examples/*/supplement/photos/
+
+# Third-party epubcheck; fetch with scripts/fetch-epubcheck.sh
+tools/epubcheck/

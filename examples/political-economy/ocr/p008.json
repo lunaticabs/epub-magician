@@ -1,0 +1,280 @@
+{
+ "res": {
+  "input_path": "pages/p008.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3049,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     255,
+     263,
+     529,
+     620
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      255.0,
+      263.0
+     ],
+     [
+      529.0,
+      263.0
+     ],
+     [
+      529.0,
+      620.0
+     ],
+     [
+      255.0,
+      620.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "目 录",
+    "block_bbox": [
+     1127,
+     424,
+     1391,
+     501
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1127.0,
+      424.0
+     ],
+     [
+      1391.0,
+      424.0
+     ],
+     [
+      1391.0,
+      501.0
+     ],
+     [
+      1127.0,
+      501.0
+     ]
+    ]
+   },
+   {
+    "block_label": "content",
+    "block_content": "",
+    "block_bbox": [
+     527,
+     509,
+     1984,
+     557
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      527.0,
+      509.0
+     ],
+     [
+      1984.0,
+      509.0
+     ],
+     [
+      1984.0,
+      557.0
+     ],
+     [
+      527.0,
+      557.0
+     ]
+    ]
+   },
+   {
+    "block_label": "content",
+    "block_content": "第一章 商品和货币 ..... 1\n第一节 商品是资本主义经济的细胞 ..... 1\n第二节 商品的二因素：使用价值和价值 ..... 3\n第三节 生产商品的劳动的二重性：具体劳动和抽象劳动 ..... 6\n第四节 价值形态的发展。货币的起源和本质 ..... 11\n第五节 货币的职能 ..... 19\n第六节 价值规律是商品生产的经济规律 ..... 27\n第七节 商品的拜物教性质 ..... 30\n第八节 对资产阶级价值和货币理论的批判 ..... 32\n第二章 资本和剩余价值 ..... 39\n第一节 由货币到资本的转化 ..... 39\n第二节 劳动过程和价值增殖过程 ..... 43\n第三节 资本的本质。不变资本和可变资本 ..... 48\n第四节 绝对剩余价值的生产。无产阶级争取缩短工作日的斗争 ..... 51\n第五节 相对剩余价值的生产 ..... 55\n第六节 相对剩余价值生产的发展过程 ..... 58\n第三章 工资 ..... 66\n第一节 工资的实质 ..... 66\n第二节 工资形式 ..... 69\n第三节 决定工资水平的各种因素和工资水平的变动趋势 ..... 75\n第四节 无产阶级争取提高工资的斗争 ..... 79",
+    "block_bbox": [
+     253,
+     1341,
+     1998,
+     2712
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      253.0,
+      1341.0
+     ],
+     [
+      1998.0,
+      1341.0
+     ],
+     [
+      1998.0,
+      2712.0
+     ],
+     [
+      253.0,
+      2712.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.9274554252624512,
+     "coordinate": [
+      255,
+      263,
+      529,
+      620
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       255.0,
+       263.0
+      ],
+      [
+       529.0,
+       263.0
+      ],
+      [
+       529.0,
+       620.0
+      ],
+      [
+       255.0,
+       620.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8654093742370605,
+     "coordinate": [
+      1127,
+      424,
+      1391,
+      501
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1127.0,
+       424.0
+      ],
+      [
+       1391.0,
+       424.0
+      ],
+      [
+       1391.0,
+       501.0
+      ],
+      [
+       1127.0,
+       501.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 4,
+     "label": "content",
+     "score": 0.6778692603111267,
+     "coordinate": [
+      527,
+      509,
+      1984,
+      557
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       527.0,
+       509.0
+      ],
+      [
+       1984.0,
+       509.0
+      ],
+      [
+       1984.0,
+       557.0
+      ],
+      [
+       527.0,
+       557.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 4,
+     "label": "content",
+     "score": 0.981028139591217,
+     "coordinate": [
+      253,
+      1341,
+      1998,
+      2712
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       253.0,
+       1341.0
+      ],
+      [
+       1998.0,
+       1341.0
+      ],
+      [
+       1998.0,
+       2712.0
+      ],
+      [
+       253.0,
+       2712.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

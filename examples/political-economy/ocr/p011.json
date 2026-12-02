@@ -1,0 +1,585 @@
+{
+ "res": {
+  "input_path": "pages/p011.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     277,
+     287,
+     551,
+     644
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      277.0,
+      287.0
+     ],
+     [
+      551.0,
+      287.0
+     ],
+     [
+      551.0,
+      644.0
+     ],
+     [
+      277.0,
+      644.0
+     ]
+    ]
+   },
+   {
+    "block_label": "header",
+    "block_content": "第一章",
+    "block_bbox": [
+     1176,
+     444,
+     1385,
+     509
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1176.0,
+      444.0
+     ],
+     [
+      1385.0,
+      444.0
+     ],
+     [
+      1385.0,
+      509.0
+     ],
+     [
+      1176.0,
+      509.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "商品和货币",
+    "block_bbox": [
+     1088,
+     690,
+     1475,
+     772
+    ],
+    "block_id": 2,
+    "block_order": 1,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1088.0,
+      690.0
+     ],
+     [
+      1475.0,
+      690.0
+     ],
+     [
+      1475.0,
+      772.0
+     ],
+     [
+      1088.0,
+      772.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 商品是资本主义经济的细胞",
+    "block_bbox": [
+     668,
+     1452,
+     1620,
+     1521
+    ],
+    "block_id": 3,
+    "block_order": 2,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      668.0,
+      1452.0
+     ],
+     [
+      1620.0,
+      1452.0
+     ],
+     [
+      1620.0,
+      1521.0
+     ],
+     [
+      668.0,
+      1521.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "马克思分析资本主义的经济制度，是从商品开始的。他首先分析了商品、货币这样一些比较简单的、抽象的范畴，进而分析了资本、剩余价值这些比较复杂的范畴，最后上升到利润、利息和地租等复杂的、具体的范畴。通过这样的分析，全面地阐明了资本主义的经济关系，提示了资本主义经济的发展规律。",
+    "block_bbox": [
+     279,
+     1622,
+     2015,
+     1871
+    ],
+    "block_id": 4,
+    "block_order": 3,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      279.0,
+      1622.0
+     ],
+     [
+      2015.0,
+      1622.0
+     ],
+     [
+      2015.0,
+      1871.0
+     ],
+     [
+      279.0,
+      1871.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "马克思之所以从商品入手分析资本主义，是有充分的科学道理的。商品是资本主义社会中最常见、最普遍的现象，是资本主义经济的最单纯、最基本的因素，是它的经济细胞。只有运用从商品入手的逻辑方法，才能够正确地阐明资本主义经济的实质及其运动规律。关于这一点，马克思在《资本论》第一卷的开头明确地写道：“资本主义生产方式占统治地位的社会的财富，表现为‘庞大的商品堆积’，单个的商品表现为这种财富的元素形式。因此，我们的研究就从分析商品开始。” $ ^{①} $",
+    "block_bbox": [
+     279,
+     1883,
+     2019,
+     2261
+    ],
+    "block_id": 5,
+    "block_order": 4,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      279.0,
+      1883.0
+     ],
+     [
+      2019.0,
+      1883.0
+     ],
+     [
+      2019.0,
+      2261.0
+     ],
+     [
+      279.0,
+      2261.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "商品生产的出现，要比资本主义早得多。但是，只有在资本主义社会中，它才发展成为普遍的、占统治地位的生产形式。资本主义生产是最发达的商品生产，是商品生产的最高形式。在资本主义制度下，一切都成了商品，到处都被买卖的原则支配着。在这里，不仅劳动产品成了商品，就连人们的劳动力、人们的血汗，甚至人们的名誉和良心，都成了买卖的对象。商品关系已经渗透到社会生活的各个领域，它是这个社会的最大量和最普遍",
+    "block_bbox": [
+     283,
+     2275,
+     2022,
+     2591
+    ],
+    "block_id": 6,
+    "block_order": 5,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      283.0,
+      2275.0
+     ],
+     [
+      2022.0,
+      2275.0
+     ],
+     [
+      2022.0,
+      2591.0
+     ],
+     [
+      283.0,
+      2591.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "①《马克思恩格斯全集》，第23卷，第47页，北京，人民出版社，1972。",
+    "block_bbox": [
+     350,
+     2675,
+     1446,
+     2721
+    ],
+    "block_id": 7,
+    "block_order": null,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      350.0,
+      2675.0
+     ],
+     [
+      1446.0,
+      2675.0
+     ],
+     [
+      1446.0,
+      2721.0
+     ],
+     [
+      350.0,
+      2721.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "1",
+    "block_bbox": [
+     1960,
+     2738,
+     1986,
+     2775
+    ],
+    "block_id": 8,
+    "block_order": null,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      1960.0,
+      2738.0
+     ],
+     [
+      1985.0,
+      2738.0
+     ],
+     [
+      1985.0,
+      2774.0
+     ],
+     [
+      1960.0,
+      2774.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.8749253749847412,
+     "coordinate": [
+      277,
+      287,
+      551,
+      644
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       277.0,
+       287.0
+      ],
+      [
+       551.0,
+       287.0
+      ],
+      [
+       551.0,
+       644.0
+      ],
+      [
+       277.0,
+       644.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 12,
+     "label": "header",
+     "score": 0.6661052107810974,
+     "coordinate": [
+      1176,
+      444,
+      1385,
+      509
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1176.0,
+       444.0
+      ],
+      [
+       1385.0,
+       444.0
+      ],
+      [
+       1385.0,
+       509.0
+      ],
+      [
+       1176.0,
+       509.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8267687559127808,
+     "coordinate": [
+      1088,
+      690,
+      1475,
+      772
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1088.0,
+       690.0
+      ],
+      [
+       1475.0,
+       690.0
+      ],
+      [
+       1475.0,
+       772.0
+      ],
+      [
+       1088.0,
+       772.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8857563734054565,
+     "coordinate": [
+      668,
+      1452,
+      1620,
+      1521
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       668.0,
+       1452.0
+      ],
+      [
+       1620.0,
+       1452.0
+      ],
+      [
+       1620.0,
+       1521.0
+      ],
+      [
+       668.0,
+       1521.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.947646975517273,
+     "coordinate": [
+      279,
+      1622,
+      2015,
+      1871
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       279.0,
+       1622.0
+      ],
+      [
+       2015.0,
+       1622.0
+      ],
+      [
+       2015.0,
+       1871.0
+      ],
+      [
+       279.0,
+       1871.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9582089781761169,
+     "coordinate": [
+      279,
+      1883,
+      2019,
+      2261
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       279.0,
+       1883.0
+      ],
+      [
+       2019.0,
+       1883.0
+      ],
+      [
+       2019.0,
+       2261.0
+      ],
+      [
+       279.0,
+       2261.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9593068361282349,
+     "coordinate": [
+      283,
+      2275,
+      2022,
+      2591
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       283.0,
+       2275.0
+      ],
+      [
+       2022.0,
+       2275.0
+      ],
+      [
+       2022.0,
+       2591.0
+      ],
+      [
+       283.0,
+       2591.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.9019761085510254,
+     "coordinate": [
+      350,
+      2675,
+      1446,
+      2721
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       350.0,
+       2675.0
+      ],
+      [
+       1446.0,
+       2675.0
+      ],
+      [
+       1446.0,
+       2721.0
+      ],
+      [
+       350.0,
+       2721.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.6391772031784058,
+     "coordinate": [
+      1960,
+      2738,
+      1986,
+      2775
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       1960.0,
+       2738.0
+      ],
+      [
+       1985.0,
+       2738.0
+      ],
+      [
+       1985.0,
+       2774.0
+      ],
+      [
+       1960.0,
+       2774.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "res": {
+  "input_path": "pages/p048.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "纸币流通的场合，由于纸币所代表的价值会随其数量的过多或过少而发生变化，因而就给人们一种印象，似乎纸币“价值”的大小完全由其数量来决定。但实际上并非如此。纸币的“价值”并不是单纯地取决于它的数量，而是由流通中的纸币量与流通所必需的金属货币量二者的对比决定的。可见，“货币数量论”所反映的只是纸币流通的一些表面现象，它并没有阐明纸币流通的本质。",
+    "block_bbox": [
+     256,
+     251,
+     1995,
+     563
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      256.0,
+      251.0
+     ],
+     [
+      1995.0,
+      251.0
+     ],
+     [
+      1995.0,
+      563.0
+     ],
+     [
+      256.0,
+      563.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "“货币数量论”和“货币名目论”一样，也是现代资产阶级实行通货膨胀政策以掠夺广大人民的“理论根据”。凯恩斯这个垄断资本的忠实奴仆，也曾经是一个“货币数量论”的鼓吹者。他异想天开地认为，既然商品价格取决于货币数量，因而国家就可以用调节货币数量的办法来控制商品价格，并进而调节整个资本主义经济。但后来，凯恩斯却强调用财政政策来代替货币政策，以实现消灭经济危机的目的。接下来，美国又流行着以米尔顿·弗里德曼（1912—2006）为代表的所谓“新货币主义”，这也是一种特殊的“货币数量论”。这种“理论”针对凯恩斯的财政政策，重谈货币政策在反对危机和通货膨胀中的重要意义，对美国的经济政策有很大影响。可是，资产阶级国家所进行的种种“调节”，总是事与愿违，经济危机不但没有被消灭，反而爆发得更加频繁和更具有破坏性。资本主义国家的经济现实无情地粉碎了资产阶级学者的种种辩护论调。",
+    "block_bbox": [
+     258,
+     574,
+     2001,
+     1209
+    ],
+    "block_id": 1,
+    "block_order": 2,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      258.0,
+      574.0
+     ],
+     [
+      2001.0,
+      574.0
+     ],
+     [
+      2001.0,
+      1209.0
+     ],
+     [
+      258.0,
+      1209.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "38",
+    "block_bbox": [
+     306,
+     2717,
+     352,
+     2755
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      306.0,
+      2717.0
+     ],
+     [
+      352.0,
+      2717.0
+     ],
+     [
+      352.0,
+      2755.0
+     ],
+     [
+      306.0,
+      2755.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9491025805473328,
+     "coordinate": [
+      256,
+      251,
+      1995,
+      563
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       256.0,
+       251.0
+      ],
+      [
+       1995.0,
+       251.0
+      ],
+      [
+       1995.0,
+       563.0
+      ],
+      [
+       256.0,
+       563.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9637266397476196,
+     "coordinate": [
+      258,
+      574,
+      2001,
+      1209
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       258.0,
+       574.0
+      ],
+      [
+       2001.0,
+       574.0
+      ],
+      [
+       2001.0,
+       1209.0
+      ],
+      [
+       258.0,
+       1209.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7335785031318665,
+     "coordinate": [
+      306,
+      2717,
+      352,
+      2755
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       306.0,
+       2717.0
+      ],
+      [
+       352.0,
+       2717.0
+      ],
+      [
+       352.0,
+       2755.0
+      ],
+      [
+       306.0,
+       2755.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

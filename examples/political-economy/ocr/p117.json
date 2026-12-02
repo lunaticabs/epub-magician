@@ -1,0 +1,219 @@
+{
+ "res": {
+  "input_path": "pages/p117.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "建立了社会主义制度。在那些无产阶级革命尚未取得胜利的国家里，无产阶级和其他被剥削、被压迫的阶级也正在为摆脱资本主义的剥削和奴役而进行着坚持不懈的斗争。不管帝国主义如何挣扎和阻挠，资本主义制度总逃脱不了灭亡的命运，而社会主义、共产主义制度终将在全世界范围内获得完全的胜利。毛泽东同志指出：“社会主义制度终究要代替资本主义制度，这是一个不以人们自己的意志为转移的客观规律。不管反动派怎样企图阻止历史车轮的前进，革命或迟或早总会发生，并且将必然取得胜利。” $ ^{①} $",
+    "block_bbox": [
+     270,
+     260,
+     2011,
+     641
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      270.0,
+      260.0
+     ],
+     [
+      2011.0,
+      260.0
+     ],
+     [
+      2011.0,
+      641.0
+     ],
+     [
+      270.0,
+      641.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "① 毛泽东：《在苏联最高苏维埃庆祝伟大的十月社会主义革命四十周年会议上的讲话》，第5页，北京，人民出版社，1957。",
+    "block_bbox": [
+     278,
+     2616,
+     2014,
+     2711
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      278.0,
+      2616.0
+     ],
+     [
+      2014.0,
+      2616.0
+     ],
+     [
+      2014.0,
+      2711.0
+     ],
+     [
+      278.0,
+      2711.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "107",
+    "block_bbox": [
+     1917,
+     2728,
+     1984,
+     2768
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1917.0,
+      2728.0
+     ],
+     [
+      1984.0,
+      2728.0
+     ],
+     [
+      1984.0,
+      2768.0
+     ],
+     [
+      1917.0,
+      2768.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9485499858856201,
+     "coordinate": [
+      270,
+      260,
+      2011,
+      641
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       270.0,
+       260.0
+      ],
+      [
+       2011.0,
+       260.0
+      ],
+      [
+       2011.0,
+       641.0
+      ],
+      [
+       270.0,
+       641.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.8960076570510864,
+     "coordinate": [
+      278,
+      2616,
+      2014,
+      2711
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       278.0,
+       2616.0
+      ],
+      [
+       2014.0,
+       2616.0
+      ],
+      [
+       2014.0,
+       2711.0
+      ],
+      [
+       278.0,
+       2711.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7638633251190186,
+     "coordinate": [
+      1917,
+      2728,
+      1984,
+      2768
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       1917.0,
+       2728.0
+      ],
+      [
+       1984.0,
+       2728.0
+      ],
+      [
+       1984.0,
+       2768.0
+      ],
+      [
+       1917.0,
+       2768.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

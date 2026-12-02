@@ -1,0 +1,736 @@
+{
+ "res": {
+  "input_path": "pages/p002.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3049,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "doc_title",
+    "block_content": "Political Economy",
+    "block_bbox": [
+     224,
+     740,
+     1917,
+     909
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      224.12347412109375,
+      726.1515502929688
+     ],
+     [
+      1916.809326171875,
+      741.2468872070312
+     ],
+     [
+      1915.321533203125,
+      908.0831909179688
+     ],
+     [
+      222.63568115234375,
+      892.9878540039062
+     ]
+    ]
+   },
+   {
+    "block_label": "image",
+    "block_content": "",
+    "block_bbox": [
+     935,
+     1183,
+     1236,
+     1299
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      935.0,
+      1183.0
+     ],
+     [
+      1236.0,
+      1183.0
+     ],
+     [
+      1236.0,
+      1299.0
+     ],
+     [
+      935.0,
+      1299.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "如果您想了解经济方面图书的信息，请点击以下网址：",
+    "block_bbox": [
+     472,
+     1393,
+     1694,
+     1463
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      472.0,
+      1393.0
+     ],
+     [
+      1694.0,
+      1393.0
+     ],
+     [
+      1694.0,
+      1463.0
+     ],
+     [
+      472.0,
+      1463.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "www.crup.com.cn/jingji",
+    "block_bbox": [
+     836,
+     1494,
+     1362,
+     1552
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      836.0,
+      1494.0
+     ],
+     [
+      1362.0,
+      1494.0
+     ],
+     [
+      1362.0,
+      1552.0
+     ],
+     [
+      836.0,
+      1552.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "策划编辑 陈 静\n责任编辑 陈 静\n封面设计 李亚莉",
+    "block_bbox": [
+     163,
+     2471,
+     537,
+     2645
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      163.0,
+      2471.0
+     ],
+     [
+      537.0,
+      2471.0
+     ],
+     [
+      537.0,
+      2645.0
+     ],
+     [
+      163.0,
+      2645.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "ISBN 978-7-300-13772-8",
+    "block_bbox": [
+     1591,
+     2482,
+     1940,
+     2512
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      1591.0,
+      2482.0
+     ],
+     [
+      1940.0,
+      2482.0
+     ],
+     [
+      1940.0,
+      2512.0
+     ],
+     [
+      1591.0,
+      2512.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "ISBN 978-7-300-13772-8",
+    "block_bbox": [
+     173,
+     2829,
+     734,
+     2883
+    ],
+    "block_id": 6,
+    "block_order": 6,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      173.0,
+      2829.0
+     ],
+     [
+      734.0,
+      2829.0
+     ],
+     [
+      734.0,
+      2883.0
+     ],
+     [
+      173.0,
+      2883.0
+     ]
+    ]
+   },
+   {
+    "block_label": "image",
+    "block_content": "",
+    "block_bbox": [
+     1601,
+     2505,
+     1944,
+     2747
+    ],
+    "block_id": 7,
+    "block_order": null,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      1601.0,
+      2521.0
+     ],
+     [
+      1943.0,
+      2521.0
+     ],
+     [
+      1943.0,
+      2746.0
+     ],
+     [
+      1601.0,
+      2746.0
+     ]
+    ]
+   },
+   {
+    "block_label": "vision_footnote",
+    "block_content": "9 \"787300\" 137728\" >",
+    "block_bbox": [
+     1589,
+     2735,
+     1946,
+     2769
+    ],
+    "block_id": 8,
+    "block_order": null,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      1589.0,
+      2735.0
+     ],
+     [
+      1946.0,
+      2735.0
+     ],
+     [
+      1946.0,
+      2769.0
+     ],
+     [
+      1589.0,
+      2769.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "定价：32.00元",
+    "block_bbox": [
+     1621,
+     2812,
+     1927,
+     2869
+    ],
+    "block_id": 9,
+    "block_order": 7,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      1621.0,
+      2812.0
+     ],
+     [
+      1927.0,
+      2812.0
+     ],
+     [
+      1927.0,
+      2869.0
+     ],
+     [
+      1621.0,
+      2869.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 6,
+     "label": "doc_title",
+     "score": 0.46580055356025696,
+     "coordinate": [
+      224,
+      740,
+      1917,
+      909
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       224.12347412109375,
+       726.1515502929688
+      ],
+      [
+       1916.809326171875,
+       741.2468872070312
+      ],
+      [
+       1915.321533203125,
+       908.0831909179688
+      ],
+      [
+       222.63568115234375,
+       892.9878540039062
+      ]
+     ]
+    },
+    {
+     "cls_id": 14,
+     "label": "image",
+     "score": 0.35685989260673523,
+     "coordinate": [
+      935,
+      1183,
+      1236,
+      1299
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       935.0,
+       1183.0
+      ],
+      [
+       1236.0,
+       1183.0
+      ],
+      [
+       1236.0,
+       1299.0
+      ],
+      [
+       935.0,
+       1299.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.6338517069816589,
+     "coordinate": [
+      472,
+      1393,
+      1694,
+      1463
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       472.0,
+       1393.0
+      ],
+      [
+       1694.0,
+       1393.0
+      ],
+      [
+       1694.0,
+       1463.0
+      ],
+      [
+       472.0,
+       1463.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.686462938785553,
+     "coordinate": [
+      836,
+      1494,
+      1362,
+      1552
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       836.0,
+       1494.0
+      ],
+      [
+       1362.0,
+       1494.0
+      ],
+      [
+       1362.0,
+       1552.0
+      ],
+      [
+       836.0,
+       1552.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.5058045387268066,
+     "coordinate": [
+      165,
+      2473,
+      533,
+      2529
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       165.0,
+       2473.0
+      ],
+      [
+       533.0,
+       2473.0
+      ],
+      [
+       533.0,
+       2529.0
+      ],
+      [
+       165.0,
+       2529.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.32727760076522827,
+     "coordinate": [
+      163,
+      2471,
+      537,
+      2645
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       163.0,
+       2471.0
+      ],
+      [
+       537.0,
+       2471.0
+      ],
+      [
+       537.0,
+       2645.0
+      ],
+      [
+       163.0,
+       2645.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.450945645570755,
+     "coordinate": [
+      165,
+      2533,
+      535,
+      2587
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       165.0,
+       2533.0
+      ],
+      [
+       535.0,
+       2533.0
+      ],
+      [
+       535.0,
+       2587.0
+      ],
+      [
+       165.0,
+       2587.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.5069345235824585,
+     "coordinate": [
+      166,
+      2590,
+      533,
+      2645
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       166.0,
+       2590.0
+      ],
+      [
+       533.0,
+       2590.0
+      ],
+      [
+       533.0,
+       2645.0
+      ],
+      [
+       166.0,
+       2645.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.3986623287200928,
+     "coordinate": [
+      1591,
+      2482,
+      1940,
+      2512
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       1591.0,
+       2482.0
+      ],
+      [
+       1940.0,
+       2482.0
+      ],
+      [
+       1940.0,
+       2512.0
+      ],
+      [
+       1591.0,
+       2512.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.7103669047355652,
+     "coordinate": [
+      173,
+      2829,
+      734,
+      2883
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       173.0,
+       2829.0
+      ],
+      [
+       734.0,
+       2829.0
+      ],
+      [
+       734.0,
+       2883.0
+      ],
+      [
+       173.0,
+       2883.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 14,
+     "label": "image",
+     "score": 0.6839902400970459,
+     "coordinate": [
+      1601,
+      2505,
+      1944,
+      2747
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1601.0,
+       2521.0
+      ],
+      [
+       1943.0,
+       2521.0
+      ],
+      [
+       1943.0,
+       2746.0
+      ],
+      [
+       1601.0,
+       2746.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 24,
+     "label": "vision_footnote",
+     "score": 0.5234932899475098,
+     "coordinate": [
+      1589,
+      2735,
+      1946,
+      2769
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1589.0,
+       2735.0
+      ],
+      [
+       1946.0,
+       2735.0
+      ],
+      [
+       1946.0,
+       2769.0
+      ],
+      [
+       1589.0,
+       2769.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.5921339988708496,
+     "coordinate": [
+      1621,
+      2812,
+      1927,
+      2869
+     ],
+     "order": 10,
+     "polygon_points": [
+      [
+       1621.0,
+       2812.0
+      ],
+      [
+       1927.0,
+       2812.0
+      ],
+      [
+       1927.0,
+       2869.0
+      ],
+      [
+       1621.0,
+       2869.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

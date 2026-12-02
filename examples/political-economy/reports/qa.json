@@ -1,0 +1,478 @@
+{
+ "ok": true,
+ "scope": "政治经济学概论（第三版）：OCR 版，收录封面、扉页、目录、序言及第一至十一章。",
+ "ir": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+   "chapters": [
+    {
+     "id": "preface",
+     "blocks": 10,
+     "notes": 6,
+     "note_refs": 6,
+     "pagebreaks": 3,
+     "math": 1,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch01",
+     "blocks": 259,
+     "notes": 46,
+     "note_refs": 50,
+     "pagebreaks": 38,
+     "math": 9,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch02",
+     "blocks": 181,
+     "notes": 32,
+     "note_refs": 32,
+     "pagebreaks": 27,
+     "math": 20,
+     "figures": 0,
+     "diagrams": 3,
+     "tables": 0
+    },
+    {
+     "id": "ch03",
+     "blocks": 96,
+     "notes": 23,
+     "note_refs": 25,
+     "pagebreaks": 16,
+     "math": 6,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch04",
+     "blocks": 179,
+     "notes": 39,
+     "note_refs": 41,
+     "pagebreaks": 26,
+     "math": 9,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 2
+    },
+    {
+     "id": "ch05",
+     "blocks": 171,
+     "notes": 26,
+     "note_refs": 26,
+     "pagebreaks": 24,
+     "math": 69,
+     "figures": 0,
+     "diagrams": 1,
+     "tables": 1
+    },
+    {
+     "id": "ch06",
+     "blocks": 136,
+     "notes": 21,
+     "note_refs": 21,
+     "pagebreaks": 18,
+     "math": 61,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch07",
+     "blocks": 127,
+     "notes": 26,
+     "note_refs": 27,
+     "pagebreaks": 20,
+     "math": 24,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 5
+    },
+    {
+     "id": "ch08",
+     "blocks": 131,
+     "notes": 15,
+     "note_refs": 18,
+     "pagebreaks": 21,
+     "math": 21,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch09",
+     "blocks": 159,
+     "notes": 27,
+     "note_refs": 28,
+     "pagebreaks": 25,
+     "math": 13,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    },
+    {
+     "id": "ch10",
+     "blocks": 152,
+     "notes": 37,
+     "note_refs": 37,
+     "pagebreaks": 27,
+     "math": 17,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 7
+    },
+    {
+     "id": "ch11",
+     "blocks": 134,
+     "notes": 16,
+     "note_refs": 16,
+     "pagebreaks": 19,
+     "math": 3,
+     "figures": 0,
+     "diagrams": 0,
+     "tables": 0
+    }
+   ],
+   "blocks": 1735,
+   "notes": 314,
+   "note_refs": 327,
+   "pagebreaks": 264
+  }
+ },
+ "render": {
+  "chapters": [
+   "preface",
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11"
+  ],
+  "mathml": {
+   "preface": true,
+   "ch01": true,
+   "ch02": true,
+   "ch03": true,
+   "ch04": true,
+   "ch05": true,
+   "ch06": true,
+   "ch07": true,
+   "ch08": true,
+   "ch09": true,
+   "ch10": true,
+   "ch11": true
+  },
+  "math_fallbacks": [],
+  "exchange_diagrams": 3,
+  "overrides_applied": [
+   "ch01-b036",
+   "ch01-b049",
+   "ch01-b118",
+   "ch01-b123",
+   "ch01-b127",
+   "ch01-b130",
+   "ch01-b170",
+   "ch01-b198",
+   "ch02-b032",
+   "ch02-b040",
+   "ch03-b011",
+   "ch03-b020",
+   "ch03-b027",
+   "ch03-b050",
+   "ch03-b067",
+   "ch03-b076",
+   "ch03-b093",
+   "ch04-b056",
+   "ch04-b069",
+   "ch04-b073",
+   "ch04-b078",
+   "ch04-b093",
+   "ch04-b094",
+   "ch04-b147",
+   "ch04-b148",
+   "ch05-b005",
+   "ch05-b015",
+   "ch05-b023",
+   "ch05-b025",
+   "ch05-b031",
+   "ch05-b033",
+   "ch05-b036",
+   "ch05-b041",
+   "ch05-b042",
+   "ch05-b049",
+   "ch05-b053",
+   "ch05-b057",
+   "ch05-b058",
+   "ch05-b060",
+   "ch05-b080",
+   "ch05-b114",
+   "ch05-b144",
+   "ch06-b001",
+   "ch06-b006",
+   "ch06-b010",
+   "ch06-b012",
+   "ch06-b031",
+   "ch06-b032",
+   "ch06-b038",
+   "ch06-b041",
+   "ch06-b052",
+   "ch06-b053",
+   "ch06-b061",
+   "ch06-b092",
+   "ch06-b094",
+   "ch06-b098",
+   "ch06-b099",
+   "ch06-b101",
+   "ch06-b105",
+   "ch06-b109",
+   "ch06-b111",
+   "ch06-b113",
+   "ch06-b115",
+   "ch06-b116",
+   "ch06-b149",
+   "ch07-b005",
+   "ch07-b022",
+   "ch07-b025",
+   "ch07-b071",
+   "ch07-b116",
+   "ch07-b118",
+   "ch08-b092",
+   "ch08-b103",
+   "ch09-b066",
+   "ch09-b070",
+   "ch09-b086",
+   "ch09-b107",
+   "ch09-b115",
+   "ch09-b137",
+   "ch10-b009",
+   "ch10-b050",
+   "ch10-b064",
+   "ch10-b066",
+   "ch10-b069",
+   "ch10-b118",
+   "ch11-b007",
+   "ch11-b114",
+   "ch11-b130",
+   "fn-ch04-20",
+   "fn-ch07-22",
+   "fn-ch09-24",
+   "fn-ch10-13"
+  ],
+  "overrides_unmatched": [],
+  "warnings": [],
+  "uuid": "urn:uuid:35e3326a-3bc7-45a7-9dac-a171cd8fdd0c"
+ },
+ "epub": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+   "xhtml": 16,
+   "ids": 2592,
+   "links": 1071,
+   "images": 1,
+   "manifest": 19,
+   "spine": 15
+  },
+  "epubcheck_ok": true,
+  "epubcheck": "Validating using EPUB version 3.4 rules.\nNo errors or warnings detected.\nMessages: 0 fatals / 0 errors / 0 warnings / 0 infos\n\nEPUBCheck completed\n"
+ },
+ "build": {
+  "chapters": [
+   {
+    "id": "preface",
+    "title": "序言",
+    "start_page": 5,
+    "end_page": 7,
+    "blocks": 10,
+    "notes": 6,
+    "note_refs": 6
+   },
+   {
+    "id": "ch01",
+    "title": "第一章 商品和货币",
+    "start_page": 11,
+    "end_page": 48,
+    "blocks": 259,
+    "notes": 46,
+    "note_refs": 50
+   },
+   {
+    "id": "ch02",
+    "title": "第二章 资本和剩余价值",
+    "start_page": 49,
+    "end_page": 75,
+    "blocks": 181,
+    "notes": 32,
+    "note_refs": 32
+   },
+   {
+    "id": "ch03",
+    "title": "第三章 工资",
+    "start_page": 76,
+    "end_page": 91,
+    "blocks": 96,
+    "notes": 23,
+    "note_refs": 25
+   },
+   {
+    "id": "ch04",
+    "title": "第四章 资本积累及其历史趋势",
+    "start_page": 92,
+    "end_page": 117,
+    "blocks": 179,
+    "notes": 39,
+    "note_refs": 41
+   },
+   {
+    "id": "ch05",
+    "title": "第五章 资本的循环和周转",
+    "start_page": 118,
+    "end_page": 141,
+    "blocks": 171,
+    "notes": 26,
+    "note_refs": 26
+   },
+   {
+    "id": "ch06",
+    "title": "第六章 社会资本的再生产和流通",
+    "start_page": 142,
+    "end_page": 159,
+    "blocks": 136,
+    "notes": 21,
+    "note_refs": 21
+   },
+   {
+    "id": "ch07",
+    "title": "第七章 平均利润和生产价格",
+    "start_page": 160,
+    "end_page": 179,
+    "blocks": 127,
+    "notes": 26,
+    "note_refs": 27
+   },
+   {
+    "id": "ch08",
+    "title": "第八章 商业资本和商业利润",
+    "start_page": 180,
+    "end_page": 200,
+    "blocks": 131,
+    "notes": 15,
+    "note_refs": 18
+   },
+   {
+    "id": "ch09",
+    "title": "第九章 借贷资本和信用",
+    "start_page": 201,
+    "end_page": 225,
+    "blocks": 159,
+    "notes": 27,
+    "note_refs": 28
+   },
+   {
+    "id": "ch10",
+    "title": "第十章 地租",
+    "start_page": 226,
+    "end_page": 252,
+    "blocks": 152,
+    "notes": 37,
+    "note_refs": 37
+   },
+   {
+    "id": "ch11",
+    "title": "第十一章 资本主义的经济危机",
+    "start_page": 253,
+    "end_page": 271,
+    "blocks": 134,
+    "notes": 16,
+    "note_refs": 16
+   }
+  ],
+  "warnings": [
+   "note marker fixed on page 199: '③' -> '②③'"
+  ],
+  "unmatched_markers_in_base_ir": [
+   {
+    "chapter": "ch01",
+    "page": 16,
+    "marker": "①"
+   }
+  ],
+  "note": "基础 IR 保留 OCR 原始标记；上述 unmatched marker 已在 render 阶段由 overrides 处理。"
+ },
+ "text_diff": {
+  "preface": {
+   "ratio": 0.99818,
+   "ocr_chars": 2747,
+   "ref_chars": 2745
+  },
+  "ch01": {
+   "ratio": 0.99688,
+   "ocr_chars": 45023,
+   "ref_chars": 45012
+  },
+  "ch02": {
+   "ratio": 0.99113,
+   "ocr_chars": 31269,
+   "ref_chars": 31546
+  },
+  "ch03": {
+   "ratio": 0.9957,
+   "ocr_chars": 17935,
+   "ref_chars": 17849
+  },
+  "ch04": {
+   "ratio": 0.99596,
+   "ocr_chars": 29228,
+   "ref_chars": 29373
+  },
+  "ch05": {
+   "ratio": 0.98375,
+   "ocr_chars": 26175,
+   "ref_chars": 26426
+  },
+  "ch06": {
+   "ratio": 0.97736,
+   "ocr_chars": 20301,
+   "ref_chars": 20724
+  },
+  "ch07": {
+   "ratio": 0.99566,
+   "ocr_chars": 21738,
+   "ref_chars": 21622
+  },
+  "ch08": {
+   "ratio": 0.9878,
+   "ocr_chars": 24651,
+   "ref_chars": 24193
+  },
+  "ch09": {
+   "ratio": 0.99185,
+   "ocr_chars": 30581,
+   "ref_chars": 30531
+  },
+  "ch10": {
+   "ratio": 0.9691,
+   "ocr_chars": 30493,
+   "ref_chars": 28921
+  },
+  "ch11": {
+   "ratio": 0.99263,
+   "ocr_chars": 23004,
+   "ref_chars": 22737
+  }
+ }
+}

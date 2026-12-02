@@ -1,0 +1,158 @@
+{
+ "res": {
+  "input_path": "pages/p010.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "content",
+    "block_content": "第五节 信用在资本主义经济中的作用 ..... 207\n第六节 信用制度下的货币流通 ..... 209\n第十章 地租 ..... 216\n第一节 资本主义的土地所有制和资本主义地租 ..... 216\n第二节 级差地租的第一形态 ..... 219\n第三节 级差地租的第二形态 ..... 226\n第四节 对所谓“土地肥力递减规律”的批判 ..... 229\n第五节 绝对地租 ..... 232\n第六节 矿山地租和建筑地段的地租。土地价格 ..... 236\n第七节 资本主义制度下农业小生产的破产和城乡关系 ..... 239\n第十一章 资本主义的经济危机 ..... 243\n第一节 经济危机的可能性和必然性 ..... 243\n第二节 资本主义经济危机的周期性 ..... 247\n第三节 经济危机和资本主义矛盾的尖锐化 ..... 253\n第四节 对资产阶级经济危机理论的批判 ..... 256\n出版后记 ..... 262",
+    "block_bbox": [
+     245,
+     170,
+     1990,
+     1255
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      245.0,
+      170.0
+     ],
+     [
+      1990.0,
+      170.0
+     ],
+     [
+      1990.0,
+      1255.0
+     ],
+     [
+      245.0,
+      1255.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "3",
+    "block_bbox": [
+     1938,
+     2641,
+     1965,
+     2675
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1938.0,
+      2641.0
+     ],
+     [
+      1964.0,
+      2641.0
+     ],
+     [
+      1964.0,
+      2674.0
+     ],
+     [
+      1938.0,
+      2674.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 4,
+     "label": "content",
+     "score": 0.9828919172286987,
+     "coordinate": [
+      245,
+      170,
+      1990,
+      1255
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       245.0,
+       170.0
+      ],
+      [
+       1990.0,
+       170.0
+      ],
+      [
+       1990.0,
+       1255.0
+      ],
+      [
+       245.0,
+       1255.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.6281660199165344,
+     "coordinate": [
+      1938,
+      2641,
+      1965,
+      2675
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       1938.0,
+       2641.0
+      ],
+      [
+       1964.0,
+       2641.0
+      ],
+      [
+       1964.0,
+       2674.0
+      ],
+      [
+       1938.0,
+       2674.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

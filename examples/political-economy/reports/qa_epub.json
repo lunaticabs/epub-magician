@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "stats": {
+  "xhtml": 16,
+  "ids": 2592,
+  "links": 1071,
+  "images": 1,
+  "manifest": 19,
+  "spine": 15
+ },
+ "epubcheck_ok": true,
+ "epubcheck": "Validating using EPUB version 3.4 rules.\nNo errors or warnings detected.\nMessages: 0 fatals / 0 errors / 0 warnings / 0 infos\n\nEPUBCheck completed\n"
+}

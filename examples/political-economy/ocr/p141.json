@@ -1,0 +1,219 @@
+{
+ "res": {
+  "input_path": "pages/p141.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "text",
+    "block_content": "但我们知道，单纯的流通过程以及资本的周转本身，并不能引起剩余价值总量的增加。只有当资本周转速度加快使得可变资本的周转速度也加快，使它在实际上发挥了较大的作用，即剥削了较多的工人时，才会引起剩余价值总量的增加。所以，剩余价值的增加并不是由于资本的流通过程具有什么神秘性。剩余价值量与剩余价值率在任何时候都是取决于可变资本所推动的劳动力的量与剥削程度的。",
+    "block_bbox": [
+     240,
+     258,
+     1978,
+     570
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      240.0,
+      258.0
+     ],
+     [
+      1978.0,
+      258.0
+     ],
+     [
+      1978.0,
+      570.0
+     ],
+     [
+      240.0,
+      570.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "以上的分析告诉我们，资本周转的快慢同资本家有着切身的利害关系。为了加速资本的周转，资本家会采取各种各样的方法，但所有这些方法，归根到底都会导致对劳动者的剥削量的增加和剥削程度的提高。所以，当我们把资本的流通过程同生产过程结合起来考察时，资本主义经济中所固有的矛盾就显得更加尖锐和更加复杂了。",
+    "block_bbox": [
+     241,
+     581,
+     1979,
+     831
+    ],
+    "block_id": 1,
+    "block_order": 2,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      241.0,
+      581.0
+     ],
+     [
+      1979.0,
+      581.0
+     ],
+     [
+      1979.0,
+      831.0
+     ],
+     [
+      241.0,
+      831.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "131",
+    "block_bbox": [
+     1896,
+     2727,
+     1959,
+     2769
+    ],
+    "block_id": 2,
+    "block_order": null,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1896.0,
+      2727.0
+     ],
+     [
+      1959.0,
+      2727.0
+     ],
+     [
+      1959.0,
+      2769.0
+     ],
+     [
+      1896.0,
+      2769.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.947490394115448,
+     "coordinate": [
+      240,
+      258,
+      1978,
+      570
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       240.0,
+       258.0
+      ],
+      [
+       1978.0,
+       258.0
+      ],
+      [
+       1978.0,
+       570.0
+      ],
+      [
+       240.0,
+       570.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9438982605934143,
+     "coordinate": [
+      241,
+      581,
+      1979,
+      831
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       241.0,
+       581.0
+      ],
+      [
+       1979.0,
+       581.0
+      ],
+      [
+       1979.0,
+       831.0
+      ],
+      [
+       241.0,
+       831.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7645626664161682,
+     "coordinate": [
+      1896,
+      2727,
+      1959,
+      2769
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       1896.0,
+       2727.0
+      ],
+      [
+       1959.0,
+       2727.0
+      ],
+      [
+       1959.0,
+       2769.0
+      ],
+      [
+       1896.0,
+       2769.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

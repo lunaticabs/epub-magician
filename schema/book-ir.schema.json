@@ -1,0 +1,1003 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/lunaticabs/epub-magician/schema/book-ir.schema.json",
+ "title": "Book IR schema for the EPUB Magician OCR pipeline",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "book",
+  "page_map",
+  "assets",
+  "spine",
+  "chapters"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "book": {
+   "$ref": "#/$defs/book"
+  },
+  "page_map": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/page_map_entry"
+   }
+  },
+  "assets": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/asset"
+   }
+  },
+  "spine": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "chapters": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/chapter_ref"
+   }
+  }
+ },
+ "$defs": {
+  "book": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "authors",
+    "publisher",
+    "language"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "authors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "publisher": {
+     "type": "string"
+    },
+    "language": {
+     "type": "string"
+    },
+    "edition": {
+     "type": "string"
+    },
+    "date": {
+     "type": "string"
+    },
+    "description": {
+     "type": "string"
+    },
+    "title_page": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "series": {
+       "type": "string"
+      },
+      "title": {
+       "type": "string"
+      },
+      "edition": {
+       "type": "string"
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
+    "source": {
+     "type": "object",
+     "additionalProperties": true,
+     "properties": {
+      "pdf": {
+       "type": "string"
+      },
+      "ocr": {
+       "type": "string"
+      },
+      "ocr_run": {
+       "type": "string"
+      },
+      "pages": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "page_map_entry": {
+   "type": "object",
+   "required": [
+    "pdf_page",
+    "label",
+    "anchor"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "pdf_page": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "ocr_page": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "label": {
+     "type": "string"
+    },
+    "anchor": {
+     "type": "string"
+    }
+   }
+  },
+  "asset": {
+   "type": "object",
+   "required": [
+    "id",
+    "path",
+    "media_type"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "path": {
+     "type": "string"
+    },
+    "media_type": {
+     "type": "string"
+    },
+    "alt": {
+     "type": "string"
+    },
+    "width": {
+     "type": "integer"
+    },
+    "height": {
+     "type": "integer"
+    }
+   }
+  },
+  "chapter_ref": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "title",
+    "file"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "chapter",
+      "preface",
+      "appendix",
+      "afterword"
+     ]
+    },
+    "title": {
+     "type": "string"
+    },
+    "file": {
+     "type": "string"
+    }
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "ocr_page"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "ocr_page": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "block_id": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "block_order": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "seq": {
+     "type": "integer"
+    },
+    "bbox": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "number"
+     },
+     "minItems": 4,
+     "maxItems": 4
+    }
+   }
+  },
+  "inline": {
+   "oneOf": [
+    {
+     "$ref": "#/$defs/inline_text"
+    },
+    {
+     "$ref": "#/$defs/inline_em"
+    },
+    {
+     "$ref": "#/$defs/inline_strong"
+    },
+    {
+     "$ref": "#/$defs/inline_math"
+    },
+    {
+     "$ref": "#/$defs/inline_note_ref"
+    },
+    {
+     "$ref": "#/$defs/inline_variant"
+    },
+    {
+     "$ref": "#/$defs/inline_link"
+    },
+    {
+     "$ref": "#/$defs/inline_pagebreak"
+    }
+   ]
+  },
+  "inline_text": {
+   "type": "object",
+   "required": [
+    "type",
+    "text"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "text"
+    },
+    "text": {
+     "type": "string"
+    }
+   }
+  },
+  "inline_em": {
+   "type": "object",
+   "required": [
+    "type",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "em"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    }
+   }
+  },
+  "inline_strong": {
+   "type": "object",
+   "required": [
+    "type",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "strong"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    }
+   }
+  },
+  "inline_math": {
+   "type": "object",
+   "required": [
+    "type",
+    "latex",
+    "display"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "math"
+    },
+    "latex": {
+     "type": "string"
+    },
+    "display": {
+     "type": "boolean"
+    }
+   }
+  },
+  "inline_note_ref": {
+   "type": "object",
+   "required": [
+    "type",
+    "note_id",
+    "marker"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "note_ref"
+    },
+    "note_id": {
+     "type": "string"
+    },
+    "marker": {
+     "type": "string"
+    },
+    "ref_index": {
+     "type": "integer",
+     "minimum": 1
+    }
+   }
+  },
+  "inline_variant": {
+   "type": "object",
+   "required": [
+    "type",
+    "text",
+    "regular",
+    "kind"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "variant"
+    },
+    "text": {
+     "type": "string"
+    },
+    "regular": {
+     "type": "string"
+    },
+    "kind": {
+     "type": "string"
+    }
+   }
+  },
+  "inline_link": {
+   "type": "object",
+   "required": [
+    "type",
+    "href",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "link"
+    },
+    "href": {
+     "type": "string"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    }
+   }
+  },
+  "inline_pagebreak": {
+   "type": "object",
+   "required": [
+    "type",
+    "label",
+    "anchor"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "type": {
+     "const": "pagebreak"
+    },
+    "label": {
+     "type": "string"
+    },
+    "anchor": {
+     "type": "string"
+    }
+   }
+  },
+  "block": {
+   "oneOf": [
+    {
+     "$ref": "#/$defs/block_heading"
+    },
+    {
+     "$ref": "#/$defs/block_paragraph"
+    },
+    {
+     "$ref": "#/$defs/block_blockquote"
+    },
+    {
+     "$ref": "#/$defs/block_list"
+    },
+    {
+     "$ref": "#/$defs/block_table"
+    },
+    {
+     "$ref": "#/$defs/block_figure"
+    },
+    {
+     "$ref": "#/$defs/block_diagram"
+    },
+    {
+     "$ref": "#/$defs/block_formula"
+    },
+    {
+     "$ref": "#/$defs/block_pagebreak"
+    },
+    {
+     "$ref": "#/$defs/block_separator"
+    }
+   ]
+  },
+  "block_base": {
+   "type": "object",
+   "required": [
+    "id",
+    "type"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "type": "string"
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_heading": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "level",
+    "toc",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "heading"
+    },
+    "level": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4
+    },
+    "toc": {
+     "type": "boolean"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_paragraph": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "paragraph"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    },
+    "style": {
+     "type": "string"
+    }
+   }
+  },
+  "block_blockquote": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "blockquote"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    },
+    "attribution": {
+     "type": "string"
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_list": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "ordered",
+    "items"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "list"
+    },
+    "ordered": {
+     "type": "boolean"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "$ref": "#/$defs/inline"
+      }
+     }
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_table": {
+   "type": "object",
+   "required": [
+    "id",
+    "type"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "table"
+    },
+    "caption": {
+     "type": "string"
+    },
+    "html": {
+     "type": "string"
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_figure": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "asset_id",
+    "alt"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "figure"
+    },
+    "asset_id": {
+     "type": "string"
+    },
+    "alt": {
+     "type": "string"
+    },
+    "caption": {
+     "type": "string"
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_formula": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "latex",
+    "display"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "formula"
+    },
+    "latex": {
+     "type": "string"
+    },
+    "display": {
+     "type": "boolean"
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    }
+   }
+  },
+  "block_pagebreak": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "label",
+    "anchor"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "pagebreak"
+    },
+    "label": {
+     "type": "string"
+    },
+    "anchor": {
+     "type": "string"
+    }
+   }
+  },
+  "block_separator": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "style"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "separator"
+    },
+    "style": {
+     "type": "string"
+    }
+   }
+  },
+  "note": {
+   "type": "object",
+   "required": [
+    "id",
+    "number",
+    "orig_marker",
+    "inlines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "number": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "orig_marker": {
+     "type": "string"
+    },
+    "inlines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/inline"
+     }
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    },
+    "page_label": {
+     "type": "string"
+    },
+    "refs": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "chapter": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "title",
+    "blocks",
+    "notes"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "chapter",
+      "preface",
+      "appendix",
+      "afterword"
+     ]
+    },
+    "title": {
+     "type": "string"
+    },
+    "title_source": {
+     "$ref": "#/$defs/source"
+    },
+    "start": {
+     "$ref": "#/$defs/source"
+    },
+    "end": {
+     "$ref": "#/$defs/source"
+    },
+    "blocks": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/block"
+     }
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/note"
+     }
+    },
+    "start_pagebreak": {
+     "type": "object",
+     "required": [
+      "label",
+      "anchor"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "anchor": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "block_diagram": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "kind",
+    "alt"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "type": {
+     "const": "diagram"
+    },
+    "kind": {
+     "enum": [
+      "workday",
+      "brackets",
+      "exchange"
+     ]
+    },
+    "alt": {
+     "type": "string"
+    },
+    "caption": {
+     "type": "string"
+    },
+    "source": {
+     "$ref": "#/$defs/source"
+    },
+    "total": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "marks": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 0
+     }
+    },
+    "segments": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "from",
+       "to",
+       "label"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "from": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "to": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "label": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "dashed_at": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "arrow_at": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "math": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "brackets": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "side",
+       "from",
+       "to"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "side": {
+        "enum": [
+         "above",
+         "below"
+        ]
+       },
+       "slot": {
+        "type": "integer"
+       },
+       "from": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "to": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "label": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "links": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "brace": {
+     "type": "object",
+     "additionalProperties": true
+    }
+   }
+  }
+ }
+}

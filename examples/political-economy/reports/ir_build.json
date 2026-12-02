@@ -1,0 +1,142 @@
+{
+ "pages": 271,
+ "supplement_pages": 1,
+ "page_map_entries": 266,
+ "missing_page_numbers": [
+  1,
+  2,
+  3,
+  4,
+  8
+ ],
+ "unmatched_markers": [
+  {
+   "chapter": "ch01",
+   "page": 16,
+   "marker": "①"
+  }
+ ],
+ "unreferenced_notes": [],
+ "warnings": [
+  "note marker fixed on page 199: '③' -> '②③'"
+ ],
+ "chapters": [
+  {
+   "id": "preface",
+   "title": "序言",
+   "start_page": 5,
+   "end_page": 7,
+   "blocks": 10,
+   "notes": 6,
+   "note_refs": 6
+  },
+  {
+   "id": "ch01",
+   "title": "第一章 商品和货币",
+   "start_page": 11,
+   "end_page": 48,
+   "blocks": 259,
+   "notes": 46,
+   "note_refs": 50
+  },
+  {
+   "id": "ch02",
+   "title": "第二章 资本和剩余价值",
+   "start_page": 49,
+   "end_page": 75,
+   "blocks": 181,
+   "notes": 32,
+   "note_refs": 32
+  },
+  {
+   "id": "ch03",
+   "title": "第三章 工资",
+   "start_page": 76,
+   "end_page": 91,
+   "blocks": 96,
+   "notes": 23,
+   "note_refs": 25
+  },
+  {
+   "id": "ch04",
+   "title": "第四章 资本积累及其历史趋势",
+   "start_page": 92,
+   "end_page": 117,
+   "blocks": 179,
+   "notes": 39,
+   "note_refs": 41
+  },
+  {
+   "id": "ch05",
+   "title": "第五章 资本的循环和周转",
+   "start_page": 118,
+   "end_page": 141,
+   "blocks": 171,
+   "notes": 26,
+   "note_refs": 26
+  },
+  {
+   "id": "ch06",
+   "title": "第六章 社会资本的再生产和流通",
+   "start_page": 142,
+   "end_page": 159,
+   "blocks": 136,
+   "notes": 21,
+   "note_refs": 21
+  },
+  {
+   "id": "ch07",
+   "title": "第七章 平均利润和生产价格",
+   "start_page": 160,
+   "end_page": 179,
+   "blocks": 127,
+   "notes": 26,
+   "note_refs": 27
+  },
+  {
+   "id": "ch08",
+   "title": "第八章 商业资本和商业利润",
+   "start_page": 180,
+   "end_page": 200,
+   "blocks": 131,
+   "notes": 15,
+   "note_refs": 18
+  },
+  {
+   "id": "ch09",
+   "title": "第九章 借贷资本和信用",
+   "start_page": 201,
+   "end_page": 225,
+   "blocks": 159,
+   "notes": 27,
+   "note_refs": 28
+  },
+  {
+   "id": "ch10",
+   "title": "第十章 地租",
+   "start_page": 226,
+   "end_page": 252,
+   "blocks": 152,
+   "notes": 37,
+   "note_refs": 37
+  },
+  {
+   "id": "ch11",
+   "title": "第十一章 资本主义的经济危机",
+   "start_page": 253,
+   "end_page": 271,
+   "blocks": 134,
+   "notes": 16,
+   "note_refs": 16
+  }
+ ],
+ "table_merges": [
+  {
+   "chapter": "ch04",
+   "table": "ch04-b112",
+   "caption": "表4—2",
+   "merged_block": "ch04-b114",
+   "continuation_caption": "续前表"
+  }
+ ]
+}

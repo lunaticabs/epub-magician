@@ -1,0 +1,646 @@
+{
+ "res": {
+  "input_path": "pages/p118.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3048,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     212,
+     286,
+     489,
+     640
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      212.0,
+      286.0
+     ],
+     [
+      489.0,
+      286.0
+     ],
+     [
+      489.0,
+      640.0
+     ],
+     [
+      212.0,
+      640.0
+     ]
+    ]
+   },
+   {
+    "block_label": "header",
+    "block_content": "第五章",
+    "block_bbox": [
+     1110,
+     443,
+     1316,
+     514
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1110.0,
+      443.0
+     ],
+     [
+      1316.0,
+      443.0
+     ],
+     [
+      1316.0,
+      514.0
+     ],
+     [
+      1110.0,
+      514.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "i\n资本的循环和周转",
+    "block_bbox": [
+     905,
+     689,
+     1520,
+     775
+    ],
+    "block_id": 2,
+    "block_order": 1,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      905.0,
+      689.0
+     ],
+     [
+      1520.0,
+      689.0
+     ],
+     [
+      1520.0,
+      775.0
+     ],
+     [
+      905.0,
+      775.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 产业资本循环的三个阶段",
+    "block_bbox": [
+     631,
+     1450,
+     1526,
+     1518
+    ],
+    "block_id": 3,
+    "block_order": 2,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      631.0,
+      1450.0
+     ],
+     [
+      1526.0,
+      1450.0
+     ],
+     [
+      1526.0,
+      1518.0
+     ],
+     [
+      631.0,
+      1518.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "资本作为一种自行增殖的价值，不仅在生产过程内活动，而且也在流通过程内活动。资本只有不断地从流通过程进入生产过程，又从生产过程进入流通过程，这样循环往复地运动，才能实现价值的增殖。因此，我们在以上各章分析了资本的生产过程之后，还必须把资本的流通过程也加进来考察，也就是说，要把资本的生产过程和流通过程当作一个统一的运动过程来加以考察。在这一章，我们首先要分析的是资本在其运动的各个阶段上所采取的各种不同的形态，以及这些形态之间的相互关系。通过这种分析，我们对于资本主义社会的阶级关系在资本运动过程中的各种表现将会获得进一步的理解。",
+    "block_bbox": [
+     212,
+     1620,
+     1951,
+     2056
+    ],
+    "block_id": 4,
+    "block_order": 3,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      212.0,
+      1620.0
+     ],
+     [
+      1951.0,
+      1620.0
+     ],
+     [
+      1951.0,
+      2056.0
+     ],
+     [
+      212.0,
+      2056.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "资本在自己的循环过程中，要不断地经过三个阶段，并相继地采取三种不同的职能形态。",
+    "block_bbox": [
+     216,
+     2069,
+     1950,
+     2183
+    ],
+    "block_id": 5,
+    "block_order": 4,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      216.0,
+      2069.0
+     ],
+     [
+      1950.0,
+      2069.0
+     ],
+     [
+      1950.0,
+      2183.0
+     ],
+     [
+      216.0,
+      2183.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在资本循环的第一阶段，即购买阶段上，资本家以商品购买者的资格进入商品市场和劳动市场，用他的货币去购买商品，即购买生产资料和劳动力，为生产准备条件。以A代表劳动力，以Pm代表生产资料，这一阶段的公式便是：",
+    "block_bbox": [
+     217,
+     2197,
+     1952,
+     2378
+    ],
+    "block_id": 6,
+    "block_order": 5,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      217.0,
+      2197.0
+     ],
+     [
+      1952.0,
+      2197.0
+     ],
+     [
+      1952.0,
+      2378.0
+     ],
+     [
+      217.0,
+      2378.0
+     ]
+    ]
+   },
+   {
+    "block_label": "display_formula",
+    "block_content": " $$  G-W<\\underset{P m}{A} $$ ",
+    "block_bbox": [
+     965,
+     2404,
+     1209,
+     2511
+    ],
+    "block_id": 7,
+    "block_order": 6,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      965.0,
+      2404.0
+     ],
+     [
+      1209.0,
+      2404.0
+     ],
+     [
+      1209.0,
+      2511.0
+     ],
+     [
+      965.0,
+      2511.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "这个阶段，从形式上看，是由货币转化为商品。但货币转化为商品的过程怎么会成为资本循环的特定阶段呢？这一点是不能用形态变化本身来说明的，而只能用形态变化的物质内容即货币所购买的商品的特定用途来说明。原来，资本家用货币购买的商品，并不是",
+    "block_bbox": [
+     219,
+     2542,
+     1957,
+     2722
+    ],
+    "block_id": 8,
+    "block_order": 7,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      219.0,
+      2542.0
+     ],
+     [
+      1957.0,
+      2542.0
+     ],
+     [
+      1957.0,
+      2722.0
+     ],
+     [
+      219.0,
+      2722.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "108",
+    "block_bbox": [
+     254,
+     2735,
+     319,
+     2771
+    ],
+    "block_id": 9,
+    "block_order": null,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      254.0,
+      2735.0
+     ],
+     [
+      319.0,
+      2735.0
+     ],
+     [
+      319.0,
+      2771.0
+     ],
+     [
+      254.0,
+      2771.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.7646730542182922,
+     "coordinate": [
+      212,
+      286,
+      489,
+      640
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       212.0,
+       286.0
+      ],
+      [
+       489.0,
+       286.0
+      ],
+      [
+       489.0,
+       640.0
+      ],
+      [
+       212.0,
+       640.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 12,
+     "label": "header",
+     "score": 0.5089331865310669,
+     "coordinate": [
+      1110,
+      443,
+      1316,
+      514
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1110.0,
+       443.0
+      ],
+      [
+       1316.0,
+       443.0
+      ],
+      [
+       1316.0,
+       514.0
+      ],
+      [
+       1110.0,
+       514.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.6037624478340149,
+     "coordinate": [
+      905,
+      689,
+      1520,
+      775
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       905.0,
+       689.0
+      ],
+      [
+       1520.0,
+       689.0
+      ],
+      [
+       1520.0,
+       775.0
+      ],
+      [
+       905.0,
+       775.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.892935574054718,
+     "coordinate": [
+      631,
+      1450,
+      1526,
+      1518
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       631.0,
+       1450.0
+      ],
+      [
+       1526.0,
+       1450.0
+      ],
+      [
+       1526.0,
+       1518.0
+      ],
+      [
+       631.0,
+       1518.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9601192474365234,
+     "coordinate": [
+      212,
+      1620,
+      1951,
+      2056
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       212.0,
+       1620.0
+      ],
+      [
+       1951.0,
+       1620.0
+      ],
+      [
+       1951.0,
+       2056.0
+      ],
+      [
+       212.0,
+       2056.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9226625561714172,
+     "coordinate": [
+      216,
+      2069,
+      1950,
+      2183
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       216.0,
+       2069.0
+      ],
+      [
+       1950.0,
+       2069.0
+      ],
+      [
+       1950.0,
+       2183.0
+      ],
+      [
+       216.0,
+       2183.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9457337260246277,
+     "coordinate": [
+      217,
+      2197,
+      1952,
+      2378
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       217.0,
+       2197.0
+      ],
+      [
+       1952.0,
+       2197.0
+      ],
+      [
+       1952.0,
+       2378.0
+      ],
+      [
+       217.0,
+       2378.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 5,
+     "label": "display_formula",
+     "score": 0.9062935709953308,
+     "coordinate": [
+      965,
+      2404,
+      1209,
+      2511
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       965.0,
+       2404.0
+      ],
+      [
+       1209.0,
+       2404.0
+      ],
+      [
+       1209.0,
+       2511.0
+      ],
+      [
+       965.0,
+       2511.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9310309886932373,
+     "coordinate": [
+      219,
+      2542,
+      1957,
+      2722
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       219.0,
+       2542.0
+      ],
+      [
+       1957.0,
+       2542.0
+      ],
+      [
+       1957.0,
+       2722.0
+      ],
+      [
+       219.0,
+       2722.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7586053013801575,
+     "coordinate": [
+      254,
+      2735,
+      319,
+      2771
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       254.0,
+       2735.0
+      ],
+      [
+       319.0,
+       2735.0
+      ],
+      [
+       319.0,
+       2771.0
+      ],
+      [
+       254.0,
+       2771.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

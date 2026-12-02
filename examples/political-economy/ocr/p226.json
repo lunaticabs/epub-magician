@@ -1,0 +1,585 @@
+{
+ "res": {
+  "input_path": "pages/p226.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     247,
+     286,
+     524,
+     648
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      247.0,
+      286.0
+     ],
+     [
+      524.0,
+      286.0
+     ],
+     [
+      524.0,
+      648.0
+     ],
+     [
+      247.0,
+      648.0
+     ]
+    ]
+   },
+   {
+    "block_label": "header",
+    "block_content": "第十章",
+    "block_bbox": [
+     1150,
+     445,
+     1358,
+     514
+    ],
+    "block_id": 1,
+    "block_order": null,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1150.0,
+      445.0
+     ],
+     [
+      1358.0,
+      445.0
+     ],
+     [
+      1358.0,
+      514.0
+     ],
+     [
+      1150.0,
+      514.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "地租",
+    "block_bbox": [
+     1114,
+     693,
+     1396,
+     775
+    ],
+    "block_id": 2,
+    "block_order": 1,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      1114.0,
+      693.0
+     ],
+     [
+      1396.0,
+      693.0
+     ],
+     [
+      1396.0,
+      775.0
+     ],
+     [
+      1114.0,
+      775.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 资本主义的土地所有制和资本主义地租",
+    "block_bbox": [
+     495,
+     1453,
+     1744,
+     1523
+    ],
+    "block_id": 3,
+    "block_order": 2,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      495.0,
+      1453.0
+     ],
+     [
+      1744.0,
+      1453.0
+     ],
+     [
+      1744.0,
+      1523.0
+     ],
+     [
+      495.0,
+      1523.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在资本主义发达的国家，资本主义的生产方式不但支配着工业，而且支配着农业。不过，农业中的资本主义关系比起工业来要复杂一些，在这里，除了有农业资本家（租佃资本家）和农业工人这两个阶级以外，还有一个大土地所有者阶级（地主）。农业资本家租种土地所有者的土地需要向后者交纳地租，而他自己则从农业经营中得到平均利润。农业资本家和土地所有者共同剥削农业工人所创造的剩余价值。",
+    "block_bbox": [
+     251,
+     1624,
+     1993,
+     1938
+    ],
+    "block_id": 4,
+    "block_order": 3,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      251.0,
+      1624.0
+     ],
+     [
+      1993.0,
+      1624.0
+     ],
+     [
+      1993.0,
+      1938.0
+     ],
+     [
+      251.0,
+      1938.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "但是，这里有这样一个问题：按照我们前面的分析，平均利润总额与剩余价值总额是相等的，假如农业的情况也是这样的话，那么从农业工人所创造的剩余价值中扣除了农业资本家的平均利润以后，就应该不再剩下什么了。可是土地所有者得到的这个剩余价值的“多余部分”又是从哪里来的呢？这表明，农业中的生产关系有它一定的特点，需要对它进行单独的分析。通过这种分析，我们对于农业资本家和地主如何共同剥削农业工人的问题，将会获得彻底的解决。",
+    "block_bbox": [
+     252,
+     1951,
+     1995,
+     2329
+    ],
+    "block_id": 5,
+    "block_order": 4,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      252.0,
+      1951.0
+     ],
+     [
+      1995.0,
+      1951.0
+     ],
+     [
+      1995.0,
+      2329.0
+     ],
+     [
+      252.0,
+      2329.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "一切形态的地租都是土地所有权在经济上的实现，同时，也都是以土地所有权的存在为前提的，而不同性质的地租，则和不同形式的土地所有权相联系。所以，为了研究资本主义的地租，首先必须了解资本主义的土地所有制形式。",
+    "block_bbox": [
+     259,
+     2341,
+     1996,
+     2523
+    ],
+    "block_id": 6,
+    "block_order": 5,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      259.0,
+      2341.0
+     ],
+     [
+      1996.0,
+      2341.0
+     ],
+     [
+      1996.0,
+      2523.0
+     ],
+     [
+      259.0,
+      2523.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "资本主义的土地所有制，是作为资本主义关系在农村中发展的结果而形成的。在资本主义发展的初期，曾经有过各种形式的土地所有制。例如，在英国，当时就有农民的小土地私有制、氏族土地公有制和封建土地所有制；在美国，南北战争以前，有农民的小土地",
+    "block_bbox": [
+     261,
+     2536,
+     1999,
+     2721
+    ],
+    "block_id": 7,
+    "block_order": 6,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      261.0,
+      2536.0
+     ],
+     [
+      1999.0,
+      2536.0
+     ],
+     [
+      1999.0,
+      2721.0
+     ],
+     [
+      261.0,
+      2721.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "216",
+    "block_bbox": [
+     293,
+     2737,
+     358,
+     2774
+    ],
+    "block_id": 8,
+    "block_order": null,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      293.0,
+      2737.0
+     ],
+     [
+      358.0,
+      2737.0
+     ],
+     [
+      358.0,
+      2774.0
+     ],
+     [
+      293.0,
+      2774.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.8515225052833557,
+     "coordinate": [
+      247,
+      286,
+      524,
+      648
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       247.0,
+       286.0
+      ],
+      [
+       524.0,
+       286.0
+      ],
+      [
+       524.0,
+       648.0
+      ],
+      [
+       247.0,
+       648.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 12,
+     "label": "header",
+     "score": 0.715776264667511,
+     "coordinate": [
+      1150,
+      445,
+      1358,
+      514
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1150.0,
+       445.0
+      ],
+      [
+       1358.0,
+       445.0
+      ],
+      [
+       1358.0,
+       514.0
+      ],
+      [
+       1150.0,
+       514.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.6745871305465698,
+     "coordinate": [
+      1114,
+      693,
+      1396,
+      775
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1114.0,
+       693.0
+      ],
+      [
+       1396.0,
+       693.0
+      ],
+      [
+       1396.0,
+       775.0
+      ],
+      [
+       1114.0,
+       775.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8796026706695557,
+     "coordinate": [
+      495,
+      1453,
+      1744,
+      1523
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       495.0,
+       1453.0
+      ],
+      [
+       1744.0,
+       1453.0
+      ],
+      [
+       1744.0,
+       1523.0
+      ],
+      [
+       495.0,
+       1523.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9553897976875305,
+     "coordinate": [
+      251,
+      1624,
+      1993,
+      1938
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       251.0,
+       1624.0
+      ],
+      [
+       1993.0,
+       1624.0
+      ],
+      [
+       1993.0,
+       1938.0
+      ],
+      [
+       251.0,
+       1938.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9614856839179993,
+     "coordinate": [
+      252,
+      1951,
+      1995,
+      2329
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       252.0,
+       1951.0
+      ],
+      [
+       1995.0,
+       1951.0
+      ],
+      [
+       1995.0,
+       2329.0
+      ],
+      [
+       252.0,
+       2329.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9486488699913025,
+     "coordinate": [
+      259,
+      2341,
+      1996,
+      2523
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       259.0,
+       2341.0
+      ],
+      [
+       1996.0,
+       2341.0
+      ],
+      [
+       1996.0,
+       2523.0
+      ],
+      [
+       259.0,
+       2523.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9354128241539001,
+     "coordinate": [
+      261,
+      2536,
+      1999,
+      2721
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       261.0,
+       2536.0
+      ],
+      [
+       1999.0,
+       2536.0
+      ],
+      [
+       1999.0,
+       2721.0
+      ],
+      [
+       261.0,
+       2721.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7382540106773376,
+     "coordinate": [
+      293,
+      2737,
+      358,
+      2774
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       293.0,
+       2737.0
+      ],
+      [
+       358.0,
+       2737.0
+      ],
+      [
+       358.0,
+       2774.0
+      ],
+      [
+       293.0,
+       2774.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

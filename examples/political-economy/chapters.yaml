@@ -1,0 +1,233 @@
+output: dist/政治经济学概论_OCR版.epub
+
+book:
+  id: book-001
+  title: 政治经济学概论（第三版）
+  authors:
+    - 徐禾 等编
+  publisher: 中国人民大学出版社
+  language: zh-CN
+  edition: 第三版
+  date: "2011-07"
+  description: OCR 版，收录封面、扉页、目录、序言及第一至十一章。
+  # 扉页排版；缺省时渲染器回退到 book.title / book.edition。
+  title_page:
+    series: 教育部经济管理类核心课程教材
+    title: 政治经济学概论
+    edition: （第三版）
+    note: OCR 版 · 全书
+  source:
+    pdf: 政治经济学概论_政治经济学概论_徐禾_等编_Z_Library.pdf
+    ocr: PaddleOCR-VL-1.6-0.9B (MLX/Metal)
+    ocr_run: "2026-12-02"
+    pages: "1-271"
+
+# 前言/目录的印刷页码从 1 重新开始，用 PDF 页范围给锚点加前缀避免碰撞；
+# 其余页用 page-{印刷页}。没有前置内容的书可以删掉这一段。
+page_anchor_ranges:
+  - {from: 1, to: 7, prefix: page-preface-}
+  - {from: 8, to: 10, prefix: page-toc-}
+# 正文起始 PDF 页：用于给页脚识别失败的页推算印刷页码。
+body_start_pdf_page: 11
+
+# 切章只依据 OCR block 阅读顺序，PDF 页码仅作校验提示。
+chapters:
+  - id: preface
+    type: preface
+    title: 序言
+    match:
+      - 序言
+    start_page_hint: 5
+  - id: ch01
+    type: chapter
+    title: 第一章 商品和货币
+    match:
+      - 第一章
+      - 商品和货币
+    start_page_hint: 11
+  - id: ch02
+    type: chapter
+    title: 第二章 资本和剩余价值
+    match:
+      - 第二章
+      - 资本和剩余价值
+    start_page_hint: 49
+  - id: ch03
+    type: chapter
+    title: 第三章 工资
+    match:
+      - 第三章
+      - 工资
+    start_page_hint: 76
+  - id: ch04
+    type: chapter
+    title: 第四章 资本积累及其历史趋势
+    match:
+      - 第四章
+      - 资本积累及其历史趋势
+    start_page_hint: 92
+  - id: ch05
+    type: chapter
+    title: 第五章 资本的循环和周转
+    match:
+      - 第五章
+      - 资本的循环和周转
+    start_page_hint: 118
+  - id: ch06
+    type: chapter
+    title: 第六章 社会资本的再生产和流通
+    match:
+      - 第六章
+      - 社会资本的再生产和流通
+    start_page_hint: 142
+  - id: ch07
+    type: chapter
+    title: 第七章 平均利润和生产价格
+    match:
+      - 第七章
+      - 平均利润和生产价格
+    start_page_hint: 160
+  - id: ch08
+    type: chapter
+    title: 第八章 商业资本和商业利润
+    match:
+      - 第八章
+      - 商业资本和商业利润
+    start_page_hint: 180
+    note_marker_fixes:
+      # p199 原注为合并注“②③”，VL 把②读成 I，只留下③；补回②以匹配正文引用。
+      - page: 199
+        from: "③"
+        to: "②③"
+        text_contains: 关于自由贸易的演说
+  - id: ch09
+    type: chapter
+    title: 第九章 借贷资本和信用
+    match:
+      - 第九章
+      - 借贷资本和信用
+    start_page_hint: 201
+  - id: ch10
+    type: chapter
+    title: 第十章 地租
+    match:
+      - 第十章
+      - 地租
+    start_page_hint: 226
+  - id: ch11
+    type: chapter
+    title: 第十一章 资本主义的经济危机
+    match:
+      - 第十一章
+      - 资本主义的经济危机
+    start_page_hint: 253
+
+# 这些页只用于封面/版权信息，不进入正文 IR；目录页由结构生成。
+skip_pages:
+  - 2
+  - 3
+  - 4
+  - 8
+  - 9
+  - 10
+  # 扫描件 p243 是印刷第 233 页的重复扫描（p241 已收同一页），跳过以免重复。
+  - 243
+
+# p241（印刷 233）与 p242（印刷 232）装订顺序颠倒，按印刷/阅读顺序改为 242 → 241。
+page_swaps:
+  - [241, 242]
+
+# 扫描件缺失印刷第 231 页。补录页来自读者提供的另一印次照片（照片页码 424–426），
+# 内容插在 PDF p240（印刷 230）之后；key 用超出 PDF 范围的合成页号，避免与 PDF 页混淆。
+supplement_pages:
+  - key: 2401
+    after: 240
+    file: supplement/p231.json
+
+# 原书第二章的三幅工作日划分示意图。坐标是 300 DPI 页面像素，裁图后自动裁白边。
+figures:
+  # 三幅工作日划分示意图：用原生 HTML/CSS 重绘，不再使用扫描图或 SVG。
+  - id: fig-ch02-01
+    placement: page_start
+    chapter: ch02
+    page: 62
+    kind: workday
+    total: 12
+    marks: [0, 6, 12]
+    segments:
+      - from: 0
+        to: 6
+        label: 必要劳动时间
+      - from: 6
+        to: 12
+        label: 剩余劳动时间
+    alt: 12小时工作日划分示意图：0到6小时为必要劳动时间，6到12小时为剩余劳动时间
+  - id: fig-ch02-02
+    placement: after_para
+    chapter: ch02
+    page: 62
+    after_text: "如下的改变"
+    kind: workday
+    total: 15
+    marks: [0, 6, 12, 15]
+    dashed_at: 12
+    segments:
+      - from: 0
+        to: 6
+        label: 必要劳动时间
+      - from: 6
+        to: 15
+        label: 剩余劳动时间
+    alt: 15小时工作日划分示意图：0到6小时为必要劳动时间，6到15小时为剩余劳动时间，12小时处有虚线
+  - id: fig-ch02-03
+    placement: after_para
+    chapter: ch02
+    page: 66
+    after_text: "如下图所示"
+    kind: workday
+    total: 12
+    marks: [0, 4, 6, 12]
+    arrow_at: 4
+    segments:
+      - from: 0
+        to: 4
+        label: 必要劳动时间
+      - from: 4
+        to: 12
+        label: 剩余劳动时间
+    alt: 相对剩余价值12小时工作日划分示意图：必要劳动时间缩短为4小时，剩余劳动时间延长为8小时
+  # 原书第五章 p122 的三形态连续循环括号示意图：同一循环序列上叠了三组
+  # 起止范围互相重叠的括号。用原生 HTML/CSS 绘制（序列 + 边框括号），不再用扫描图。
+  - id: fig-ch05-01
+    placement: after_para
+    chapter: ch05
+    page: 122
+    after_text: "也就成为无止境的"
+    kind: brackets
+    items:
+      - {text: "G—W"}
+      - {text: "…"}
+      - {text: "P"}
+      - {text: "…"}
+      - {text: "W′"}
+      - {text: "—G′"}
+      - {text: "·"}
+      - {text: "G—W"}
+      - {text: "…"}
+      - {text: "P"}
+      - {text: "…"}
+      - {text: "W′"}
+      - {text: "—G′"}
+      - {text: "·"}
+      - {text: "G—W"}
+      - {text: "…"}
+      - {text: "P"}
+      - {text: "…"}
+      - {text: "等等"}
+    brackets:
+      # ② 生产资本循环 P…W′—G′—W…P；③ 商品资本循环 W′—G′—W…P…W′（右端止于第二个 W′）；
+      # ① 货币资本循环 G—W…P…W′—G′
+      - {side: above, slot: -1, from: 3, to: 10, label: "②"}
+      - {side: below, slot: 1, from: 5, to: 12, label: "③"}
+      - {side: below, slot: 2, from: 1, to: 6, label: "①"}
+    alt: 产业资本三种循环形态连续进行示意图：G—W…P…W′—G′·G—W…P…W′—G′·G—W…P…等等；上方括号②标注生产资本循环 P…W′—G′—W…P 的起止范围，下方括号③标注商品资本循环 W′—G′—W…P…W′ 的起止范围，下方括号①标注货币资本循环 G—W…P…W′—G′ 的起止范围

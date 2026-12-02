@@ -1,0 +1,646 @@
+{
+ "res": {
+  "input_path": "pages/p049.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3046,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     244,
+     264,
+     518,
+     624
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      244.0,
+      264.0
+     ],
+     [
+      518.0,
+      264.0
+     ],
+     [
+      518.0,
+      624.0
+     ],
+     [
+      244.0,
+      624.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第二章",
+    "block_bbox": [
+     1142,
+     426,
+     1350,
+     493
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      1142.0,
+      426.0
+     ],
+     [
+      1350.0,
+      426.0
+     ],
+     [
+      1350.0,
+      493.0
+     ],
+     [
+      1142.0,
+      493.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "资本和剩余价值",
+    "block_bbox": [
+     973,
+     674,
+     1518,
+     756
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      973.0,
+      674.0
+     ],
+     [
+      1518.0,
+      674.0
+     ],
+     [
+      1518.0,
+      756.0
+     ],
+     [
+      973.0,
+      756.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第一节 由货币到资本的转化",
+    "block_bbox": [
+     720,
+     1437,
+     1500,
+     1505
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      720.0,
+      1437.0
+     ],
+     [
+      1500.0,
+      1437.0
+     ],
+     [
+      1500.0,
+      1505.0
+     ],
+     [
+      720.0,
+      1505.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "这一章，我们要在价值理论的基础上，研究剩余价值的问题。这个问题，是马克思主义政治经济学的中心，它的研究，对于我们理解资本主义剥削的实质，理解资产阶级和无产阶级阶级对立的根源，具有非常重要的意义。",
+    "block_bbox": [
+     241,
+     1608,
+     1981,
+     1792
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      241.0,
+      1608.0
+     ],
+     [
+      1981.0,
+      1608.0
+     ],
+     [
+      1981.0,
+      1792.0
+     ],
+     [
+      241.0,
+      1792.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "任何一个资本家，在开始他的剥削活动时都必须首先掌握一定数量的货币，以便用这些货币从市场上购买生产资料和招雇工人。因此，资本最初总是表现为一定数量的货币，即表现在货币形态上。但是，货币本身并不就是资本，当作货币的货币和当作资本的货币，是有着本质的区别的。只要我们把简单商品流通和资本流通作一个比较，就可以很清楚地看出这种区别。",
+    "block_bbox": [
+     243,
+     1805,
+     1981,
+     2117
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      243.0,
+      1805.0
+     ],
+     [
+      1981.0,
+      1805.0
+     ],
+     [
+      1981.0,
+      2117.0
+     ],
+     [
+      243.0,
+      2117.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "简单商品流通的公式是：商品—货币—商品（W—G—W）。商品生产者先是出卖自己的商品，取得货币，然后再以货币买进自己所需要的商品。资本流通的公式是：货币—商品—货币（G—W—G）。资本家用货币买进商品，然后再把商品卖出去，重新取得货币。",
+    "block_bbox": [
+     245,
+     2132,
+     1981,
+     2314
+    ],
+    "block_id": 6,
+    "block_order": 6,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      245.0,
+      2132.0
+     ],
+     [
+      1981.0,
+      2132.0
+     ],
+     [
+      1981.0,
+      2314.0
+     ],
+     [
+      245.0,
+      2314.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "在 W—G—W 和 G—W—G 这两个流通公式之间，有着一定的共同点：它们都是买和卖两个阶段的统一；在流通的每一个阶段上，都同样有商品和货币互相对立着；而在每一个流通过程中，也都同样有三个当事人，即买者、卖者和又买又卖者。",
+    "block_bbox": [
+     244,
+     2328,
+     1981,
+     2508
+    ],
+    "block_id": 7,
+    "block_order": 7,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      244.0,
+      2328.0
+     ],
+     [
+      1981.0,
+      2328.0
+     ],
+     [
+      1981.0,
+      2508.0
+     ],
+     [
+      244.0,
+      2508.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "这两个流通公式的区别在哪里呢？一望即知，它们在流通形式上是不相同的。简单商品流通是以卖（W—G）开始，以买（G—W）告终；而资本流通则是以买（G—W）开始，以卖（W—G）结束。在W—G—W的流通中，起点和终点都是商品，货币不过是充",
+    "block_bbox": [
+     247,
+     2524,
+     1985,
+     2703
+    ],
+    "block_id": 8,
+    "block_order": 8,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      247.0,
+      2524.0
+     ],
+     [
+      1985.0,
+      2524.0
+     ],
+     [
+      1985.0,
+      2703.0
+     ],
+     [
+      247.0,
+      2703.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "39",
+    "block_bbox": [
+     1904,
+     2721,
+     1951,
+     2757
+    ],
+    "block_id": 9,
+    "block_order": null,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      1904.0,
+      2721.0
+     ],
+     [
+      1951.0,
+      2721.0
+     ],
+     [
+      1951.0,
+      2757.0
+     ],
+     [
+      1904.0,
+      2757.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.8139746785163879,
+     "coordinate": [
+      244,
+      264,
+      518,
+      624
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       244.0,
+       264.0
+      ],
+      [
+       518.0,
+       264.0
+      ],
+      [
+       518.0,
+       624.0
+      ],
+      [
+       244.0,
+       624.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.7577570080757141,
+     "coordinate": [
+      1142,
+      426,
+      1350,
+      493
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       1142.0,
+       426.0
+      ],
+      [
+       1350.0,
+       426.0
+      ],
+      [
+       1350.0,
+       493.0
+      ],
+      [
+       1142.0,
+       493.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.5195745229721069,
+     "coordinate": [
+      973,
+      674,
+      1518,
+      756
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       973.0,
+       674.0
+      ],
+      [
+       1518.0,
+       674.0
+      ],
+      [
+       1518.0,
+       756.0
+      ],
+      [
+       973.0,
+       756.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8836720585823059,
+     "coordinate": [
+      720,
+      1437,
+      1500,
+      1505
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       720.0,
+       1437.0
+      ],
+      [
+       1500.0,
+       1437.0
+      ],
+      [
+       1500.0,
+       1505.0
+      ],
+      [
+       720.0,
+       1505.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9421008229255676,
+     "coordinate": [
+      241,
+      1608,
+      1981,
+      1792
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       241.0,
+       1608.0
+      ],
+      [
+       1981.0,
+       1608.0
+      ],
+      [
+       1981.0,
+       1792.0
+      ],
+      [
+       241.0,
+       1792.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9596605896949768,
+     "coordinate": [
+      243,
+      1805,
+      1981,
+      2117
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       243.0,
+       1805.0
+      ],
+      [
+       1981.0,
+       1805.0
+      ],
+      [
+       1981.0,
+       2117.0
+      ],
+      [
+       243.0,
+       2117.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9460748434066772,
+     "coordinate": [
+      245,
+      2132,
+      1981,
+      2314
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       245.0,
+       2132.0
+      ],
+      [
+       1981.0,
+       2132.0
+      ],
+      [
+       1981.0,
+       2314.0
+      ],
+      [
+       245.0,
+       2314.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9529842734336853,
+     "coordinate": [
+      244,
+      2328,
+      1981,
+      2508
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       244.0,
+       2328.0
+      ],
+      [
+       1981.0,
+       2328.0
+      ],
+      [
+       1981.0,
+       2508.0
+      ],
+      [
+       244.0,
+       2508.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9452272057533264,
+     "coordinate": [
+      247,
+      2524,
+      1985,
+      2703
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       247.0,
+       2524.0
+      ],
+      [
+       1985.0,
+       2524.0
+      ],
+      [
+       1985.0,
+       2703.0
+      ],
+      [
+       247.0,
+       2703.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7447773814201355,
+     "coordinate": [
+      1904,
+      2721,
+      1951,
+      2757
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       1904.0,
+       2721.0
+      ],
+      [
+       1951.0,
+       2721.0
+      ],
+      [
+       1951.0,
+       2757.0
+      ],
+      [
+       1904.0,
+       2757.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

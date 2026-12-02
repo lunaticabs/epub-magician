@@ -1,0 +1,524 @@
+{
+ "res": {
+  "input_path": "pages/p003.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 2145,
+  "height": 3049,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "header_image",
+    "block_content": "",
+    "block_bbox": [
+     557,
+     297,
+     1732,
+     573
+    ],
+    "block_id": 0,
+    "block_order": null,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      557.0,
+      297.0
+     ],
+     [
+      1732.0,
+      297.0
+     ],
+     [
+      1732.0,
+      573.0
+     ],
+     [
+      557.0,
+      573.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "教育部经济管理类核心课程教材",
+    "block_bbox": [
+     537,
+     576,
+     1685,
+     666
+    ],
+    "block_id": 1,
+    "block_order": 1,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      537.0,
+      576.0
+     ],
+     [
+      1685.0,
+      576.0
+     ],
+     [
+      1685.0,
+      666.0
+     ],
+     [
+      537.0,
+      666.0
+     ]
+    ]
+   },
+   {
+    "block_label": "doc_title",
+    "block_content": "政治经济学概论",
+    "block_bbox": [
+     313,
+     784,
+     1879,
+     1035
+    ],
+    "block_id": 2,
+    "block_order": 2,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      313.0,
+      784.0
+     ],
+     [
+      1879.0,
+      784.0
+     ],
+     [
+      1879.0,
+      1035.0
+     ],
+     [
+      313.0,
+      1035.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "（第三版）",
+    "block_bbox": [
+     904,
+     1059,
+     1308,
+     1172
+    ],
+    "block_id": 3,
+    "block_order": 3,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      904.0,
+      1059.0
+     ],
+     [
+      1308.0,
+      1059.0
+     ],
+     [
+      1308.0,
+      1172.0
+     ],
+     [
+      904.0,
+      1172.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "徐禾等编",
+    "block_bbox": [
+     302,
+     1265,
+     1067,
+     1361
+    ],
+    "block_id": 4,
+    "block_order": 4,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      302.0,
+      1265.0
+     ],
+     [
+      1067.0,
+      1265.0
+     ],
+     [
+      1067.0,
+      1361.0
+     ],
+     [
+      302.0,
+      1361.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "Political Economy",
+    "block_bbox": [
+     1007,
+     1473,
+     1827,
+     1780
+    ],
+    "block_id": 5,
+    "block_order": 5,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      1007.0,
+      1473.0
+     ],
+     [
+      1827.0,
+      1473.0
+     ],
+     [
+      1827.0,
+      1780.0
+     ],
+     [
+      1007.0,
+      1780.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "中国人民大学出版社\n· 北京 ·",
+    "block_bbox": [
+     1022,
+     1807,
+     1571,
+     1955
+    ],
+    "block_id": 6,
+    "block_order": 6,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      1022.0,
+      1807.0
+     ],
+     [
+      1571.0,
+      1807.0
+     ],
+     [
+      1571.0,
+      1955.0
+     ],
+     [
+      1022.0,
+      1955.0
+     ]
+    ]
+   },
+   {
+    "block_label": "image",
+    "block_content": "",
+    "block_bbox": [
+     1519,
+     2087,
+     2003,
+     2292
+    ],
+    "block_id": 7,
+    "block_order": null,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      1519.0,
+      2087.0
+     ],
+     [
+      2003.0,
+      2087.0
+     ],
+     [
+      2003.0,
+      2292.0
+     ],
+     [
+      1519.0,
+      2292.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 13,
+     "label": "header_image",
+     "score": 0.38509222865104675,
+     "coordinate": [
+      557,
+      297,
+      1732,
+      573
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       557.0,
+       297.0
+      ],
+      [
+       1732.0,
+       297.0
+      ],
+      [
+       1732.0,
+       573.0
+      ],
+      [
+       557.0,
+       573.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.5695112347602844,
+     "coordinate": [
+      537,
+      576,
+      1685,
+      666
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       537.0,
+       576.0
+      ],
+      [
+       1685.0,
+       576.0
+      ],
+      [
+       1685.0,
+       666.0
+      ],
+      [
+       537.0,
+       666.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 6,
+     "label": "doc_title",
+     "score": 0.5194128751754761,
+     "coordinate": [
+      313,
+      784,
+      1879,
+      1035
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       313.0,
+       784.0
+      ],
+      [
+       1879.0,
+       784.0
+      ],
+      [
+       1879.0,
+       1035.0
+      ],
+      [
+       313.0,
+       1035.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.48468998074531555,
+     "coordinate": [
+      904,
+      1059,
+      1308,
+      1172
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       904.0,
+       1059.0
+      ],
+      [
+       1308.0,
+       1059.0
+      ],
+      [
+       1308.0,
+       1172.0
+      ],
+      [
+       904.0,
+       1172.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.7859359383583069,
+     "coordinate": [
+      302,
+      1265,
+      1067,
+      1361
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       302.0,
+       1265.0
+      ],
+      [
+       1067.0,
+       1265.0
+      ],
+      [
+       1067.0,
+       1361.0
+      ],
+      [
+       302.0,
+       1361.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.886604905128479,
+     "coordinate": [
+      1007,
+      1473,
+      1827,
+      1780
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       1007.0,
+       1473.0
+      ],
+      [
+       1827.0,
+       1473.0
+      ],
+      [
+       1827.0,
+       1780.0
+      ],
+      [
+       1007.0,
+       1780.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.6836745142936707,
+     "coordinate": [
+      1022,
+      1807,
+      1571,
+      1955
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       1022.0,
+       1807.0
+      ],
+      [
+       1571.0,
+       1807.0
+      ],
+      [
+       1571.0,
+       1955.0
+      ],
+      [
+       1022.0,
+       1955.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 14,
+     "label": "image",
+     "score": 0.851612389087677,
+     "coordinate": [
+      1519,
+      2087,
+      2003,
+      2292
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       1519.0,
+       2087.0
+      ],
+      [
+       2003.0,
+       2087.0
+      ],
+      [
+       2003.0,
+       2292.0
+      ],
+      [
+       1519.0,
+       2292.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
