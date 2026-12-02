@@ -233,5 +233,5 @@ python /path/to/tools/run_ocr.py --pages 1-271 --out ocr --chunk 6 --concurrency
 
 ## 许可证与版权
 
-- **代码**：GNU General Public License v3.0，见 [`LICENSE`](LICENSE)。Copyright (C) 2026 lunaticabs。
-- **示例书籍内容**：`examples/political-economy` 下的 OCR 文本、封面和成品 EPUB 来自《政治经济学概论》（徐禾 等编，中国人民大学出版社，2011），仅用于演示本流水线；版权归原作者与出版者所有，**不适用 GPL-3.0**。仓库不包含源 PDF 与 300 DPI 扫描页。若权利人认为公开示例不妥，请开 issue，我们会移除相关数据。
+- **代码**：GNU Affero General Public License v3.0，见 [`LICENSE`](LICENSE)。Copyright (C) 2026 lunaticabs。
+- **示例书籍内容**：`examples/political-economy` 下的 OCR 文本、封面和成品 EPUB 来自《政治经济学概论》（徐禾 等编，中国人民大学出版社，2011），仅用于演示本流水线；版权归原作者与出版者所有，**不适用 AGPL-3.0**。仓库不包含源 PDF 与 300 DPI 扫描页。若权利人认为公开示例不妥，请开 issue，我们会移除相关数据。
