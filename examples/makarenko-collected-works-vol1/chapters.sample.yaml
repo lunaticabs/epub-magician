@@ -1,0 +1,23 @@
+output: dist/sample.epub
+
+book:
+  id: makarenko-collected-works-vol1-sample
+  title: 教育诗篇（样张）
+  authors:
+    - 安·谢·马卡连柯
+  publisher: 人民教育出版社
+  language: zh-Hant
+  source:
+    pages: "16-17"
+
+body_start_pdf_page: 16
+
+chapters:
+  - id: p1ch01
+    type: chapter
+    title: 1. 和省教育厅长的谈话
+    pattern: '^\d+'
+    match:
+      - "1."
+      - 和省教育厅长
+    start_page_hint: 16

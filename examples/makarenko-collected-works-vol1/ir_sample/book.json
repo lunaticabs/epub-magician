@@ -1,0 +1,44 @@
+{
+ "schema_version": "1.0",
+ "book": {
+  "id": "makarenko-collected-works-vol1-sample",
+  "title": "教育诗篇（样张）",
+  "authors": [
+   "安·谢·马卡连柯"
+  ],
+  "publisher": "人民教育出版社",
+  "language": "zh-Hant",
+  "source": {
+   "pages": "16-17"
+  }
+ },
+ "page_map": [
+  {
+   "pdf_page": 16,
+   "ocr_page": 16,
+   "label": "9",
+   "anchor": "page-9"
+  },
+  {
+   "pdf_page": 17,
+   "ocr_page": 17,
+   "label": "10",
+   "anchor": "page-10"
+  }
+ ],
+ "assets": [],
+ "spine": [
+  "cover",
+  "title",
+  "toc",
+  "p1ch01"
+ ],
+ "chapters": [
+  {
+   "id": "p1ch01",
+   "type": "chapter",
+   "title": "1. 和省教育厅长的谈话",
+   "file": "chapters/p1ch01.json"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# 源 PDF 与 300 DPI 页图体积大，不入库；其余 OCR、IR、build、reports、
+# 校对产物与成品 EPUB 都保留，便于学习整个 EPUB 制作过程。
+# 版权/下架声明见 README §9。
+pages/
+
+# Python cache
+__pycache__/
+*.pyc

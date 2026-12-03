@@ -1,0 +1,557 @@
+{
+ "id": "p1ch01",
+ "type": "chapter",
+ "title": "1. 和省教育厅长的谈话",
+ "start": {
+  "ocr_page": 16,
+  "block_id": 1,
+  "block_order": 2,
+  "seq": 1,
+  "bbox": [
+   616,
+   863,
+   1116,
+   916
+  ]
+ },
+ "end": {
+  "ocr_page": 17,
+  "block_id": 15,
+  "block_order": 16,
+  "seq": 15,
+  "bbox": [
+   242,
+   2103,
+   803,
+   2155
+  ]
+ },
+ "blocks": [
+  {
+   "id": "p1ch01-b001",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "一九二〇年九月，省教育厅长召我去，对我说："
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 2,
+    "block_order": 3,
+    "seq": 2,
+    "bbox": [
+     336,
+     968,
+     1191,
+     1020
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b002",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“喂，老弟，我听說你在大罵……說竟把这个省人民經济委員會給你的劳动学校做校址……”"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 3,
+    "block_order": 4,
+    "seq": 3,
+    "bbox": [
+     252,
+     1041,
+     1481,
+     1166
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b003",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“怎么能叫人不罵呢？不但要罵，还要去吵鬧：这哪里是什么劳动学校？烏烟瘴气，肮里肮脏！这哪里还象个学校？”"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 4,
+    "block_order": 5,
+    "seq": 4,
+    "bbox": [
+     248,
+     1186,
+     1481,
+     1313
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b004",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“是呀……你大概要这样才能称心：造一所新房子，摆上一些新课桌，然后你才能上课。老弟，問題不在房子，要紧的是要培养新人，可是你們这些教育家干什么事都沒有勁：房子不行啦，桌子不行啦。你們沒有那股……热情，那股革命的热情。你們的褲脚沒有塞在靴統里 "
+    },
+    {
+     "type": "note_ref",
+     "note_id": "fn-p1ch01-1",
+     "marker": "①",
+     "ref_index": 1
+    },
+    {
+     "type": "text",
+     "text": "！”"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 5,
+    "block_order": 6,
+    "seq": 5,
+    "bbox": [
+     247,
+     1334,
+     1488,
+     1679
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b005",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“我的褲脚偏偏是塞在靴統里的。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 6,
+    "block_order": 7,
+    "seq": 6,
+    "bbox": [
+     338,
+     1698,
+     988,
+     1748
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b006",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“好吧，就算你的褲脚是塞在靴統里……你們这批知識分子真是糟透了！……現在我在到处找人，这里有一个很重要的問題：这些流浪儿童越来越多，街上簡直走不过去了，而且他們还隨便往人"
+    },
+    {
+     "type": "pagebreak",
+     "label": "10",
+     "anchor": "page-10"
+    },
+    {
+     "type": "text",
+     "text": "i家里闖。有人对我說:这是你們教育厅的事……怎么样？”"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 7,
+    "block_order": 8,
+    "seq": 7,
+    "bbox": [
+     253,
+     1771,
+     1489,
+     1972
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b008",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“什么‘怎么样’？”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 1,
+    "block_order": 2,
+    "seq": 1,
+    "bbox": [
+     233,
+     358,
+     576,
+     408
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b009",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“就是这件事呀：我無論跟誰說，無論怎樣跟他們好說歹說，誰也不願意干。他們說，這簡直是要他們的命。象你們這班人，最好是給你們一個舒舒服服的小书房，來幾本你們愛讀的书……再象你這樣戴上眼鏡……”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 2,
+    "block_order": 3,
+    "seq": 2,
+    "bbox": [
+     147,
+     431,
+     1385,
+     699
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b010",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "我笑了起来："
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 3,
+    "block_order": 4,
+    "seq": 3,
+    "bbox": [
+     235,
+     723,
+     482,
+     771
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b011",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“您看，連眼鏡也碍了事了！”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 4,
+    "block_order": 5,
+    "seq": 4,
+    "bbox": [
+     233,
+     794,
+     777,
+     846
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b012",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“我原是这么說：你們最好一天到晚捧着书本，要是給你們一个活人，你們就要說，活人要我的命了。唉，知識分子！”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 5,
+    "block_order": 6,
+    "seq": 5,
+    "bbox": [
+     149,
+     869,
+     1383,
+     994
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b013",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "省教育厅长用他那双乌黑的小眼睛生气地盯着我，从他那尼采式的口毙下面向我们全体做教员的同人喷出责备的话。但是他这位省教育厅长說得并不对。"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 6,
+    "block_order": 7,
+    "seq": 6,
+    "bbox": [
+     147,
+     1014,
+     1383,
+     1212
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b014",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“請您听我說……”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 7,
+    "block_order": 8,
+    "seq": 7,
+    "bbox": [
+     236,
+     1229,
+     599,
+     1279
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b015",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“噯，什么‘請您听我說’、‘請您听我說’？你能說出个什么道理来？你无非是說，这个……如果能象在美国那样就好啦！我最近讀过一本有关这方面的小册子，是人家偶然给我的。叫什么感化……哦，对了！叫感化院。这样的东西我们目前还没有。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 8,
+    "block_order": 9,
+    "seq": 8,
+    "bbox": [
+     148,
+     1305,
+     1388,
+     1580
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b016",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“不，請您听我說。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 9,
+    "block_order": 10,
+    "seq": 9,
+    "bbox": [
+     235,
+     1594,
+     603,
+     1646
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b017",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“好吧，我就听你說。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 10,
+    "block_order": 11,
+    "seq": 10,
+    "bbox": [
+     235,
+     1666,
+     647,
+     1717
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b018",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“革命以前，不是也处理过这些流浪儿童嗎？有过少年違法者数养院……”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 11,
+    "block_order": 12,
+    "seq": 11,
+    "bbox": [
+     150,
+     1740,
+     1387,
+     1861
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b019",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“那可不同，你知道……革命前的不一样。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 12,
+    "block_order": 13,
+    "seq": 12,
+    "bbox": [
+     236,
+     1887,
+     1041,
+     1939
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b020",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“对啊。可见现在要用新方法造出新人来。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 13,
+    "block_order": 14,
+    "seq": 13,
+    "bbox": [
+     237,
+     1959,
+     1063,
+     2012
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b021",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“用新方法，这一点你說得對。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 14,
+    "block_order": 15,
+    "seq": 14,
+    "bbox": [
+     236,
+     2031,
+     821,
+     2084
+    ]
+   }
+  },
+  {
+   "id": "p1ch01-b022",
+   "type": "paragraph",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "“可是誰也不知道怎么着手。”"
+    }
+   ],
+   "source": {
+    "ocr_page": 17,
+    "block_id": 15,
+    "block_order": 16,
+    "seq": 15,
+    "bbox": [
+     242,
+     2103,
+     803,
+     2155
+    ]
+   }
+  }
+ ],
+ "notes": [
+  {
+   "id": "fn-p1ch01-1",
+   "number": 1,
+   "orig_marker": "①",
+   "inlines": [
+    {
+     "type": "text",
+     "text": "俄国的农民和工人都把褲脚塞在靴統里，便于操作，这里是諷刺馬卡連柯，說他是知識分子。——譯者"
+    }
+   ],
+   "source": {
+    "ocr_page": 16,
+    "block_id": 8,
+    "block_order": null,
+    "seq": 8,
+    "bbox": [
+     328,
+     2037,
+     1489,
+     2146
+    ]
+   },
+   "refs": [
+    "fnref-p1ch01-1-1"
+   ],
+   "page_label": "9"
+  }
+ ],
+ "start_pagebreak": {
+  "label": "9",
+  "anchor": "page-9"
+ },
+ "title_source": {
+  "ocr_page": 16,
+  "block_id": 1,
+  "block_order": 2,
+  "seq": 1,
+  "bbox": [
+   616,
+   863,
+   1116,
+   916
+  ]
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "res": {
+  "input_path": "/Users/lunaticabs/Documents/yiliqi/readingsrc/books/examples/makarenko-collected-works-vol1/pages/p894.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 1666,
+  "height": 2402,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "paragraph_title",
+    "block_content": "“教育詩篇”原文的說明",
+    "block_bbox": [
+     611,
+     608,
+     1002,
+     654
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      611.0,
+      608.0
+     ],
+     [
+      1002.0,
+      608.0
+     ],
+     [
+      1002.0,
+      654.0
+     ],
+     [
+      611.0,
+      654.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第9頁第5行：“ $ \\underset{\\cdot}{这}\\underset{\\cdot}{哪}\\underset{\\cdot}{里}\\underset{\\cdot}{还}\\underset{\\cdot}{象}\\underset{\\cdot}{个}\\underset{\\cdot}{学}\\underset{\\cdot}{校} $？”指的是安·謝·馬卡連柯在波尔塔瓦主持的学校，因为没有校舍，只好每天下午在省人民經濟部門上課。詳細情形參看“安·謝·馬卡連柯”，爾沃夫國立大學出版社出版的論文集，1949年俄文版第141-142頁。",
+    "block_bbox": [
+     181,
+     688,
+     1437,
+     907
+    ],
+    "block_id": 1,
+    "block_order": 2,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      181.0,
+      688.0
+     ],
+     [
+      1437.0,
+      688.0
+     ],
+     [
+      1437.0,
+      907.0
+     ],
+     [
+      181.0,
+      907.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第10页第17行：“ $ \\underset{\\cdot}{叫}\\underset{\\cdot}{什}\\underset{\\cdot}{么}\\underset{\\cdot}{感}\\underset{\\cdot}{化} $…… $ \\underset{\\cdot}{哦} $， $ \\underset{\\cdot}{对}\\underset{\\cdot}{了} $！ $ \\underset{\\cdot}{叫}\\underset{\\cdot}{感}\\underset{\\cdot}{化}\\underset{\\cdot}{院} $。”在许多资产阶级国家里，都称儿童监狱为感化院。",
+    "block_bbox": [
+     183,
+     919,
+     1439,
+     1023
+    ],
+    "block_id": 2,
+    "block_order": 3,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      183.0,
+      919.0
+     ],
+     [
+      1439.0,
+      919.0
+     ],
+     [
+      1439.0,
+      1023.0
+     ],
+     [
+      183.0,
+      1023.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第12页第6行：“一亿五千万。”按1920年的币值计算。",
+    "block_bbox": [
+     260,
+     1037,
+     1171,
+     1085
+    ],
+    "block_id": 3,
+    "block_order": 4,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      260.0,
+      1037.0
+     ],
+     [
+      1171.0,
+      1037.0
+     ],
+     [
+      1171.0,
+      1085.0
+     ],
+     [
+      260.0,
+      1085.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第14頁第15行：“ $ \\underset{\\cdot}{請} $您想象一下符鲁贝尔笔下的‘潘’。”著者指的是画家姆·阿·符鲁贝尔(1856—1910)于1899年所绘的同名名画中“潘”的形象。“潘”是希腊神话中草地和田野之神，牧人、猎人和渔人的保护者。",
+    "block_bbox": [
+     183,
+     1097,
+     1438,
+     1259
+    ],
+    "block_id": 4,
+    "block_order": 5,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      183.0,
+      1097.0
+     ],
+     [
+      1438.0,
+      1097.0
+     ],
+     [
+      1438.0,
+      1259.0
+     ],
+     [
+      183.0,
+      1259.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第16頁第14行：“……我們向第一后备軍軍糧供應委員會請求到……”第一后备軍軍糧供應委員是國內战争時期供應第一后备軍軍糧的委員會。",
+    "block_bbox": [
+     186,
+     1272,
+     1441,
+     1377
+    ],
+    "block_id": 5,
+    "block_order": 6,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      186.0,
+      1272.0
+     ],
+     [
+      1441.0,
+      1272.0
+     ],
+     [
+      1441.0,
+      1377.0
+     ],
+     [
+      186.0,
+      1377.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第16页倒数第11行：“ $ \\underset{\\cdot}{我}\\underset{\\cdot}{拿}\\underset{\\cdot}{这}\\underset{\\cdot}{一}\\underset{\\cdot}{切}\\underset{\\cdot}{和}\\underset{\\cdot}{我}\\underset{\\cdot}{在}\\underset{\\cdot}{物}\\underset{\\cdot}{质}\\underset{\\cdot}{文}\\underset{\\cdot}{明}\\underset{\\cdot}{方}\\underset{\\cdot}{面}\\underset{\\cdot}{的}\\underset{\\cdot}{理}\\underset{\\cdot}{想}\\underset{\\cdot}{比}\\underset{\\cdot}{較}\\underset{\\cdot}{了}\\underset{\\cdot}{一}\\underset{\\cdot}{下} $， $ \\underset{\\cdot}{我}\\underset{\\cdot}{明}\\underset{\\cdot}{白} $， $ \\underset{\\cdot}{即}\\underset{\\cdot}{使}\\underset{\\cdot}{我}\\underset{\\cdot}{的}\\underset{\\cdot}{东}\\underset{\\cdot}{西}\\underset{\\cdot}{再}\\underset{\\cdot}{多}\\underset{\\cdot}{一}\\underset{\\cdot}{百}\\underset{\\cdot}{倍} $， $ \\underset{\\cdot}{离}\\underset{\\cdot}{我}\\underset{\\cdot}{的}\\underset{\\cdot}{理}\\underset{\\cdot}{想}\\underset{\\cdot}{也}\\underset{\\cdot}{还}\\underset{\\cdot}{是}\\underset{\\cdot}{象}\\underset{\\cdot}{现}\\underset{\\cdot}{在}\\underset{\\cdot}{一}\\underset{\\cdot}{样}\\underset{\\cdot}{遙}\\underset{\\cdot}{远} $。”苏维埃教育学的原则之一就是：苏联儿童在儿童教育机关的学习、劳动和生活必须按照现代科学和技术的最新成就装备起来。安·谢·马卡连柯和当时的庸俗观点进行坚决争論时，曾坚持这种观点。当时庸俗观点訪为儿童的发育是重复人类历史，因此儿童在教育机关的生活应当由原始文化开始。这种反科学的概念是来自西欧资产阶级的教育学体系的。",
+    "block_bbox": [
+     184,
+     1392,
+     1446,
+     1788
+    ],
+    "block_id": 6,
+    "block_order": 7,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      184.0,
+      1392.0
+     ],
+     [
+      1446.0,
+      1392.0
+     ],
+     [
+      1446.0,
+      1788.0
+     ],
+     [
+      184.0,
+      1788.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第22頁第2行：“……全烏克兰到处都有土匪头子的踪迹，我們周圍有許多人沉醉在藍黃色的魅惑中。”藍黃二色是彼得留拉政府的旗帜的顏色。",
+    "block_bbox": [
+     188,
+     1801,
+     1441,
+     1913
+    ],
+    "block_id": 7,
+    "block_order": 8,
+    "group_id": 7,
+    "block_polygon_points": [
+     [
+      188.0,
+      1801.0
+     ],
+     [
+      1441.0,
+      1801.0
+     ],
+     [
+      1441.0,
+      1913.0
+     ],
+     [
+      188.0,
+      1913.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "第22頁第7行：“ $ \\underset{\\cdot}{我}\\underset{\\cdot}{手}\\underset{\\cdot}{里}\\underset{\\cdot}{并}\\underset{\\cdot}{没}\\underset{\\cdot}{有}\\underset{\\cdot}{什}\\underset{\\cdot}{么}\\underset{\\cdot}{现}\\underset{\\cdot}{成}\\underset{\\cdot}{的}\\underset{\\cdot}{科}\\underset{\\cdot}{学}\\underset{\\cdot}{和}\\underset{\\cdot}{理}\\underset{\\cdot}{論} $。”安·謝·馬卡連柯在20年代对于資产阶级教育学遗产进行批判分析。“教育詩篇”出版以后，有人訥為對資產階級教育學的這種批評就是根本“否訥理論”。關於這個問題，安·謝·馬卡連柯曾在“塔上旗”一书中写道：“很多東西暴露出來，它",
+    "block_bbox": [
+     186,
+     1920,
+     1448,
+     2144
+    ],
+    "block_id": 8,
+    "block_order": 9,
+    "group_id": 8,
+    "block_polygon_points": [
+     [
+      186.0,
+      1920.0
+     ],
+     [
+      1448.0,
+      1920.0
+     ],
+     [
+      1448.0,
+      2144.0
+     ],
+     [
+      186.0,
+      2144.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "887",
+    "block_bbox": [
+     1320,
+     2186,
+     1402,
+     2221
+    ],
+    "block_id": 9,
+    "block_order": null,
+    "group_id": 9,
+    "block_polygon_points": [
+     [
+      1320.0,
+      2186.0
+     ],
+     [
+      1402.0,
+      2186.0
+     ],
+     [
+      1402.0,
+      2221.0
+     ],
+     [
+      1320.0,
+      2221.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.7778338193893433,
+     "coordinate": [
+      611,
+      608,
+      1002,
+      654
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       611.0,
+       608.0
+      ],
+      [
+       1002.0,
+       608.0
+      ],
+      [
+       1002.0,
+       654.0
+      ],
+      [
+       611.0,
+       654.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9479154348373413,
+     "coordinate": [
+      181,
+      688,
+      1437,
+      907
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       181.0,
+       688.0
+      ],
+      [
+       1437.0,
+       688.0
+      ],
+      [
+       1437.0,
+       907.0
+      ],
+      [
+       181.0,
+       907.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9229933023452759,
+     "coordinate": [
+      183,
+      919,
+      1439,
+      1023
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       183.0,
+       919.0
+      ],
+      [
+       1439.0,
+       919.0
+      ],
+      [
+       1439.0,
+       1023.0
+      ],
+      [
+       183.0,
+       1023.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.8359115123748779,
+     "coordinate": [
+      260,
+      1037,
+      1171,
+      1085
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       260.0,
+       1037.0
+      ],
+      [
+       1171.0,
+       1037.0
+      ],
+      [
+       1171.0,
+       1085.0
+      ],
+      [
+       260.0,
+       1085.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9413427114486694,
+     "coordinate": [
+      183,
+      1097,
+      1438,
+      1259
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       183.0,
+       1097.0
+      ],
+      [
+       1438.0,
+       1097.0
+      ],
+      [
+       1438.0,
+       1259.0
+      ],
+      [
+       183.0,
+       1259.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9193271398544312,
+     "coordinate": [
+      186,
+      1272,
+      1441,
+      1377
+     ],
+     "order": 6,
+     "polygon_points": [
+      [
+       186.0,
+       1272.0
+      ],
+      [
+       1441.0,
+       1272.0
+      ],
+      [
+       1441.0,
+       1377.0
+      ],
+      [
+       186.0,
+       1377.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9649630188941956,
+     "coordinate": [
+      184,
+      1392,
+      1446,
+      1788
+     ],
+     "order": 7,
+     "polygon_points": [
+      [
+       184.0,
+       1392.0
+      ],
+      [
+       1446.0,
+       1392.0
+      ],
+      [
+       1446.0,
+       1788.0
+      ],
+      [
+       184.0,
+       1788.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9236912131309509,
+     "coordinate": [
+      188,
+      1801,
+      1441,
+      1913
+     ],
+     "order": 8,
+     "polygon_points": [
+      [
+       188.0,
+       1801.0
+      ],
+      [
+       1441.0,
+       1801.0
+      ],
+      [
+       1441.0,
+       1913.0
+      ],
+      [
+       188.0,
+       1913.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.949351966381073,
+     "coordinate": [
+      186,
+      1920,
+      1448,
+      2144
+     ],
+     "order": 9,
+     "polygon_points": [
+      [
+       186.0,
+       1920.0
+      ],
+      [
+       1448.0,
+       1920.0
+      ],
+      [
+       1448.0,
+       2144.0
+      ],
+      [
+       186.0,
+       2144.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7773418426513672,
+     "coordinate": [
+      1320,
+      2186,
+      1402,
+      2221
+     ],
+     "order": 10,
+     "polygon_points": [
+      [
+       1320.0,
+       2186.0
+      ],
+      [
+       1402.0,
+       2186.0
+      ],
+      [
+       1402.0,
+       2221.0
+      ],
+      [
+       1320.0,
+       2221.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "pages": 2,
+ "supplement_pages": 0,
+ "page_map_entries": 2,
+ "missing_page_numbers": [],
+ "unmatched_markers": [],
+ "unreferenced_notes": [],
+ "warnings": [],
+ "chapters": [
+  {
+   "id": "p1ch01",
+   "title": "1. 和省教育厅长的谈话",
+   "start_page": 16,
+   "end_page": 17,
+   "blocks": 21,
+   "notes": 1,
+   "note_refs": 1
+  }
+ ],
+ "table_merges": []
+}

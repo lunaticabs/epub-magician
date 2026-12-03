@@ -22,3 +22,16 @@ examples/*/supplement/photos/
 
 # Third-party epubcheck; fetch with scripts/fetch-epubcheck.sh
 tools/epubcheck/
+
+# The Makarenko workdir keeps its build/proof artifacts so the EPUB-making
+# process can be studied.  Source PDF and 300 DPI page renders stay ignored.
+!examples/makarenko-collected-works-vol1/build/
+!examples/makarenko-collected-works-vol1/build/**
+!examples/makarenko-collected-works-vol1/preview_xhtml/
+!examples/makarenko-collected-works-vol1/preview_xhtml/**
+!examples/makarenko-collected-works-vol1/reports/proof/
+!examples/makarenko-collected-works-vol1/reports/proof/**
+!examples/makarenko-collected-works-vol1/reports/_ref_tmp/
+!examples/makarenko-collected-works-vol1/reports/_ref_tmp/**
+!examples/makarenko-collected-works-vol1/reports/preview/
+!examples/makarenko-collected-works-vol1/reports/preview/**

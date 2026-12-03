@@ -1,0 +1,463 @@
+{
+ "res": {
+  "input_path": "/Users/lunaticabs/Documents/yiliqi/readingsrc/books/examples/makarenko-collected-works-vol1/pages/p294.png",
+  "page_index": null,
+  "page_count": null,
+  "width": 1666,
+  "height": 2402,
+  "model_settings": {
+   "use_doc_preprocessor": false,
+   "use_layout_detection": true,
+   "use_chart_recognition": false,
+   "use_seal_recognition": false,
+   "use_ocr_for_image_block": false,
+   "format_block_content": false,
+   "merge_layout_blocks": true,
+   "markdown_ignore_labels": [
+    "number",
+    "footnote",
+    "header",
+    "header_image",
+    "footer",
+    "footer_image",
+    "aside_text"
+   ],
+   "return_layout_polygon_points": true
+  },
+  "parsing_res_list": [
+   {
+    "block_label": "paragraph_title",
+    "block_content": "第\n二\n部",
+    "block_bbox": [
+     657,
+     710,
+     966,
+     776
+    ],
+    "block_id": 0,
+    "block_order": 1,
+    "group_id": 0,
+    "block_polygon_points": [
+     [
+      657.0,
+      710.0
+     ],
+     [
+      966.0,
+      710.0
+     ],
+     [
+      966.0,
+      776.0
+     ],
+     [
+      657.0,
+      776.0
+     ]
+    ]
+   },
+   {
+    "block_label": "paragraph_title",
+    "block_content": "1. 一罐牛奶",
+    "block_bbox": [
+     682,
+     904,
+     942,
+     955
+    ],
+    "block_id": 1,
+    "block_order": 2,
+    "group_id": 1,
+    "block_polygon_points": [
+     [
+      682.0,
+      904.0
+     ],
+     [
+      942.0,
+      904.0
+     ],
+     [
+      942.0,
+      955.0
+     ],
+     [
+      682.0,
+      955.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "我們在一个几乎象夏天那样晴朗温暖的日子搬进第二工学团。这时枝头的绿叶还没有褪色，二度青春时期 $ ^{①} $的青草长得正是茂盛，在初秋时分显得清新翠绿。第二工学团这时也象一个三十岁的美人：不但在别人的眼里，连自己也觉得嫵媚动人，她深信自己有一股勾魂的魅力，因而感到了幸福和安心。柯洛馬克河几乎从四面环抱着它，只留下一条小路与岡察罗夫卡相通。我們园中的枝叶茂密的树顶慷慨无私地复盖在柯洛馬克河上，象一顶簌簌作声的帳幕。这里有許多角落綠叶成蔭，环境幽靜，可以供人尽情地洗澡、釣魚、供水仙 $ ^{②} $出沒，至少也可以註你跟意气相投的朋友私語一番。我們主要的房屋都聳立在高岸的边缘上，那些不怕羞的机灵的小家伙常常把簡單的衣服留在窗檻上，直接从窗口纵身飞跃到河里。",
+    "block_bbox": [
+     195,
+     1001,
+     1435,
+     1861
+    ],
+    "block_id": 2,
+    "block_order": 3,
+    "group_id": 2,
+    "block_polygon_points": [
+     [
+      195.0,
+      1001.0
+     ],
+     [
+      1435.0,
+      1001.0
+     ],
+     [
+      1435.0,
+      1861.0
+     ],
+     [
+      195.0,
+      1861.0
+     ]
+    ]
+   },
+   {
+    "block_label": "text",
+    "block_content": "其他的地方，在原来花园的旧址是一片斜坡，斜坡一层一层地",
+    "block_bbox": [
+     284,
+     1878,
+     1435,
+     1932
+    ],
+    "block_id": 3,
+    "block_order": 4,
+    "group_id": 3,
+    "block_polygon_points": [
+     [
+      284.0,
+      1878.0
+     ],
+     [
+      1435.0,
+      1878.0
+     ],
+     [
+      1435.0,
+      1932.0
+     ],
+     [
+      284.0,
+      1932.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "① 指秋天长出来的青草。——譯者",
+    "block_bbox": [
+     273,
+     2046,
+     875,
+     2095
+    ],
+    "block_id": 4,
+    "block_order": null,
+    "group_id": 4,
+    "block_polygon_points": [
+     [
+      273.0,
+      2046.0
+     ],
+     [
+      875.0,
+      2046.0
+     ],
+     [
+      875.0,
+      2095.0
+     ],
+     [
+      273.0,
+      2095.0
+     ]
+    ]
+   },
+   {
+    "block_label": "footnote",
+    "block_content": "指古代斯拉夫傳說中长发魚尾的裸体女妖。——譯者",
+    "block_bbox": [
+     275,
+     2105,
+     1212,
+     2157
+    ],
+    "block_id": 5,
+    "block_order": null,
+    "group_id": 5,
+    "block_polygon_points": [
+     [
+      275.0,
+      2105.0
+     ],
+     [
+      1212.0,
+      2105.0
+     ],
+     [
+      1212.0,
+      2157.0
+     ],
+     [
+      275.0,
+      2157.0
+     ]
+    ]
+   },
+   {
+    "block_label": "number",
+    "block_content": "237",
+    "block_bbox": [
+     1310,
+     2182,
+     1392,
+     2222
+    ],
+    "block_id": 6,
+    "block_order": null,
+    "group_id": 6,
+    "block_polygon_points": [
+     [
+      1310.0,
+      2182.0
+     ],
+     [
+      1392.0,
+      2182.0
+     ],
+     [
+      1392.0,
+      2222.0
+     ],
+     [
+      1310.0,
+      2222.0
+     ]
+    ]
+   }
+  ],
+  "layout_det_res": {
+   "input_path": null,
+   "page_index": null,
+   "boxes": [
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.8544470071792603,
+     "coordinate": [
+      657,
+      710,
+      966,
+      776
+     ],
+     "order": 1,
+     "polygon_points": [
+      [
+       657.0,
+       710.0
+      ],
+      [
+       966.0,
+       710.0
+      ],
+      [
+       966.0,
+       776.0
+      ],
+      [
+       657.0,
+       776.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 17,
+     "label": "paragraph_title",
+     "score": 0.6976786255836487,
+     "coordinate": [
+      682,
+      904,
+      942,
+      955
+     ],
+     "order": 2,
+     "polygon_points": [
+      [
+       682.0,
+       904.0
+      ],
+      [
+       942.0,
+       904.0
+      ],
+      [
+       942.0,
+       955.0
+      ],
+      [
+       682.0,
+       955.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.9638427495956421,
+     "coordinate": [
+      195,
+      1001,
+      1435,
+      1861
+     ],
+     "order": 3,
+     "polygon_points": [
+      [
+       195.0,
+       1001.0
+      ],
+      [
+       1435.0,
+       1001.0
+      ],
+      [
+       1435.0,
+       1861.0
+      ],
+      [
+       195.0,
+       1861.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 22,
+     "label": "text",
+     "score": 0.8255007863044739,
+     "coordinate": [
+      284,
+      1878,
+      1435,
+      1932
+     ],
+     "order": 4,
+     "polygon_points": [
+      [
+       284.0,
+       1878.0
+      ],
+      [
+       1435.0,
+       1878.0
+      ],
+      [
+       1435.0,
+       1932.0
+      ],
+      [
+       284.0,
+       1932.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.8822284936904907,
+     "coordinate": [
+      273,
+      2046,
+      875,
+      2095
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       273.0,
+       2046.0
+      ],
+      [
+       875.0,
+       2046.0
+      ],
+      [
+       875.0,
+       2095.0
+      ],
+      [
+       273.0,
+       2095.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 10,
+     "label": "footnote",
+     "score": 0.9076741933822632,
+     "coordinate": [
+      275,
+      2105,
+      1212,
+      2157
+     ],
+     "order": null,
+     "polygon_points": [
+      [
+       275.0,
+       2105.0
+      ],
+      [
+       1212.0,
+       2105.0
+      ],
+      [
+       1212.0,
+       2157.0
+      ],
+      [
+       275.0,
+       2157.0
+      ]
+     ]
+    },
+    {
+     "cls_id": 16,
+     "label": "number",
+     "score": 0.7479144334793091,
+     "coordinate": [
+      1310,
+      2182,
+      1392,
+      2222
+     ],
+     "order": 5,
+     "polygon_points": [
+      [
+       1310.0,
+       2182.0
+      ],
+      [
+       1392.0,
+       2182.0
+      ],
+      [
+       1392.0,
+       2222.0
+      ],
+      [
+       1310.0,
+       2222.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
